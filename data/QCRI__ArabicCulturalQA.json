@@ -1,0 +1,118 @@
+{
+  "dataset": "QCRI/ArabicCulturalQA",
+  "config": "oeq",
+  "split": "test",
+  "num_configs_splits": 6,
+  "all_splits": [
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "mcq",
+      "split": "train"
+    },
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "mcq",
+      "split": "validation"
+    },
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "mcq",
+      "split": "test"
+    },
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "oeq",
+      "split": "train"
+    },
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "oeq",
+      "split": "validation"
+    },
+    {
+      "dataset": "QCRI/ArabicCulturalQA",
+      "config": "oeq",
+      "split": "test"
+    }
+  ],
+  "features": [
+    "id",
+    "dialect",
+    "open_question",
+    "open_answer"
+  ],
+  "rows": [
+    {
+      "id": "0_msa_oeq",
+      "dialect": "msa",
+      "open_question": "ما الذي يرافق أداء رقصة العرضة عادةً؟",
+      "open_answer": "يرافق أداء رقصة العرضة الطبول والشعر المنطوق."
+    },
+    {
+      "id": "0_english_oeq",
+      "dialect": "english",
+      "open_question": "What usually accompanies the performance of the Ardah dance?",
+      "open_answer": "The Ardah dance is usually accompanied by drums and spoken poetry."
+    },
+    {
+      "id": "0_egyptian_oeq",
+      "dialect": "egyptian",
+      "open_question": "إيه اللي بيكون مع رقصة العرضة ؟",
+      "open_answer": "الطبل وكمان الشعر اللي بيتقال بيبقوا مع العرضة."
+    },
+    {
+      "id": "0_gulf_oeq",
+      "dialect": "gulf",
+      "open_question": "وش اللي دايم يجي مع رقصة العرضة؟",
+      "open_answer": "عادةً يكون مع العرضة الطبول والشعر اللي ينقال."
+    },
+    {
+      "id": "0_levantine_oeq",
+      "dialect": "levantine",
+      "open_question": "شو اللي عادةً بيصاحب رقصة العرضة؟",
+      "open_answer": "عادةً بيكون في طبول وشعر بينقال مع العرضة."
+    },
+    {
+      "id": "0_maghrebi_oeq",
+      "dialect": "maghrebi",
+      "open_question": "شنو اللي يجي مع رقصة العرضة في العادة؟",
+      "open_answer": "مع العرضة كاين الطبول وكلام الشعر اللي يتقال."
+    },
+    {
+      "id": "1_msa_oeq",
+      "dialect": "msa",
+      "open_question": "ما هو أحد الأطباق الشعبية المعروفة في الصومال؟",
+      "open_answer": "يُعتبر طبق الباستا من الأطعمة الشعبية في الصومال."
+    },
+    {
+      "id": "1_english_oeq",
+      "dialect": "english",
+      "open_question": "What is one of the well-known traditional dishes in Somalia?",
+      "open_answer": "Pasta is considered one of the popular dishes in Somalia."
+    },
+    {
+      "id": "1_egyptian_oeq",
+      "dialect": "egyptian",
+      "open_question": "إيه من الأكلات الشعبية المعروفة في الصومال؟",
+      "open_answer": "الباستا من الأكلات المشهورة جدًا  في الصومال."
+    },
+    {
+      "id": "1_gulf_oeq",
+      "dialect": "gulf",
+      "open_question": "شنو الأكلات الشعبية المشهورة في الصومال؟",
+      "open_answer": "الباستا تعتبر من الأكلات المشهورة بالصومال."
+    },
+    {
+      "id": "1_levantine_oeq",
+      "dialect": "levantine",
+      "open_question": "شو في طبق شعبي معروف بالصومال؟",
+      "open_answer": "الباستا من الأكلات الشعبية كتير بالصومال."
+    },
+    {
+      "id": "1_maghrebi_oeq",
+      "dialect": "maghrebi",
+      "open_question": "شنو هو واحد من الماكلة الشعبية اللي معروفة فالصومال؟",
+      "open_answer": "الباستا كتعتبر من الماكلة الشعبية عندهم فالصومال."
+    }
+  ]
+}

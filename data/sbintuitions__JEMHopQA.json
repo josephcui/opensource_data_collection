@@ -1,0 +1,388 @@
+{
+  "dataset": "sbintuitions/JEMHopQA",
+  "config": "v1",
+  "split": "train",
+  "num_configs_splits": 9,
+  "all_splits": [
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1",
+      "split": "train"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1",
+      "split": "validation"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1-extended-answers",
+      "split": "validation"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.1",
+      "split": "train"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.1",
+      "split": "validation"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.1-extended-answers",
+      "split": "validation"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.2",
+      "split": "train"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.2",
+      "split": "validation"
+    },
+    {
+      "dataset": "sbintuitions/JEMHopQA",
+      "config": "v1.2-extended-answers",
+      "split": "validation"
+    }
+  ],
+  "features": [
+    "qid",
+    "type",
+    "question",
+    "answer",
+    "derivations",
+    "page_ids",
+    "time_dependent"
+  ],
+  "rows": [
+    {
+      "qid": "45cad48d43f222048ea4a498fd29c4a1",
+      "type": "comparison",
+      "question": "『仮面ライダー電王』と『あまちゃん』、放送回数が多いのはどちらでしょう？",
+      "answer": "あまちゃん",
+      "derivations": [
+        {
+          "0": "仮面ライダー電王",
+          "1": "放送回数",
+          "2": [
+            "49"
+          ]
+        },
+        {
+          "0": "あまちゃん",
+          "1": "放送回数",
+          "2": [
+            "156"
+          ]
+        }
+      ],
+      "page_ids": [
+        "1398776",
+        "2588518"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "52ed1eb9c827046eb0351a60339c54ca",
+      "type": "comparison",
+      "question": "清原果耶と森田成一で活動開始が早かったのはどちらですか？",
+      "answer": "森田成一",
+      "derivations": [
+        {
+          "0": "清原果耶",
+          "1": "活動開始時",
+          "2": [
+            "2015年"
+          ]
+        },
+        {
+          "0": "森田成一",
+          "1": "活動開始時",
+          "2": [
+            "2001年"
+          ]
+        }
+      ],
+      "page_ids": [
+        "3142597",
+        "94158"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "50faa6719d85a03ae2d5b40d24c8987c",
+      "type": "compositional",
+      "question": "孝明天皇が生涯過ごした都に以前の都から遷都があった年は？",
+      "answer": "794年",
+      "derivations": [
+        {
+          "0": "孝明天皇",
+          "1": "生涯を過ごした都",
+          "2": [
+            "平安京"
+          ]
+        },
+        {
+          "0": "平安京",
+          "1": "遷都された年",
+          "2": [
+            "794年"
+          ]
+        }
+      ],
+      "page_ids": [
+        "266469",
+        "7171"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "c6433c15a2482393c1ba8cbca5d031d6",
+      "type": "comparison",
+      "question": "『ぼくらが旅に出る理由』と『ボーン・トゥ・ラヴ・ユー』はどちらも小沢健二のシングルですか？",
+      "answer": "NO",
+      "derivations": [
+        {
+          "0": "ぼくらが旅に出る理由",
+          "1": "企画・制作",
+          "2": [
+            "小沢健二"
+          ]
+        },
+        {
+          "0": "ボーン・トゥ・ラヴ・ユー",
+          "1": "企画・制作",
+          "2": [
+            "フレディ・マーキュリー"
+          ]
+        }
+      ],
+      "page_ids": [
+        "501537",
+        "1134606"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "49e9b60ded7991648dcdbf16de8e3eb3",
+      "type": "compositional",
+      "question": "無名塾の主宰者の誕生日の年月日は？",
+      "answer": "12036",
+      "derivations": [
+        {
+          "0": "無名塾",
+          "1": "主宰者",
+          "2": [
+            "仲代達矢"
+          ]
+        },
+        {
+          "0": "仲代達矢",
+          "1": "生年月日",
+          "2": [
+            "1932年12月13日"
+          ]
+        }
+      ],
+      "page_ids": [
+        "187434",
+        "136635"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "9a7a952bcbf68adc23e762e78fdc21f0",
+      "type": "comparison",
+      "question": "映画『ダイ・ハード』と『デッドプール2』のうち、公開年が早いほうはどっち？",
+      "answer": "ダイ・ハード",
+      "derivations": [
+        {
+          "0": "ダイ・ハード",
+          "1": "公開年",
+          "2": [
+            "1988年"
+          ]
+        },
+        {
+          "0": "デッドプール2",
+          "1": "公開年",
+          "2": [
+            "2018年"
+          ]
+        }
+      ],
+      "page_ids": [
+        "3692619",
+        "1395218"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "93c323f488c96ec73977ffa9fe1812a8",
+      "type": "compositional",
+      "question": "川島明が所属する事務所がある都道府県は？",
+      "answer": "大阪府",
+      "derivations": [
+        {
+          "0": "川島明",
+          "1": "所属事務所",
+          "2": [
+            "吉本興業"
+          ]
+        },
+        {
+          "0": "吉本興業",
+          "1": "本社所在地",
+          "2": [
+            "大阪府大阪市中央区(大阪市)難波千日前"
+          ]
+        }
+      ],
+      "page_ids": [
+        "2078741",
+        "2600578"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "a0f5b2ac630a972e50627430db6d06de",
+      "type": "comparison",
+      "question": "フジ子・ヘミングとドン・シャーリー、ピアノを始めた年齢が早いのはどちらですか？",
+      "answer": "ドン・シャーリー",
+      "derivations": [
+        {
+          "0": "フジ子・ヘミング",
+          "1": "ピアノを始めた年齢",
+          "2": [
+            "5歳"
+          ]
+        },
+        {
+          "0": "ドン・シャーリー",
+          "1": "ピアノを始めた年齢",
+          "2": [
+            "2歳"
+          ]
+        }
+      ],
+      "page_ids": [
+        "302933",
+        "3924113"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "9e5e6fac0e95ab2c190f83ad1224a38d",
+      "type": "compositional",
+      "question": "『99.9-刑事専門弁護士-』のSEASON Iのヒロイン役で出演した俳優の所属事務所はどこですか？",
+      "answer": "研音",
+      "derivations": [
+        {
+          "0": "99.9-刑事専門弁護士-",
+          "1": "SEASON Iのヒロイン役の出演者",
+          "2": [
+            "榮倉奈々"
+          ]
+        },
+        {
+          "0": "榮倉奈々",
+          "1": "事務所",
+          "2": [
+            "研音"
+          ]
+        }
+      ],
+      "page_ids": [
+        "3386183",
+        "2825892"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "58d70507969e6cbd63a2f789b2b93b94",
+      "type": "comparison",
+      "question": "日立製作所と三菱重工業はどちらも会計監査人は同じですか？",
+      "answer": "NO",
+      "derivations": [
+        {
+          "0": "日立製作所",
+          "1": "会計監査人",
+          "2": [
+            "EY新日本有限責任監査法人"
+          ]
+        },
+        {
+          "0": "三菱重工業",
+          "1": "会計監査人",
+          "2": [
+            "有限責任あずさ監査法人"
+          ]
+        }
+      ],
+      "page_ids": [
+        "49921",
+        "34604"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "f16d9784c26571f9a5da8079d7cc12b7",
+      "type": "comparison",
+      "question": "島津氏と平氏は、どちらも日本の氏族ですか？",
+      "answer": "YES",
+      "derivations": [
+        {
+          "0": "島津氏",
+          "1": "出自集団",
+          "2": [
+            "武家・華族だった日本の氏族"
+          ]
+        },
+        {
+          "0": "平氏",
+          "1": "出自集団",
+          "2": [
+            "日本の平姓（たいらのかばね）を持つ氏族"
+          ]
+        }
+      ],
+      "page_ids": [
+        "17852",
+        "61962"
+      ],
+      "time_dependent": false
+    },
+    {
+      "qid": "92de7c389edb3fc6599faf9255350be5",
+      "type": "comparison",
+      "question": "米倉涼子と手塚理美、年上なのは米倉涼子ですか？",
+      "answer": "NO",
+      "derivations": [
+        {
+          "0": "米倉涼子",
+          "1": "生年月日",
+          "2": [
+            "1975年8月1日"
+          ]
+        },
+        {
+          "0": "手塚理美",
+          "1": "生年月日",
+          "2": [
+            "1961年6月7日"
+          ]
+        }
+      ],
+      "page_ids": [
+        "2781013",
+        "2714628"
+      ],
+      "time_dependent": false
+    }
+  ]
+}

@@ -1,0 +1,1028 @@
+{
+  "dataset": "ServiceNow-AI/M2Lingual",
+  "config": "full_data",
+  "split": "train",
+  "num_configs_splits": 3,
+  "features": [
+    "id",
+    "conversation",
+    "language",
+    "task",
+    "no_of_turns",
+    "evolved_user_prompt",
+    "output_assistant_reply",
+    "seed_prompt",
+    "task_evol_prompt",
+    "task_evol_type",
+    "evolved_multiturn_prompt",
+    "multiturn_evol_type",
+    "multiturn_evol_prompt"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "ಸೋಮವಾರ, ಕಪೂರ್ ಅರ್ಧ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದರು. ಮಂಗಳವಾರ ಉಳಿದಿದ್ದನ್ನು ಅರ್ಧ ತಿನ್ನುತ್ತಿದ್ದರು ಹೀಗೆ. ಅವರು ಒಂದು ವಾರ ಈ ರೀತಿಯನ್ನು ಅನುಸರಿಸಿದರು. ವಾರದಲ್ಲಿ ಅವನು ಎಷ್ಟು ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು? ದಯವಿಟ್ಟು ಈ ಪ್ರಶ್ನೆಗೆ ಕನ್ನಡ ಭಾಷೆಯಲ್ಲಿ ಉತ್ತರಿಸಿ."
+        },
+        {
+          "role": "assistant",
+          "content": "ಸೋಮವಾರ ಕಪೂರ್ ಅರ್ಧ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದರು. ಮಂಗಳವಾರ ಅವನು ಉಳಿದಿದ್ದ ಅರ್ಧವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು, ಅಂದರೆ ಅವನು ಮೊತ್ತಮೇಲೆ ಒಂದೇ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು. ಈ ಪಟ್ಟಿಯನ್ನು ಅವನು ಪ್ರತಿ ದಿನವೂ ಅನುಸರಿಸಿದ್ದನು. ಆದ್ದರಿಂದ, ಒಂದು ವಾರದಲ್ಲಿ ಅವನು ಮೊತ್ತಮೇಲೆ ೭ ಪರೋಟಗಳನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು."
+        },
+        {
+          "role": "user",
+          "content": "ದಯವಿಟ್ಟು ಮುಂಚಿನ ಸಂಭಾಷಣೆಯ ವಿವರಗಳನ್ನು ನೆನಪಿಸಿಕೊಂಡು, ಕಪೂರ್ ಅವರು ವಾರದಲ್ಲಿ ಎಷ್ಟು ದಿನಗಳವರೆಗೆ ಪರೋಟವನ್ನು ತಿಂದರು ಎಂದು ವಿವರಿಸಲು ಸಾಧ್ಯವಿದೆಯಾ?"
+        },
+        {
+          "role": "assistant",
+          "content": "ಹೌದು, ನಾನು ನಿಮ್ಮ ಹಿಂದಿನ ಸಂಭಾಷಣೆಯನ್ನು ನೆನಪಿಸಿಕೊಂಡು ಉತ್ತರಿಸಲು ಸಾಧ್ಯವಿದೆ.\n\nಪ್ರತಿ ದಿನ, ಕಪೂರ್ ಅವರು ಉಳಿದಿದ್ದ ಪರೋಟದ ಅರ್ಧವನ್ನು ತಿನ್ನುತ್ತಿದ್ದರು. ಸೋಮವಾರದಿಂದ ಶುರುವಾಗಿ, ಅವರು ಪ್ರತಿ ದಿನ ತಿನ್ನುವ ಮೊತ್ತ ಹೀಗಿದೆ:\n\n- ಸೋಮವಾರ: 1/2 (ಅರ್ಧ) ಪರೋಟ\n- ಮಂಗಳವಾರ: ಉಳಿದದ್ದು 1/2, ಅದರ ಅರ್ಧ = 1/4 ಪರೋಟ\n- ಬುಧವಾರ: ಉಳಿದದ್ದು 1/4, ಅದರ ಅರ್ಧ = 1/8 ಪರೋಟ\n- ಗುರುವಾರ: ಉಳಿದದ್ದು 1/8, ಅದರ ಅರ್ಧ = 1/16 ಪರೋಟ\n- ಶುಕ್ರವಾರ: ಉಳಿದದ್ದು 1/16, ಅದರ ಅರ್ಧ = 1/32 ಪರೋಟ\n- ಶನಿವಾರ: ಉಳಿದದ್ದು 1/32, ಅದರ ಅರ್ಧ = 1/64 ಪರೋಟ\n- ಭಾನುವಾರ: ಉಳಿದದ್ದು 1/64, ಅದರ ಅರ್ಧ = 1/128 ಪರೋಟ\n\nಈಗ, ಈ ಮೊತ್ತವನ್ನು ಸೇರಿಸಿದಾಗ:\n1/2 + 1/4 + 1/8 + 1/16 + 1/32 + 1/64 + 1/128\n\nಈ ಸರಣಿಯ ಮೊತ್ತವು 1ಕ್ಕೆ ಸಮನಾಗುತ್ತದೆ, ಅಂದರೆ ಅವರು ವಾರದಲ್ಲಿ 1 ಸಂಪೂರ್ಣ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಾರೆ.\n\nಆದ್ದರಿಂದ, ಕಪೂರ್ ಅವರು ವಾರದಲ್ಲಿ 7 ದಿನಗಳವರೆಗೆ (ಸೋಮವಾರದಿಂದ ಭಾನುವಾರ) ಪರೋಟವನ್ನು ತಿಂದಿದ್ದಾರೆ."
+        }
+      ],
+      "language": "Kannada",
+      "task": "generic",
+      "no_of_turns": 2,
+      "evolved_user_prompt": "ಸೋಮವಾರ, ಕಪೂರ್ ಅರ್ಧ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದರು. ಮಂಗಳವಾರ ಉಳಿದಿದ್ದನ್ನು ಅರ್ಧ ತಿನ್ನುತ್ತಿದ್ದರು ಹೀಗೆ. ಅವರು ಒಂದು ವಾರ ಈ ರೀತಿಯನ್ನು ಅನುಸರಿಸಿದರು. ವಾರದಲ್ಲಿ ಅವನು ಎಷ್ಟು ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು? ದಯವಿಟ್ಟು ಈ ಪ್ರಶ್ನೆಗೆ ಕನ್ನಡ ಭಾಷೆಯಲ್ಲಿ ಉತ್ತರಿಸಿ.",
+      "output_assistant_reply": "ಸೋಮವಾರ ಕಪೂರ್ ಅರ್ಧ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದರು. ಮಂಗಳವಾರ ಅವನು ಉಳಿದಿದ್ದ ಅರ್ಧವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು, ಅಂದರೆ ಅವನು ಮೊತ್ತಮೇಲೆ ಒಂದೇ ಪರೋಟವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು. ಈ ಪಟ್ಟಿಯನ್ನು ಅವನು ಪ್ರತಿ ದಿನವೂ ಅನುಸರಿಸಿದ್ದನು. ಆದ್ದರಿಂದ, ಒಂದು ವಾರದಲ್ಲಿ ಅವನು ಮೊತ್ತಮೇಲೆ ೭ ಪರೋಟಗಳನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು.",
+      "seed_prompt": "ಸೋಮವಾರ, ಕಪೂರ್ ಅರ್ಧ ಪರಂತವನ್ನು ತಿಂದರು. ಮಂಗಳವಾರ ಉಳಿದಿದ್ದನ್ನು ಅರ್ಧ ತಿಂದರು ಇತ್ಯಾದಿ. ಅವರು ಒಂದು ವಾರ ಈ ಮಾದರಿಯನ್ನು ಅನುಸರಿಸಿದರು. ವಾರದಲ್ಲಿ ಅವನು ಎಷ್ಟು ಪರಂತವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು?",
+      "task_evol_prompt": "You are a brilliant Kannada native speaker. Rewrite #Given Prompt# by changing the dialect to Kannada and create #New Prompt#. Finally, ask to respond in the same Kannada dialect. Write the #New Prompt# prompt in Kannada.\n\n#Given Prompt#:\nಸೋಮವಾರ, ಕಪೂರ್ ಅರ್ಧ ಪರಂತವನ್ನು ತಿಂದರು. ಮಂಗಳವಾರ ಉಳಿದಿದ್ದನ್ನು ಅರ್ಧ ತಿಂದರು ಇತ್ಯಾದಿ. ಅವರು ಒಂದು ವಾರ ಈ ಮಾದರಿಯನ್ನು ಅನುಸರಿಸಿದರು. ವಾರದಲ್ಲಿ ಅವನು ಎಷ್ಟು ಪರಂತವನ್ನು ತಿನ್ನುತ್ತಿದ್ದನು?\n",
+      "task_evol_type": "DIALECT",
+      "evolved_multiturn_prompt": [
+        "ದಯವಿಟ್ಟು ಮುಂಚಿನ ಸಂಭಾಷಣೆಯ ವಿವರಗಳನ್ನು ನೆನಪಿಸಿಕೊಂಡು, ಕಪೂರ್ ಅವರು ವಾರದಲ್ಲಿ ಎಷ್ಟು ದಿನಗಳವರೆಗೆ ಪರೋಟವನ್ನು ತಿಂದರು ಎಂದು ವಿವರಿಸಲು ಸಾಧ್ಯವಿದೆಯಾ?"
+      ],
+      "multiturn_evol_type": [
+        "RECALL_INFORMATION"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": "- The follow-up instruction must ask the chatbot to recall the details of the earlier turns in the conversation.",
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Akwụkwọ ndekọ ihe owuwu ụlọ na-ekpuchi ọtụtụ akụkụ dị iche iche nke usoro ịrụ ụlọ. Kedu ihe bụ ọrụ ndị a na-arụ n'oge mmepe nkà na ụzụ ụlọ, na kedu ihe ndị dị mkpa ị ga-atụle mgbe ị na-ahọrọ ihe owuwu maka ntọala? Tụlee ihe ndị dị mkpa nke ike nrụgide ala, ọnọdụ ihu igwe, na ọdịdị ala. Gịnị bụ usoro a na-ejikarị eme ihe n'ịgbado ntọala n'ala na-adịghị ike? N'otu aka ahụ, kọwaa ihe ọmụma a chọrọ banyere iwu obodo na mpaghara tupu ịmalite usoro ahụ. Gịnịkachasị otú ị ga-esi chọpụta na usoro ịtọ ntọala adabereghị nanị na ihe owuwu kamakwa na nchekwa na ịdịte aka nke ụlọ ahụ n’oge dị ogologo?"
+        },
+        {
+          "role": "assistant",
+          "content": "N'oge mmepe nkà na ụzụ ụlọ, a na-arụ ọtụtụ ọrụ dị mkpa iji hụ na ụlọ ahụ dị mma, na-adịgide adịgide, ma na-ezute ihe ndị achọrọ. Ngwaọrụ ndị a na-agụnye:\n\n1. **Nhazi Ihe Owuwu**: Nke a na-agụnye ịhazi nhazi nke ụlọ ahụ, gụnyere ntọala, agụba, na akụkụ ndị ọzọ dị mkpa. Ndị ọkachamara na-ahụ maka ihe owuwu na-arụ ọrụ iji nweta nhazi nke ga-enwe ike ịkwado ibu na nrụgide niile e bu n’uche.\n   \n2. **Nyocha Ikike Ala**: A na-anwale ala iji chọpụta ike ya, ihe ya na ụkpụrụ ya. Nke a na-enyere aka ịmata ụdị ntọala kwesịrị ekwesị.\n   \n3. **Nhọrọ Ihe Owuwu**: A na-ahọrọ ihe owuwu dabere na ike ha, ịdịte aka, na nkwado ha na ọnọdụ ihu igwe na ihe ndị ọzọ dị mkpa.\n   \n4. **Nyocha Ihu Igwe na Ụdị Ala**: Nyocha nke ọnọdụ ihu igwe, dị ka okpomọkụ, mmiri ozuzo, na ikuku dị ike, yana ọdịdị ala dịka elu ala na ọdịiche n'ala, iji hụ na ntọala ahụ dabara adaba.\n\nMgbe ị na-ahọrọ ihe owuwu maka ntọala, a ga-atụle ihe ndị dị mkpa ndị a:\n\n1. **Ike Nrụgide Ala**: Nke a na-eme ka a mata nnọọ ụdị ihe ntọala kwesịrị ekwesị na nha ya. Ala nke nwere ike nrụgide dị ala ga-achọ ntọala pụrụ iche iji bulie ibu ahụ.\n   \n2. **Ọnọdụ Ihu Igwe**: Ihe ntọala kwesịrị ịbụ ihe ndị nwere ike iguzogide ọnọdụ ihu igwe dị iche iche, dị ka mmiri ozuzo na ọkụ, iji gbochie mmebi.\n   \n3. **Ọdịdị Ala**: A ghaghị ịtụle ọdịiche dị n'ala, gụnyere ugwu, ugwu, na ala dị larịị. Ụdị ala nwere ike ịchọ ntọala pụrụ iche, dị ka ntọala agbagoro na ala dị n'ugwu.\n\nUsoro a na-ejikarị eme ihe n'ịgbado ntọala n'ala na-adịghị ike gụnyere:\n\n1. **Ụdị Piles (Piles)**: Ejiri ọkpọkọ dị elu nke a na-emepụta site na ịgba ya na ala ma ọ bụ ịgbatị ya n’ala dị elu ruo mgbe ọ ruru ala siri ike.\n   \n2. **Raft Foundation**: Nke a bụ nnukwu slab nke na-ekesa ibu ụlọ n'ala niile. Ọ na-arụ ọrụ nke ọma na ala na-adịghị ike.\n\nTupu ịmalite usoro ịrụ ụlọ, ị ghaghị inwe ihe ọmụma zuru ezu banyere iwu obodo na mpaghara. Nke a na-agụnye:\n\n1. **Iwu Zoning**: Iwu ndị na-achịkwa otu enwere ike iji ala, gụnyere ụlọ ndị enwere ike ịrụ n'ókèala ahụ.\n   \n2. **Iwu Owuwu**: Ụkpụrụ ndị na-achịkwa usoro owuwu n’ụdị ụlọ niile iji hụ na nchekwa na ịdị mma.\n   \n3. **Ihe nlekọta na nkwenye**: A ga-achọ nkwenye sitere na ndị ọchịchị obodo maka atụmatụ owuwu dị iche iche, gụnyere ntọala.\n\nỊchọpụta na usoro ịtọ ntọala adabereghị nanị na ihe owuwu kamakwa na nchekwa na ịdịte aka nke ụlọ ahụ n’oge dị ogologo, ị ga-eme ihe ndị a:\n\n1. **Ọmịiko ala**: Mee ọmịiko ala zuru ezu iji chọpụta ike na ụkpụrụ ala.\n   \n2. **Nhazi Akwụkwọ**: Nhazi nke akwụkwọ owuwu nke ọma site n'aka ndị ọkachamara na-ahụ maka ihe owuwu.\n   \n3. **Nyocha na Nlekọta**: Nyocha na nlekọta mgbe niile n'oge owuwu iji hụ na a na-agbaso atụmatụ na ụkpụrụ ndị a tụrụ aro.\n   \n4. **Iji ihe ndị dị mma**: Hụ na ihe ndị ahụ dị elu na-adabara ọnọdụ ebe owuwu ahụ.\n\nSite n'ịgbaso usoro ndị a, ị ga-enwe ike ịrụ ntọala nke ga-abụ nke siri ike, dị mma, na-adịte aka, na-echekwa nchekwa ụlọ ahụ n'oge dị ogologo."
+        }
+      ],
+      "language": "Igbo",
+      "task": "flan_qa",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "Akwụkwọ ndekọ ihe owuwu ụlọ na-ekpuchi ọtụtụ akụkụ dị iche iche nke usoro ịrụ ụlọ. Kedu ihe bụ ọrụ ndị a na-arụ n'oge mmepe nkà na ụzụ ụlọ, na kedu ihe ndị dị mkpa ị ga-atụle mgbe ị na-ahọrọ ihe owuwu maka ntọala? Tụlee ihe ndị dị mkpa nke ike nrụgide ala, ọnọdụ ihu igwe, na ọdịdị ala. Gịnị bụ usoro a na-ejikarị eme ihe n'ịgbado ntọala n'ala na-adịghị ike? N'otu aka ahụ, kọwaa ihe ọmụma a chọrọ banyere iwu obodo na mpaghara tupu ịmalite usoro ahụ. Gịnịkachasị otú ị ga-esi chọpụta na usoro ịtọ ntọala adabereghị nanị na ihe owuwu kamakwa na nchekwa na ịdịte aka nke ụlọ ahụ n’oge dị ogologo?",
+      "output_assistant_reply": "N'oge mmepe nkà na ụzụ ụlọ, a na-arụ ọtụtụ ọrụ dị mkpa iji hụ na ụlọ ahụ dị mma, na-adịgide adịgide, ma na-ezute ihe ndị achọrọ. Ngwaọrụ ndị a na-agụnye:\n\n1. **Nhazi Ihe Owuwu**: Nke a na-agụnye ịhazi nhazi nke ụlọ ahụ, gụnyere ntọala, agụba, na akụkụ ndị ọzọ dị mkpa. Ndị ọkachamara na-ahụ maka ihe owuwu na-arụ ọrụ iji nweta nhazi nke ga-enwe ike ịkwado ibu na nrụgide niile e bu n’uche.\n   \n2. **Nyocha Ikike Ala**: A na-anwale ala iji chọpụta ike ya, ihe ya na ụkpụrụ ya. Nke a na-enyere aka ịmata ụdị ntọala kwesịrị ekwesị.\n   \n3. **Nhọrọ Ihe Owuwu**: A na-ahọrọ ihe owuwu dabere na ike ha, ịdịte aka, na nkwado ha na ọnọdụ ihu igwe na ihe ndị ọzọ dị mkpa.\n   \n4. **Nyocha Ihu Igwe na Ụdị Ala**: Nyocha nke ọnọdụ ihu igwe, dị ka okpomọkụ, mmiri ozuzo, na ikuku dị ike, yana ọdịdị ala dịka elu ala na ọdịiche n'ala, iji hụ na ntọala ahụ dabara adaba.\n\nMgbe ị na-ahọrọ ihe owuwu maka ntọala, a ga-atụle ihe ndị dị mkpa ndị a:\n\n1. **Ike Nrụgide Ala**: Nke a na-eme ka a mata nnọọ ụdị ihe ntọala kwesịrị ekwesị na nha ya. Ala nke nwere ike nrụgide dị ala ga-achọ ntọala pụrụ iche iji bulie ibu ahụ.\n   \n2. **Ọnọdụ Ihu Igwe**: Ihe ntọala kwesịrị ịbụ ihe ndị nwere ike iguzogide ọnọdụ ihu igwe dị iche iche, dị ka mmiri ozuzo na ọkụ, iji gbochie mmebi.\n   \n3. **Ọdịdị Ala**: A ghaghị ịtụle ọdịiche dị n'ala, gụnyere ugwu, ugwu, na ala dị larịị. Ụdị ala nwere ike ịchọ ntọala pụrụ iche, dị ka ntọala agbagoro na ala dị n'ugwu.\n\nUsoro a na-ejikarị eme ihe n'ịgbado ntọala n'ala na-adịghị ike gụnyere:\n\n1. **Ụdị Piles (Piles)**: Ejiri ọkpọkọ dị elu nke a na-emepụta site na ịgba ya na ala ma ọ bụ ịgbatị ya n’ala dị elu ruo mgbe ọ ruru ala siri ike.\n   \n2. **Raft Foundation**: Nke a bụ nnukwu slab nke na-ekesa ibu ụlọ n'ala niile. Ọ na-arụ ọrụ nke ọma na ala na-adịghị ike.\n\nTupu ịmalite usoro ịrụ ụlọ, ị ghaghị inwe ihe ọmụma zuru ezu banyere iwu obodo na mpaghara. Nke a na-agụnye:\n\n1. **Iwu Zoning**: Iwu ndị na-achịkwa otu enwere ike iji ala, gụnyere ụlọ ndị enwere ike ịrụ n'ókèala ahụ.\n   \n2. **Iwu Owuwu**: Ụkpụrụ ndị na-achịkwa usoro owuwu n’ụdị ụlọ niile iji hụ na nchekwa na ịdị mma.\n   \n3. **Ihe nlekọta na nkwenye**: A ga-achọ nkwenye sitere na ndị ọchịchị obodo maka atụmatụ owuwu dị iche iche, gụnyere ntọala.\n\nỊchọpụta na usoro ịtọ ntọala adabereghị nanị na ihe owuwu kamakwa na nchekwa na ịdịte aka nke ụlọ ahụ n’oge dị ogologo, ị ga-eme ihe ndị a:\n\n1. **Ọmịiko ala**: Mee ọmịiko ala zuru ezu iji chọpụta ike na ụkpụrụ ala.\n   \n2. **Nhazi Akwụkwọ**: Nhazi nke akwụkwọ owuwu nke ọma site n'aka ndị ọkachamara na-ahụ maka ihe owuwu.\n   \n3. **Nyocha na Nlekọta**: Nyocha na nlekọta mgbe niile n'oge owuwu iji hụ na a na-agbaso atụmatụ na ụkpụrụ ndị a tụrụ aro.\n   \n4. **Iji ihe ndị dị mma**: Hụ na ihe ndị ahụ dị elu na-adabara ọnọdụ ebe owuwu ahụ.\n\nSite n'ịgbaso usoro ndị a, ị ga-enwe ike ịrụ ntọala nke ga-abụ nke siri ike, dị mma, na-adịte aka, na-echekwa nchekwa ụlọ ahụ n'oge dị ogologo.",
+      "seed_prompt": "Nzọụkwụ mbụ n'iwu ụlọ na-agụnyekarị (1). ime ka ala dị ọcha.. (2). ịtọ ntọala.. (3). ịrụzi ihe owuwu ahụ. (4). wụnye utilities.. Azịza gị:",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents a topic and multiple choice question related to that topic, based upon the #Given Prompt# create a #New Prompt# by asking questions that require additional context other than the one provided in the topic.This will make it challenging as it will evaluate the knowledge someone has on the topic.\n#Given Prompt#:\nNzọụkwụ mbụ n'iwu ụlọ na-agụnyekarị (1). ime ka ala dị ọcha.. (2). ịtọ ntọala.. (3). ịrụzi ihe owuwu ahụ. (4). wụnye utilities.. Azịza gị:",
+      "task_evol_type": "NEED_FOR_CONTEXT",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 3,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "أكمل الجملة التالية بكل الخيارات الصحيحة: كيف تنحني سلك شنطة المعاطف للمحرقة الصغيرة. خيارات: استخدمي المزلاع لتثني سلك معطف في الموضع المطلوب، استخدم أظافرك لتثني سلك شنطة المعاطف في الموضع المطلوب، استخدمي عدة أدوات كالمفكات أو الكماشة لتثني سلك شنطة المعاطف في الموضع المطلوب، استخدمي يديك بحذر لتثني السلك إذا كان السلك ناعم وسهل الانحناء. الجواب:"
+        },
+        {
+          "role": "assistant",
+          "content": "كل الخيارات صحيحة."
+        }
+      ],
+      "language": "Ta'izzi-Adeni Arabic",
+      "task": "commonsense",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "أكمل الجملة التالية بكل الخيارات الصحيحة: كيف تنحني سلك شنطة المعاطف للمحرقة الصغيرة. خيارات: استخدمي المزلاع لتثني سلك معطف في الموضع المطلوب، استخدم أظافرك لتثني سلك شنطة المعاطف في الموضع المطلوب، استخدمي عدة أدوات كالمفكات أو الكماشة لتثني سلك شنطة المعاطف في الموضع المطلوب، استخدمي يديك بحذر لتثني السلك إذا كان السلك ناعم وسهل الانحناء. الجواب:",
+      "output_assistant_reply": "كل الخيارات صحيحة.",
+      "seed_prompt": "اكمل الجملة التالية بالخيار الافضل: كيف تنحني سلك شنطة المعاطف للمحرقة الصغيرة.  خيارات: استخدمي المزلاع لتثني سلك معطف في الموضع المطلوب. استخدم أظافرك لتثني سلك شنطة المعاطف في الموضع المطلوب.  الجواب:",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that involves commonsense physical reasoning, asking to finish a sentence with two possible options based upon the #Given Prompt# create a #New Prompt# in the same language by adding more options and asking to finish with all correct options.\n#Given Prompt#:\nاكمل الجملة التالية بالخيار الافضل: كيف تنحني سلك شنطة المعاطف للمحرقة الصغيرة.  خيارات: استخدمي المزلاع لتثني سلك معطف في الموضع المطلوب. استخدم أظافرك لتثني سلك شنطة المعاطف في الموضع المطلوب.  الجواب:",
+      "task_evol_type": "MORE_CHOICES",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 4,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "¿Por qué un alto porcentaje de nuestro cuerpo está compuesto por agua?.\n\nPor favor, responde en el mismo dialecto español."
+        },
+        {
+          "role": "assistant",
+          "content": "El agua es esencial para la vida y juega un papel crucial en muchas funciones corporales. En términos de composición física, alrededor del 60% del cuerpo humano está compuesto por agua. Esto se debe a varias razones:\n\n1. Regulación de la temperatura corporal: El agua ayuda a regular la temperatura corporal a través del sudor y la respiración.\n\n2. Lubricación: El agua actúa como un lubricante en el cuerpo. Ayuda a lubricar las articulaciones y los ojos, y permite la digestión y la absorción de nutrientes en el sistema gastrointestinal.\n\n3. Transporte de nutrientes: El agua es esencial para el transporte de nutrientes y oxígeno a las células del cuerpo. También ayuda a eliminar los desechos y las toxinas del cuerpo.\n\n4. Componente principal de las células: Las células del cuerpo humano, que son las unidades básicas de la vida, están llenas de agua. El agua es necesaria para que las células del cuerpo funcionen correctamente.\n\n5. Reacciones químicas: Muchas reacciones químicas que ocurren en el cuerpo necesitan agua para tener lugar.\n\nPor lo tanto, debido a estas y muchas otras funciones vitales, un alto porcentaje de nuestro cuerpo está compuesto por agua."
+        },
+        {
+          "role": "user",
+          "content": "Tu respuesta es un poco compleja. ¿Podrías proporcionar una explicación más sencilla y detallada sobre por qué un alto porcentaje de nuestro cuerpo está compuesto por agua?"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Claro, lo siento si la respuesta anterior era un poco complicada! Trataré de explicarlo de manera más sencilla.\n\nNuestros cuerpos necesitan agua para hacer casi todo. Aquí hay algunas razones:\n\n1. Nuestras células, que son como pequeños edificios que componen nuestro cuerpo, necesitan agua para funcionar correctamente.\n\n2. El agua también ayuda a mantener nuestra temperatura corporal. Cuando hace calor, sudamos, y ese sudor es agua que se evapora para ayudarnos a enfriarnos.\n\n3. Cuando comemos, nuestro cuerpo usa agua para ayudar a descomponer la comida y absorber los nutrientes que necesita.\n\n4. El agua también ayuda a mover cosas alrededor de nuestro cuerpo. Piensa en ello como un río que lleva nutrientes a diferentes partes de nuestro cuerpo y también lleva los desechos para que puedan ser eliminados.\n\n5. Además, el agua actúa como un cojín y un lubricante para nuestras articulaciones y órganos, permitiéndoles moverse y trabajar sin dañarse entre sí.\n\nAsí que, en resumen, el agua es muy importante para que nuestro cuerpo funcione correctamente, ¡por eso tenemos tanta en nuestro cuerpo!"
+        }
+      ],
+      "language": "Spanish",
+      "task": "generic",
+      "no_of_turns": 2,
+      "evolved_user_prompt": "¿Por qué un alto porcentaje de nuestro cuerpo está compuesto por agua?.\n\nPor favor, responde en el mismo dialecto español.",
+      "output_assistant_reply": "El agua es esencial para la vida y juega un papel crucial en muchas funciones corporales. En términos de composición física, alrededor del 60% del cuerpo humano está compuesto por agua. Esto se debe a varias razones:\n\n1. Regulación de la temperatura corporal: El agua ayuda a regular la temperatura corporal a través del sudor y la respiración.\n\n2. Lubricación: El agua actúa como un lubricante en el cuerpo. Ayuda a lubricar las articulaciones y los ojos, y permite la digestión y la absorción de nutrientes en el sistema gastrointestinal.\n\n3. Transporte de nutrientes: El agua es esencial para el transporte de nutrientes y oxígeno a las células del cuerpo. También ayuda a eliminar los desechos y las toxinas del cuerpo.\n\n4. Componente principal de las células: Las células del cuerpo humano, que son las unidades básicas de la vida, están llenas de agua. El agua es necesaria para que las células del cuerpo funcionen correctamente.\n\n5. Reacciones químicas: Muchas reacciones químicas que ocurren en el cuerpo necesitan agua para tener lugar.\n\nPor lo tanto, debido a estas y muchas otras funciones vitales, un alto porcentaje de nuestro cuerpo está compuesto por agua.",
+      "seed_prompt": "¿Por qué un gran porcentaje de nuestro cuerpo es agua?.",
+      "task_evol_prompt": "You are a brilliant Spanish native speaker. Rewrite #Given Prompt# by changing the dialect to Spanish and create #New Prompt#. Finally, ask to respond in the same Spanish dialect. Write the #New Prompt# prompt in Spanish.\n\n#Given Prompt#:\n¿Por qué un gran porcentaje de nuestro cuerpo es agua?.\n",
+      "task_evol_type": "DIALECT",
+      "evolved_multiturn_prompt": [
+        "Tu respuesta es un poco compleja. ¿Podrías proporcionar una explicación más sencilla y detallada sobre por qué un alto porcentaje de nuestro cuerpo está compuesto por agua?"
+      ],
+      "multiturn_evol_type": [
+        "CLARIFICATION"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": "- The follow-up instruction must ask for clarification as the chatbot may provide a complex or unclear response, ask for clarification to encourage it to expand on its answer.",
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "پاساژ: آپلود از راه دور توسط برخی از سرویس های میزبانی فایل آنلاین استفاده می شود. همچنین زمانی استفاده می شود که کامپیوتر محلی دارای اتصال کند به سیستم های از راه دور است ، اما آنها اتصال سریع بین آنها دارند. بدون قابلیت آپلود از راه دور ، داده ها باید ابتدا به میزبان محلی بارگیری شوند و سپس به سرور فایل میزبانی از راه دور آپلود شوند ، هر دو بار در اتصال کند.\n\nسوال: فرض کنید شما یک فایل بزرگ دارید که باید به سرور فایل میزبانی از راه دور آپلود شود. اتصال اینترنت شما کند است اما سرورهای میزبانی فایل آنلاین دارای اتصال سریع بین خود هستند. چه مزایایی دارد اگر از قابلیت آپلود از راه دور استفاده کنید و این فرایند را توضیح دهید؟"
+        },
+        {
+          "role": "assistant",
+          "content": "اگر شما از قابلیت آپلود از راه دور استفاده کنید، مزایای زیر را خواهید داشت:\n\n1. **صرفه‌جویی در زمان**: به جای اینکه فایل بزرگ ابتدا به کامپیوتر شما بارگیری شود و سپس به سرور فایل میزبانی از راه دور آپلود شود، مستقیماً از یک سرور به سرور دیگر منتقل می‌شود. این باعث صرفه‌جویی در زمان می‌شود زیرا نیاز به دو بار انتقال داده از طریق اتصال کند شما از بین می‌رود.\n\n2. **کاهش استفاده از پهنای باند محلی**: از آنجایی که فایل به جای اینکه از طریق اینترنت شما عبور کند، بین سرورهای با اتصال سریع منتقل می‌شود، پهنای باند محلی شما کمتر مصرف می‌شود. این می‌تواند برای سایر فعالیت‌های آنلاین شما مفید باشد.\n\n3. **کاهش بار روی سیستم محلی**: چون فایل‌ها مستقیماً بین سرورها منتقل می‌شوند، سیستم محلی شما نیازی به پردازش یا ذخیره موقت فایل ندارد. این می‌تواند به کاهش بار روی سیستم شما و افزایش کارایی آن کمک کند.\n\nفرایند آپلود از راه دور به این صورت است:\n1. **انتخاب فایل مقصد**: شما لینک فایل بزرگی که می‌خواهید آپلود کنید را به سرویس میزبانی فایل آنلاین می‌دهید.\n2. **درخواست انتقال**: سرویس میزبانی فایل آنلاین درخواست انتقال فایل را پردازش می‌کند.\n3. **انتقال مستقیم بین سرورها**: سرور میزبانی فایل آنلاین، فایل را مستقیماً از سرور منبع به سرور مقصد منتقل می‌کند. این انتقال بین سرورهایی صورت می‌گیرد که اتصال سریعی بین خود دارند.\n4. **تکمیل آپلود**: پس از اتمام انتقال، فایل در سرور مقصد آپلود شده و آماده استفاده می‌شود.\n\nاین روش به طور قابل توجهی زمان و منابع را بهینه می‌کند و تجربه کاربری بهتری را ارائه می‌دهد."
+        }
+      ],
+      "language": "Iranian Persian",
+      "task": "mlqa",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "پاساژ: آپلود از راه دور توسط برخی از سرویس های میزبانی فایل آنلاین استفاده می شود. همچنین زمانی استفاده می شود که کامپیوتر محلی دارای اتصال کند به سیستم های از راه دور است ، اما آنها اتصال سریع بین آنها دارند. بدون قابلیت آپلود از راه دور ، داده ها باید ابتدا به میزبان محلی بارگیری شوند و سپس به سرور فایل میزبانی از راه دور آپلود شوند ، هر دو بار در اتصال کند.\n\nسوال: فرض کنید شما یک فایل بزرگ دارید که باید به سرور فایل میزبانی از راه دور آپلود شود. اتصال اینترنت شما کند است اما سرورهای میزبانی فایل آنلاین دارای اتصال سریع بین خود هستند. چه مزایایی دارد اگر از قابلیت آپلود از راه دور استفاده کنید و این فرایند را توضیح دهید؟",
+      "output_assistant_reply": "اگر شما از قابلیت آپلود از راه دور استفاده کنید، مزایای زیر را خواهید داشت:\n\n1. **صرفه‌جویی در زمان**: به جای اینکه فایل بزرگ ابتدا به کامپیوتر شما بارگیری شود و سپس به سرور فایل میزبانی از راه دور آپلود شود، مستقیماً از یک سرور به سرور دیگر منتقل می‌شود. این باعث صرفه‌جویی در زمان می‌شود زیرا نیاز به دو بار انتقال داده از طریق اتصال کند شما از بین می‌رود.\n\n2. **کاهش استفاده از پهنای باند محلی**: از آنجایی که فایل به جای اینکه از طریق اینترنت شما عبور کند، بین سرورهای با اتصال سریع منتقل می‌شود، پهنای باند محلی شما کمتر مصرف می‌شود. این می‌تواند برای سایر فعالیت‌های آنلاین شما مفید باشد.\n\n3. **کاهش بار روی سیستم محلی**: چون فایل‌ها مستقیماً بین سرورها منتقل می‌شوند، سیستم محلی شما نیازی به پردازش یا ذخیره موقت فایل ندارد. این می‌تواند به کاهش بار روی سیستم شما و افزایش کارایی آن کمک کند.\n\nفرایند آپلود از راه دور به این صورت است:\n1. **انتخاب فایل مقصد**: شما لینک فایل بزرگی که می‌خواهید آپلود کنید را به سرویس میزبانی فایل آنلاین می‌دهید.\n2. **درخواست انتقال**: سرویس میزبانی فایل آنلاین درخواست انتقال فایل را پردازش می‌کند.\n3. **انتقال مستقیم بین سرورها**: سرور میزبانی فایل آنلاین، فایل را مستقیماً از سرور منبع به سرور مقصد منتقل می‌کند. این انتقال بین سرورهایی صورت می‌گیرد که اتصال سریعی بین خود دارند.\n4. **تکمیل آپلود**: پس از اتمام انتقال، فایل در سرور مقصد آپلود شده و آماده استفاده می‌شود.\n\nاین روش به طور قابل توجهی زمان و منابع را بهینه می‌کند و تجربه کاربری بهتری را ارائه می‌دهد.",
+      "seed_prompt": "پاساژ: آپلود از راه دور توسط برخی از سرویس های میزبانی فایل آنلاین استفاده می شود. همچنین زمانی استفاده می شود که کامپیوتر محلی دارای اتصال کند به سیستم های از راه دور است ، اما آنها اتصال سریع بین آنها دارند. بدون قابلیت آپلود از راه دور ، داده ها باید ابتدا به میزبان محلی بارگیری شوند و سپس به سرور فایل میزبانی از راه دور آپلود شوند ، هر دو بار در اتصال کند. سوال: چه سرویس های آنلاین از آپلود از راه دور استفاده می کنند؟",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents an article and a question related to that article, based upon the #Given Prompt# create a #New Prompt# by asking  that require multistep reasoning processes, where participants need to follow a sequence of logical steps to arrive at the correct answe.\n#Given Prompt#:\nپاساژ: آپلود از راه دور توسط برخی از سرویس های میزبانی فایل آنلاین استفاده می شود. همچنین زمانی استفاده می شود که کامپیوتر محلی دارای اتصال کند به سیستم های از راه دور است ، اما آنها اتصال سریع بین آنها دارند. بدون قابلیت آپلود از راه دور ، داده ها باید ابتدا به میزبان محلی بارگیری شوند و سپس به سرور فایل میزبانی از راه دور آپلود شوند ، هر دو بار در اتصال کند. سوال: چه سرویس های آنلاین از آپلود از راه دور استفاده می کنند؟",
+      "task_evol_type": "MORE_REASONING",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 6,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "هيٺ ڏنل بيت ڏانهن اشارو ڪريو ۽ پوءِ ساڳئي ٻوليءَ ۾ سوال جو جواب ڏيو:  ٽولاجي ۽ گاوتو تانامبوگو جي جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي ، جنهن ۾ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ جنگ ٿي. مارين) زميني فوجون. اهو 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿيو ، گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ دوران.  سوال: ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟"
+        },
+        {
+          "role": "assistant",
+          "content": "ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي ڇو ته اهو ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي. اهو جنگ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ ٿي ويو، جنهن ۾ زميني فوجون جي جنگ ٿي وئي. اهو جنگ 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿي ويو، جنهن ۾ گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ ٿي وئي. اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو ڇو ته اهو اتحادين جي فتح جي بنياد ڪئي وئي، جنهن ۾ اتحادين جي بحري قوت جي بحالي ۽ جاپاني بحري قوت جي ڪمزوري سان گڏ جڏهن تي اتحادين جي فتح ٿي سگهي ٿي."
+        },
+        {
+          "role": "user",
+          "content": "جيڪڏهن توهان ڪنهن به ڪوشش ڪئي هجي ته توهان چوندا اهي جنگ جي هڪ زميني جنگ جو معني آهي. جيڪڏهن توهان ڪنهن به مهم ڪارڪردگي ڏيڻ چاهيو ٿا ته توهان ڪير ڪو مثال ڏي سگھو ٿا؟"
+        },
+        {
+          "role": "assistant",
+          "content": "هڪ زميني جنگ جي مثال ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ آهي. اهو ٻي عالمي جنگ جي پئسفڪ مهم جي زميني جنگ هئي. اهي جنگ 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿيو. اهي جنگ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ ٿي وئي. \n\nهيٺ اهو جنگ جو هڪ مهم ڪارڪردگي ڏنو ويو آهي:\n\n- جنگ جي شروع ۾، جاپاني فوج گڏ جڏهن تي مضبوط قدم رکھيو هو ، جتي اتحادين کي ڇاڇڻ کان روڪڻ لاءِ ڪو بي چونڊ نہ هو.\n\n- اتحادين جو هڪ مهم ڪاميابي ، گادالڪينال ۾ انھن جي لينڊنگ جي ڪاميابي ، جاپان کي ڪنڊڙيون جي اپڻي بحري قوت کان ڪڇڙيو ، جنهن کان اهو اپڻي بحري قوت کي مزيد ڪمزور ڪري سگهو ٿو.\n\n- انھي جنگ ۾، اتحادين جي بحري قوت جي بحالي ۽ جاپاني بحري قوت جي ڪمزوري سان گڏ ، اتحادين کي ٻيو وڙيون جي لاءِ موقع مهيا ڪيو.\n\n- اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي زميني جنگ ڀريو ويو، جنهن ميں جاپاني بحري قوت کي مڪمل طور تي ڪمزور ڪيو ويو ۽ اتحادين جي بحري قوت کي مزيد مضبوط ڪيو ويو."
+        },
+        {
+          "role": "user",
+          "content": "چيتاڻي ٿو ڇا ساڳئي ٻوليءَ ۾ مون کي ٽولاجي ۽ گاوتو تانامبوگو جي جنگ جي تفصيل ڄاڻيو ويو هو. هاڻي، توهان ٿا چوندا اها تفصيل مون کي ڀئي نوٽيفڪيشن ۾ ڏيو، جنهن ۾ ٽولاجي ۽ گاوتو تانامبوگو جي جنگ جو سبب، ڪيتري وڏو بها، ۽ جي اثرات شامل ٿي ٿا."
+        },
+        {
+          "role": "assistant",
+          "content": "ٽولاجي ۽ گاوتو تانامبوگو جي جنگ جو سبب:\n- اهو جنگ ٻي عالمي جنگ جي دوران جاپان ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ پيدا ٿيو. جاپان جيڪو ڪچهريو پيچ ڪٺي سگهجي ته اهو اتحادين جي سپلائي لائينز ۽ ڪميونڪيشن کي ڪاٽي سگهي ٿو.\n\nٽولاجي ۽ گاوتو تانامبوگو جي جنگ جي وڏي:\n- اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي زميني جنگ ڀريو ويو. اهو جنگ مڪمل طور تي بحري قوت جي معرڪو ۾ ٿي وئي. جاپاني بحري قوت ڪمزور ٿي وئي ۽ اتحادين جي بحري قوت مزيد مضبوط ٿي وئي.\n\nٽولاجي ۽ گاوتو تانامبوگو جي جنگ جا اثرات:\n- اهو جنگ ٻي عالمي جنگ جي نتيجي ۾ ڪئي وڏي تبديليون ڪيئي وئي. جاپاني بحري قوت جي ڪمزوري سان گڏ اتحادين جي بحري قوت مزيد مضبوط ٿي وئي. اتحادين کي آسٽريليا ۽ نيوزيلينڊ کي خطري کان مڪمل طور تي بچاڻ ۾ ڪاميابي حاصل ٿي.\n- جنگ جي نتيجي ۾، جاپاني بحري قوت جي ڪمزوري جي وڌيڪ کيشف ٿيو. اتحادين جي بحري قوت جو مزيد استعمال ٿيو ۽ انھن کي مزيد مضبوطي حاصل ٿي."
+        }
+      ],
+      "language": "Sindhi",
+      "task": "generic",
+      "no_of_turns": 3,
+      "evolved_user_prompt": "هيٺ ڏنل بيت ڏانهن اشارو ڪريو ۽ پوءِ ساڳئي ٻوليءَ ۾ سوال جو جواب ڏيو:  ٽولاجي ۽ گاوتو تانامبوگو جي جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي ، جنهن ۾ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ جنگ ٿي. مارين) زميني فوجون. اهو 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿيو ، گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ دوران.  سوال: ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟ ڇا اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو؟",
+      "output_assistant_reply": "ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي ڇو ته اهو ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي. اهو جنگ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ ٿي ويو، جنهن ۾ زميني فوجون جي جنگ ٿي وئي. اهو جنگ 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿي ويو، جنهن ۾ گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ ٿي وئي. اهو جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ ڀريو ويو ڇو ته اهو اتحادين جي فتح جي بنياد ڪئي وئي، جنهن ۾ اتحادين جي بحري قوت جي بحالي ۽ جاپاني بحري قوت جي ڪمزوري سان گڏ جڏهن تي اتحادين جي فتح ٿي سگهي ٿي.",
+      "seed_prompt": "هيٺ ڏنل بيت ڏانهن اشارو ڪريو ۽ پوءِ ساڳئي ٻوليءَ ۾ سوال جو جواب ڏيو:  ٽولاجي ۽ گاوتو تانامبوگو جي جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي ، جنهن ۾ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ جنگ ٿي. مارين) زميني فوجون. اهو 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿيو ، گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ دوران.  سوال: ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي؟",
+      "task_evol_prompt": "If #Given Prompt# can be solved with just a few simple thinking processes, rewrite it to explicitly request multi-step reasoning, and create #New Prompt#. Write the #New Prompt# in Sindhi.\n\n#Given Prompt#:\nهيٺ ڏنل بيت ڏانهن اشارو ڪريو ۽ پوءِ ساڳئي ٻوليءَ ۾ سوال جو جواب ڏيو:  ٽولاجي ۽ گاوتو تانامبوگو جي جنگ ٻي عالمي جنگ جي پئسفڪ مهم جي هڪ زميني جنگ هئي ، جنهن ۾ شاهي جاپاني بحري فوج ۽ اتحادين (خاص طور تي آمريڪا) جي وچ ۾ جنگ ٿي. مارين) زميني فوجون. اهو 7 کان 9 آگسٽ 1942 تائين سليمان ٻيٽ تي ٿيو ، گادالڪينال مهم ۾ اتحادين جي شروعاتي لينڊنگ دوران.  سوال: ٽولاجي ۽ گاوتو-تانامبوگو جي جنگ سمنڊ ۾ وڙهي وئي؟\n",
+      "task_evol_type": "INCREASE_REASONING",
+      "evolved_multiturn_prompt": [
+        "جيڪڏهن توهان ڪنهن به ڪوشش ڪئي هجي ته توهان چوندا اهي جنگ جي هڪ زميني جنگ جو معني آهي. جيڪڏهن توهان ڪنهن به مهم ڪارڪردگي ڏيڻ چاهيو ٿا ته توهان ڪير ڪو مثال ڏي سگھو ٿا؟",
+        "چيتاڻي ٿو ڇا ساڳئي ٻوليءَ ۾ مون کي ٽولاجي ۽ گاوتو تانامبوگو جي جنگ جي تفصيل ڄاڻيو ويو هو. هاڻي، توهان ٿا چوندا اها تفصيل مون کي ڀئي نوٽيفڪيشن ۾ ڏيو، جنهن ۾ ٽولاجي ۽ گاوتو تانامبوگو جي جنگ جو سبب، ڪيتري وڏو بها، ۽ جي اثرات شامل ٿي ٿا."
+      ],
+      "multiturn_evol_type": [
+        "CLARIFICATION",
+        "RECALL_INFORMATION"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": "- The follow-up instruction must ask for clarification as the chatbot may provide a complex or unclear response, ask for clarification to encourage it to expand on its answer.",
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        },
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": "- The follow-up instruction must ask the chatbot to recall the details of the earlier turns in the conversation.",
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Үн кандай ортоңку чөйрө аркылуу тарайт? Үндүн таралышы үчүн материалдардын түрлөрү кандай роль ойнойт жана вакуумда үн таралышы мүмкүнбү? Эмне үчүн?"
+        },
+        {
+          "role": "assistant",
+          "content": "Үн механикалык толкун болуп саналат жана ал таралышы үчүн ортоңку чөйрө (материал) керек. Үн абада, сууда жана катуу заттарда, мисалы, металлдарда жана жыгачта таралышы мүмкүн. Бул материалдар үндүн таралышы үчүн зарыл болгон молекулаларды камтыйт жана үндүн энергиясын бир молекуладагысынан экинчисине өткөрүп берет.\n\n### Материалдардын түрлөрү жана үндүн таралышы\n1. **Газдар (аба):** Үн абада молекулалардын титирөөсү аркылуу таралат. Абада молекулалардын ортосундагы аралык чоң болгондуктан, үндүн ылдамдыгы салыштырмалуу жай болот, орто эсеп менен алганда 343 м/с (метр/секунда) ченинде.\n   \n2. **Суюктуктар (суу):** Сууга караганда молекулалар тыгызыраак жайгашкандыктан, үн суунун ичинде тезирээк таралат. Мисалы, суунун ичинде үндүн ылдамдыгы орто эсеп менен 1482 м/с.\n\n3. **Катуу заттар:** Катуу заттарда молекулалар эң тыгыз жайгашкан, ошондуктан үндүн ылдамдыгы бул материалдарда эң чоң болот. Мисалы, болотто үндүн ылдамдыгы болжол менен 5960 м/с.\n\n### Вакуумда үн таралышы мүмкүнбү?\nЖок, вакуумда үн таралышы мүмкүн эмес. Вакуум — бул молекулалары же атомдору дээрлик жок мейкиндик. Үн механикалык толкун катары бир молекулага таянат жана молекулалар аралыкта энергияны өткөрө албаган шартта тарала албайт. Вакуумда молекулалар жок болгондуктан, үндүн таралышы мүмкүн эмес.\n\n**Кыскача айтканда:** Үн таралышы үчүн ортоңку чөйрө керек, ал эми материалдардын түрлөрү жана тыгыздыгы үндүн таралуу ылдамдыгына таасир этет. Вакуумда молекулалар жок болгондуктан, үн тарала албайт."
+        }
+      ],
+      "language": "Kirghiz",
+      "task": "flan_qa",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "Үн кандай ортоңку чөйрө аркылуу тарайт? Үндүн таралышы үчүн материалдардын түрлөрү кандай роль ойнойт жана вакуумда үн таралышы мүмкүнбү? Эмне үчүн?",
+      "output_assistant_reply": "Үн механикалык толкун болуп саналат жана ал таралышы үчүн ортоңку чөйрө (материал) керек. Үн абада, сууда жана катуу заттарда, мисалы, металлдарда жана жыгачта таралышы мүмкүн. Бул материалдар үндүн таралышы үчүн зарыл болгон молекулаларды камтыйт жана үндүн энергиясын бир молекуладагысынан экинчисине өткөрүп берет.\n\n### Материалдардын түрлөрү жана үндүн таралышы\n1. **Газдар (аба):** Үн абада молекулалардын титирөөсү аркылуу таралат. Абада молекулалардын ортосундагы аралык чоң болгондуктан, үндүн ылдамдыгы салыштырмалуу жай болот, орто эсеп менен алганда 343 м/с (метр/секунда) ченинде.\n   \n2. **Суюктуктар (суу):** Сууга караганда молекулалар тыгызыраак жайгашкандыктан, үн суунун ичинде тезирээк таралат. Мисалы, суунун ичинде үндүн ылдамдыгы орто эсеп менен 1482 м/с.\n\n3. **Катуу заттар:** Катуу заттарда молекулалар эң тыгыз жайгашкан, ошондуктан үндүн ылдамдыгы бул материалдарда эң чоң болот. Мисалы, болотто үндүн ылдамдыгы болжол менен 5960 м/с.\n\n### Вакуумда үн таралышы мүмкүнбү?\nЖок, вакуумда үн таралышы мүмкүн эмес. Вакуум — бул молекулалары же атомдору дээрлик жок мейкиндик. Үн механикалык толкун катары бир молекулага таянат жана молекулалар аралыкта энергияны өткөрө албаган шартта тарала албайт. Вакуумда молекулалар жок болгондуктан, үндүн таралышы мүмкүн эмес.\n\n**Кыскача айтканда:** Үн таралышы үчүн ортоңку чөйрө керек, ал эми материалдардын түрлөрү жана тыгыздыгы үндүн таралуу ылдамдыгына таасир этет. Вакуумда молекулалар жок болгондуктан, үн тарала албайт.",
+      "seed_prompt": "Үн бир Төмөнкүлөрдүн ичинен тандаңыз: Катуу +суюктук +газ + вакуум",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents a topic and multiple choice question related to that topic, based upon the #Given Prompt# create a #New Prompt# by asking questions that require additional context other than the one provided in the topic.This will make it challenging as it will evaluate the knowledge someone has on the topic.\n#Given Prompt#:\nҮн бир Төмөнкүлөрдүн ичинен тандаңыз: Катуу +суюктук +газ + вакуум",
+      "task_evol_type": "NEED_FOR_CONTEXT",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 8,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Scrivi un breve paragrafo descrivendo il fiume Po, le sue caratteristiche principali e la sua importanza per l'Italia. Inizia il tuo paragrafo con: \"Il fiume Po è ...\""
+        },
+        {
+          "role": "assistant",
+          "content": "Il fiume Po è il più lungo fiume italiano, con una lunghezza di 652 km. Nasce in Piemonte, dal Monviso, e sfocia nel Mar Adriatico, attraversando diverse regioni del Nord Italia come Lombardia, Emilia-Romagna e Veneto. Il Po è un elemento fondamentale per l'economia italiana, in quanto le sue acque sono utilizzate per l'irrigazione di vasti terreni agricoli, per la produzione di energia idroelettrica e per la navigazione. Inoltre, il suo bacino idrografico, il più esteso in Italia, ospita importanti città come Torino e Ferrara. Il fiume Po è anche un importante habitat per molte specie di pesci e uccelli, contribuendo alla biodiversità del paese."
+        },
+        {
+          "role": "user",
+          "content": "Potresti approfondire ulteriormente su come il fiume Po influisce sull'agricoltura nella regione del Nord Italia? Inoltre, potresti fornire esempi specifici di città che beneficiano della sua presenza?"
+        },
+        {
+          "role": "assistant",
+          "content": "Il fiume Po ha un ruolo cruciale per l'agricoltura del Nord Italia, in particolare per le regioni pianeggianti della Pianura Padana, una delle aree più fertili e produttive del paese. Grazie al suo vasto bacino idrografico e alle numerose derivazioni e canali che ne derivano, il Po fornisce l'acqua necessaria per irrigare colture estensive come riso, mais, frumento e soia. La coltivazione del riso, per esempio, è particolarmente concentrata nella provincia di Vercelli e Pavia, dove l'abbondanza di acqua del Po è essenziale per mantenere i campi allagati necessari per questa coltura.\n\nOltre all'agricoltura, il Po è fondamentale anche per l'industria e per il rifornimento idrico delle città. Tra le città che beneficiano significativamente della presenza del Po ci sono Torino, Piacenza, Cremona, Ferrara e Venezia. Torino, situata vicino alla sorgente del fiume, utilizza le acque del Po per diversi usi industriali e come fonte principale di acqua potabile. Ferrara, più a valle, sfrutta il fiume per l'irrigazione agricola e per la sua industria alimentare. Anche Venezia è influenzata dal Po, nonostante la sua lontananza dal corso principale del fiume, poiché le acque del Po contribuiscono a regolare i delicati equilibri idrogeologici della laguna veneta.\n\nIn sintesi, il fiume Po non solo supporta direttamente l'agricoltura attraverso l'irrigazione ma contribuisce anche a sostenere l'economia regionale e la vita quotidiana nelle città del nord Italia attraverso il suo impatto sull'industria, sul rifornimento idrico e sulla gestione ambientale."
+        },
+        {
+          "role": "user",
+          "content": "Basandoti sulle informazioni che hai fornito, potresti elaborare quali sono gli impatti ambientali principali derivanti dall'uso del fiume Po? Inoltre, descrivi come le comunità locali interagiscono con il fiume e quali tradizioni potrebbero essere associate a esso."
+        },
+        {
+          "role": "assistant",
+          "content": "Gli impatti ambientali derivanti dall'uso intensivo del fiume Po sono notevoli e variegati. Uno dei principali è l'inquinamento, causato dalle attività industriali, agricole e urbane. Le sostanze inquinanti come pesticidi, fertilizzanti chimici e scarichi industriali possono finire nelle acque del fiume, influenzando negativamente la qualità dell'acqua e la salute degli ecosistemi acquatici. Inoltre, l'estrazione eccessiva di acqua per l'irrigazione e le necessità urbane riduce il flusso naturale del fiume, il che può portare a una diminuzione della biodiversità, alterazione degli habitat e problemi di sedimentazione.\n\nUn altro impatto ambientale significativo è il rischio di alluvioni, aggravato dalla modifica dei corsi d'acqua e dalla costruzione di infrastrutture lungo le sue rive. Questi cambiamenti possono alterare il regime idrologico naturale del Po e aumentare la vulnerabilità delle aree circostanti a eventi alluvionali estremi.\n\nLe comunità locali lungo il Po hanno sviluppato nel tempo una profonda connessione con il fiume, sia per necessità economiche che per tradizione culturale. Il Po è visto come una risorsa vitale ma anche come parte integrante dell'identità regionale. Ad esempio, la pesca nel Po è stata tradizionalmente una pratica importante per molte comunità fluviali, e specie come l'anguilla e il siluro sono considerate prelibatezze locali.\n\nLe tradizioni culturali includono anche eventi e festival legati al fiume. Ad esempio, in alcune località si tengono regate e competizioni di canottaggio che celebrano le capacità di navigazione e la storia fluviale della regione. Inoltre, il paesaggio fluviale del Po ha ispirato numerosi artisti e poeti, che hanno immortalato la sua bellezza e la sua forza nelle loro opere.\n\nIn risposta alle sfide ambientali, ci sono stati sforzi per implementare pratiche di gestione sostenibile del fiume, inclusi progetti di ripristino ecologico, miglioramento dei sistemi di trattamento delle acque reflue e campagne di sensibilizzazione sulla necessità di ridurre l'inquinamento e conservare le risorse idriche. Queste iniziative mirano a bilanciare le necessità umane con la protezione e la valorizzazione degli ambienti naturali del Po."
+        }
+      ],
+      "language": "Italian",
+      "task": "generic",
+      "no_of_turns": 3,
+      "evolved_user_prompt": "Scrivi un breve paragrafo descrivendo il fiume Po, le sue caratteristiche principali e la sua importanza per l'Italia. Inizia il tuo paragrafo con: \"Il fiume Po è ...\"",
+      "output_assistant_reply": "Il fiume Po è il più lungo fiume italiano, con una lunghezza di 652 km. Nasce in Piemonte, dal Monviso, e sfocia nel Mar Adriatico, attraversando diverse regioni del Nord Italia come Lombardia, Emilia-Romagna e Veneto. Il Po è un elemento fondamentale per l'economia italiana, in quanto le sue acque sono utilizzate per l'irrigazione di vasti terreni agricoli, per la produzione di energia idroelettrica e per la navigazione. Inoltre, il suo bacino idrografico, il più esteso in Italia, ospita importanti città come Torino e Ferrara. Il fiume Po è anche un importante habitat per molte specie di pesci e uccelli, contribuendo alla biodiversità del paese.",
+      "seed_prompt": "Completa la seguente frase:\n\"Il fiume Po è ...\"",
+      "task_evol_prompt": "Slightly increase the depth and breadth of #Given Prompt#, and create #New Prompt#. Write the #New Prompt# in Italian.\n\n#Given Prompt#:\nCompleta la seguente frase:\n\"Il fiume Po è ...\"\n",
+      "task_evol_type": "DEEPEN",
+      "evolved_multiturn_prompt": [
+        "Potresti approfondire ulteriormente su come il fiume Po influisce sull'agricoltura nella regione del Nord Italia? Inoltre, potresti fornire esempi specifici di città che beneficiano della sua presenza?",
+        "Basandoti sulle informazioni che hai fornito, potresti elaborare quali sono gli impatti ambientali principali derivanti dall'uso del fiume Po? Inoltre, descrivi come le comunità locali interagiscono con il fiume e quali tradizioni potrebbero essere associate a esso."
+      ],
+      "multiturn_evol_type": [
+        "CLARIFICATION",
+        "OPEN_ENDED_QUESTIONS"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": "- The follow-up instruction must ask for clarification as the chatbot may provide a complex or unclear response, ask for clarification to encourage it to expand on its answer.",
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        },
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": "- The follow-up instruction must ask open-ended questions that require more detailed and thoughtful responses, encouraging the chatbot to provide more information and keep the conversation going.",
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ποιας φύσεως ηλεκτροστατική αλληλεπίδραση λαμβάνει χώρα σε ένα τρανζίστορ πεδίου-εφέ; Λαμβάνοντας υπ' όψιν την προαναφερθείσα ερώτηση, συντάξτε ένα πλαίσιο που ενσωματώνει την απάντηση. Μπορεί να αποτελείται από 1 έως 20 προτάσεις. Συμπέρασμα:"
+        },
+        {
+          "role": "assistant",
+          "content": "Σε ένα τρανζίστορ πεδίου-εφέ (FET), η ηλεκτροστατική αλληλεπίδραση βασίζεται στη διαμόρφωση του ηλεκτρικού πεδίου μέσω της πύλης (gate), το οποίο ελέγχει τη ροή των ηλεκτρονίων ή των οπών στο κανάλι μεταξύ της πηγής (source) και της αποχέτευσης (drain). Η πύλη είναι χωρισμένη από το κανάλι μέσω ενός μονωτή (συνήθως οξείδιο του πυριτίου σε MOSFET), και όταν εφαρμόζεται τάση στην πύλη, δημιουργεί ένα ηλεκτρικό πεδίο που είτε προκαλεί συσσώρευση είτε εκκένωση φορέων φορτίου στο κανάλι. Αυτός ο έλεγχος της συγκέντρωσης των φορέων φορτίου μέσω της ηλεκτροστατικής αλληλεπίδρασης επιτρέπει τη ρύθμιση της αγωγιμότητας του καναλιού και, κατ' επέκταση, τον έλεγχο του ρεύματος που ρέει μεταξύ της πηγής και της αποχέτευσης.\n\nΣυμπέρασμα: Η ηλεκτροστατική αλληλεπίδραση σε ένα τρανζίστορ πεδίου-εφέ είναι κρίσιμη για τη λειτουργία του, καθώς επιτρέπει τον έλεγχο της ροής του ρεύματος μέσω της διαμόρφωσης του ηλεκτρικού πεδίου που δημιουργείται από την πύλη. Αυτή η αρχή αποτελεί τη βάση της λειτουργίας των FET και είναι κεντρική στην τεχνολογία των ημιαγωγών."
+        },
+        {
+          "role": "user",
+          "content": "Μπορείς να επεκτείνεις στο πλαίσιο που ανέφερες, εξηγώντας πώς η ηλεκτροστατική αλληλεπίδραση στα τρανζίστορ πεδίου-εφέ επηρεάζει την απόδοση τους σε πρακτικές εφαρμογές; Δώσε συγκεκριμένα παραδείγματα."
+        },
+        {
+          "role": "assistant",
+          "content": "Σε ένα τρανζίστορ πεδίου-εφέ (FET), η ηλεκτροστατική αλληλεπίδραση βασίζεται στη διαμόρφωση του ηλεκτρικού πεδίου μέσω της πύλης (gate), το οποίο ελέγχει τη ροή των ηλεκτρονίων ή των οπών στο κανάλι μεταξύ της πηγής (source) και της αποχέτευσης (drain). Η πύλη είναι χωρισμένη από το κανάλι μέσω ενός μονωτή (συνήθως οξείδιο του πυριτίου σε MOSFET), και όταν εφαρμόζεται τάση στην πύλη, δημιουργεί ένα ηλεκτρικό πεδίο που είτε προκαλεί συσσώρευση είτε εκκένωση φορέων φορτίου στο κανάλι. Αυτός ο έλεγχος της συγκέντρωσης των φορέων φορτίου μέσω της ηλεκτροστατικής αλληλεπίδρασης επιτρέπει τη ρύθμιση της αγωγιμότητας του καναλιού και, κατ' επέκταση, τον έλεγχο του ρεύματος που ρέει μεταξύ της πηγής και της αποχέτευσης.\n\nΗ ηλεκτροστατική αλληλεπίδραση στα FET έχει άμεσο αντίκτυπο στην απόδοση τους σε πρακτικές εφαρμογές. Για παράδειγμα, στα ψηφιακά κυκλώματα, όπως τα CMOS (Complementary Metal-Oxide-Semiconductor) τρανζίστορ, η γρήγορη εναλλαγή μεταξύ των καταστάσεων (on/off) είναι κρίσιμη για την απόδοση των μικροεπεξεργαστών και των μνημών. Η ισχυρή ηλεκτροστατική αλληλεπίδραση επιτρέπει την αποτελεσματική διαμόρφωση του καναλιού, εξασφαλίζοντας χαμηλή κατανάλωση ενέργειας και υψηλή ταχύτητα μεταγωγής.\n\nΣε αναλογικές εφαρμογές, όπως οι ενισχυτές, η σταθερότητα και η γραμμικότητα του σήματος είναι ζωτικής σημασίας. Η δυνατότητα ακριβούς ελέγχου της αγωγιμότητας του καναλιού μέσω της πύλης επιτρέπει τη διατήρηση των χαρακτηριστικών του σήματος χωρίς παραμορφώσεις.\n\nΈνα άλλο παράδειγμα είναι τα αισθητήρια συστήματα, όπου τα FET χρησιμοποιούνται σε διατάξεις όπως τα βιοαισθητήρια. Η ηλεκτροστατική αλληλεπίδραση μπορεί να ανιχνεύσει μικρές αλλαγές στο περιβάλλον (π.χ., παρουσία συγκεκριμένων βιομορίων), επιτρέποντας υψηλή ευαισθησία και ακρίβεια.\n\nΣυμπέρασμα: Η ηλεκτροστατική αλληλεπίδραση σε ένα τρανζίστορ πεδίου-εφέ είναι κρίσιμη για τη λειτουργία του, καθώς επιτρέπει τον έλεγχο της ροής του ρεύματος μέσω της διαμόρφωσης του ηλεκτρικού πεδίου που δημιουργείται από την πύλη. Αυτή η αρχή αποτελεί τη βάση της λειτουργίας των FET και είναι κεντρική στην τεχνολογία των ημιαγωγών. Η απόδοση τους σε πρακτικές εφαρμογές, όπως τα ψηφιακά κυκλώματα, οι ενισχυτές και τα αισθητήρια συστήματα, εξαρτάται σε μεγάλο βαθμό από την αποτελεσματικότητα αυτής της ηλεκτροστατικής αλληλεπίδρασης."
+        }
+      ],
+      "language": "Modern Greek (1453-)",
+      "task": "adversarial_qa",
+      "no_of_turns": 2,
+      "evolved_user_prompt": "Ποιας φύσεως ηλεκτροστατική αλληλεπίδραση λαμβάνει χώρα σε ένα τρανζίστορ πεδίου-εφέ; Λαμβάνοντας υπ' όψιν την προαναφερθείσα ερώτηση, συντάξτε ένα πλαίσιο που ενσωματώνει την απάντηση. Μπορεί να αποτελείται από 1 έως 20 προτάσεις. Συμπέρασμα:",
+      "output_assistant_reply": "Σε ένα τρανζίστορ πεδίου-εφέ (FET), η ηλεκτροστατική αλληλεπίδραση βασίζεται στη διαμόρφωση του ηλεκτρικού πεδίου μέσω της πύλης (gate), το οποίο ελέγχει τη ροή των ηλεκτρονίων ή των οπών στο κανάλι μεταξύ της πηγής (source) και της αποχέτευσης (drain). Η πύλη είναι χωρισμένη από το κανάλι μέσω ενός μονωτή (συνήθως οξείδιο του πυριτίου σε MOSFET), και όταν εφαρμόζεται τάση στην πύλη, δημιουργεί ένα ηλεκτρικό πεδίο που είτε προκαλεί συσσώρευση είτε εκκένωση φορέων φορτίου στο κανάλι. Αυτός ο έλεγχος της συγκέντρωσης των φορέων φορτίου μέσω της ηλεκτροστατικής αλληλεπίδρασης επιτρέπει τη ρύθμιση της αγωγιμότητας του καναλιού και, κατ' επέκταση, τον έλεγχο του ρεύματος που ρέει μεταξύ της πηγής και της αποχέτευσης.\n\nΣυμπέρασμα: Η ηλεκτροστατική αλληλεπίδραση σε ένα τρανζίστορ πεδίου-εφέ είναι κρίσιμη για τη λειτουργία του, καθώς επιτρέπει τον έλεγχο της ροής του ρεύματος μέσω της διαμόρφωσης του ηλεκτρικού πεδίου που δημιουργείται από την πύλη. Αυτή η αρχή αποτελεί τη βάση της λειτουργίας των FET και είναι κεντρική στην τεχνολογία των ημιαγωγών.",
+      "seed_prompt": "Τι είδους ηλεκτρική δύναμη συμβαίνει σε ένα τρανζίστορ πεδίου-εφέ; Λαμβάνοντας υπόψη την προηγούμενη ερώτηση, γράψτε ένα πλαίσιο που περιέχει την απάντηση. Μπορεί να είναι 1 - 20 προτάσεις. Συμπέρασμα:",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that requires composing a context around some question, based upon the #Given Prompt# create a #New Prompt# in the same language by using more complex language and advanced vocabulary to increase increase the difficulty level, as it requires deeper understanding of language and words to compose a context.\n#Given Prompt#:\nΤι είδους ηλεκτρική δύναμη συμβαίνει σε ένα τρανζίστορ πεδίου-εφέ; Λαμβάνοντας υπόψη την προηγούμενη ερώτηση, γράψτε ένα πλαίσιο που περιέχει την απάντηση. Μπορεί να είναι 1 - 20 προτάσεις. Συμπέρασμα:",
+      "task_evol_type": "ADVANCED_VOCAB",
+      "evolved_multiturn_prompt": [
+        "Μπορείς να επεκτείνεις στο πλαίσιο που ανέφερες, εξηγώντας πώς η ηλεκτροστατική αλληλεπίδραση στα τρανζίστορ πεδίου-εφέ επηρεάζει την απόδοση τους σε πρακτικές εφαρμογές; Δώσε συγκεκριμένα παραδείγματα."
+      ],
+      "multiturn_evol_type": [
+        "ENGAGING_CONVERSATION"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": "- The follow-up instruction must engage the chatbot in a conversation about a topic that requires knowledge of previous interactions.",
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Swali: Kaggle ni nini?\nTafadhali, jibu katika transliteration ya Kiswahili."
+        },
+        {
+          "role": "assistant",
+          "content": "Kaggle ni jukwaa la mtandaoni linalounganisha wataalamu wa sayansi ya data na mashine kujifunza kutoka kwa kila mmoja, kushindana katika mashindano, na kushiriki kazi zao. Ni sehemu ambapo watu wanaweza kupata na kuchapisha seti za data, kuchunguza na kujenga mifano katika mazingira ya kivinjari cha wavuti, kushiriki katika mashindano ya sayansi ya data na mashine kujifunza na pia kushirikiana na wataalamu wengine katika uwanja huo."
+        }
+      ],
+      "language": "Urdu",
+      "task": "generic",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "Swali: Kaggle ni nini?\nTafadhali, jibu katika transliteration ya Kiswahili.",
+      "output_assistant_reply": "Kaggle ni jukwaa la mtandaoni linalounganisha wataalamu wa sayansi ya data na mashine kujifunza kutoka kwa kila mmoja, kushindana katika mashindano, na kushiriki kazi zao. Ni sehemu ambapo watu wanaweza kupata na kuchapisha seti za data, kuchunguza na kujenga mifano katika mazingira ya kivinjari cha wavuti, kushiriki katika mashindano ya sayansi ya data na mashine kujifunza na pia kushirikiana na wataalamu wengine katika uwanja huo.",
+      "seed_prompt": "سوال:\nکیگل (kaggle) کیا ہے؟",
+      "task_evol_prompt": "Rewrite the #Given Prompt# as an swahili transliteration, and create #New Prompt#. Additionally, conclude with a request to respond in swahili transliteration.\n\n#Given Prompt#:\nسوال:\nکیگل (kaggle) کیا ہے؟\n",
+      "task_evol_type": "TRANSLITERATION",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 11,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "وبدل من كدا، سير حوله، وقف يدير يديه على الصندوق، السقف، الغطاء، الإطارات، الزجاج الأمامي. ولقاها من فوق السطح ديال السيارة. `` كيفاش كايعمل؟. أكمل الجملة بكلمة تصف الحالة أو الشعور."
+        },
+        {
+          "role": "assistant",
+          "content": "\"بالدهشة\""
+        }
+      ],
+      "language": "Moroccan Arabic",
+      "task": "flan_lambda",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "وبدل من كدا، سير حوله، وقف يدير يديه على الصندوق، السقف، الغطاء، الإطارات، الزجاج الأمامي. ولقاها من فوق السطح ديال السيارة. `` كيفاش كايعمل؟. أكمل الجملة بكلمة تصف الحالة أو الشعور.",
+      "output_assistant_reply": "\"بالدهشة\"",
+      "seed_prompt": "وبدل من كدا، سير حوله، وقف يدير يديه على الصندوق، السقف، الغطاء، الإطارات، الزجاج الأمامي. ولقاها من فوق السطح ديال السيارة. `` كيفاش كايعمل؟",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that asks to either complete the sentence with a phrase or fill in the blank in between the text, based upon the #Given Prompt# create a #New Prompt# in the same language but, that specifies the type of word needed for the blank.\n#Given Prompt#:\nوبدل من كدا، سير حوله، وقف يدير يديه على الصندوق، السقف، الغطاء، الإطارات، الزجاج الأمامي. ولقاها من فوق السطح ديال السيارة. `` كيفاش كايعمل؟",
+      "task_evol_type": "WORD_CLASSES",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 12,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Quali motivazioni e circostanze hanno indotto altri membri della famiglia di Decius Muls a impegnarsi attivamente nella sua candidatura? Sulla base della domanda precedente, redigi un contesto articolato che includa la risposta. Il contesto può variare da 1 a 20 frasi. Contesto:"
+        },
+        {
+          "role": "assistant",
+          "content": "Decius Muls, un giovane e promettente nobile dell'antica Roma, stava preparando la sua candidatura per una posizione di rilievo nel Senato Romano. La sua famiglia, una delle più influenti e rispettate della città, aveva sempre avuto un ruolo attivo nella politica, e il successo di Decius era visto come una continuazione naturale della loro eredità. I suoi parenti, comprese figure di spicco come suo padre Marcus e suo zio Lucius, erano profondamente consapevoli dell'importanza di avere un rappresentante della famiglia in una posizione di potere. \n\nLe motivazioni che spingevano la famiglia di Decius a impegnarsi attivamente nella sua candidatura erano molteplici. Prima di tutto, c'era l'ambizione di mantenere e, se possibile, ampliare l'influenza politica e sociale della famiglia. Ogni vittoria elettorale rappresentava un'opportunità per consolidare la loro posizione e garantire che gli interessi della famiglia fossero tutelati. Inoltre, la famiglia di Decius era consapevole delle capacità e del potenziale del giovane candidato; lo consideravano una figura capace di portare avanti le loro tradizioni e valori con onore e competenza.\n\nLe circostanze del tempo giocavano anch'esse un ruolo cruciale. La politica romana era in fermento, con alleanze e rivalità che cambiavano rapidamente. Avere un membro della famiglia in una posizione strategica significava avere accesso diretto alle informazioni e alle decisioni che avrebbero potuto influenzare il destino della famiglia stessa. \n\nInoltre, la candidatura di Decius rappresentava un'opportunità per la famiglia di rafforzare legami esistenti e crearne di nuovi. Le elezioni offrivano la possibilità di stringere alleanze con altre famiglie potenti, scambiando favori e supporto reciproco. Così, Marcus, Lucius e altri membri della famiglia non risparmiarono sforzi nell'organizzare campagne, raduni e incontri sociali per promuovere la candidatura di Decius. La loro dedizione non era solo un atto di amore familiare, ma una strategia ben calcolata per garantire la continuità e il prosperare del loro lignaggio nella complessa arena politica di Roma."
+        },
+        {
+          "role": "user",
+          "content": "Analizza l'impatto delle alleanze politiche di Decius Muls sulla sua carriera e descrivi in che modo queste alleanze hanno influenzato le dinamiche familiari e sociali del periodo. Scrivi un saggio dettagliato che includa esempi storici e confronti con altre figure politiche dell'epoca. Il saggio deve essere lungo almeno 30 frasi."
+        },
+        {
+          "role": "assistant",
+          "content": "L'impatto delle alleanze politiche di Decius Muls sulla sua carriera fu significativo, influenzando non solo il suo percorso personale ma anche le dinamiche familiari e sociali del periodo. In un'epoca in cui le alleanze politiche erano fondamentali per il successo e la sopravvivenza, Decius dovette navigare con attenzione tra le complesse reti di potere che caratterizzavano la politica romana.\n\nLe alleanze di Decius con altre famiglie nobili portarono numerosi vantaggi alla sua carriera. Innanzitutto, queste alleanze gli garantirono il sostegno necessario per vincere le elezioni e assicurarsi una posizione nel Senato. Ad esempio, un'alleanza strategica con la famiglia dei Cornelii, una delle più potenti e influenti di Roma, gli permise di ottenere l'appoggio di una vasta rete di sostenitori. Questa alleanza non solo rafforzò la sua posizione politica, ma gli fornì anche l'accesso a risorse economiche e militari che furono cruciali per consolidare il suo potere.\n\nLe alleanze politiche di Decius influenzarono anche le dinamiche familiari. La sua famiglia, consapevole dell'importanza di queste relazioni, si impegnò attivamente nel formare e mantenere legami con altre famiglie potenti. Questo portò a matrimoni strategici, accordi commerciali e scambi di favori che rafforzarono ulteriormente la posizione della famiglia Muls. Ad esempio, il matrimonio di sua sorella Julia con un membro della famiglia Claudii fu un passo strategico che consolidò un'alleanza già esistente e aprì nuove opportunità politiche per Decius.\n\nLe alleanze politiche ebbero anche un impatto significativo sulle dinamiche sociali del periodo. In un'epoca in cui la politica era strettamente intrecciata con la vita sociale, le alleanze di Decius contribuirono a definire le gerarchie e le relazioni tra le diverse famiglie nobili. Le feste, i banchetti e gli incontri sociali organizzati dalla famiglia Muls divennero occasioni cruciali per rafforzare i legami esistenti e creare nuove alleanze. Questi eventi sociali non solo consolidarono la posizione di Decius, ma influenzarono anche le dinamiche più ampie della società romana, stabilendo modelli di comportamento e relazioni che avrebbero avuto un impatto duraturo.\n\nConfrontando la carriera di Decius con quella di altre figure politiche dell'epoca, emerge chiaramente l'importanza delle alleanze. Ad esempio, la carriera di Gaius Julius Caesar fu significativamente influenzata dalle sue alleanze con Pompeo e Crasso, che formarono il Primo Triumvirato. Questa alleanza gli permise di ottenere il sostegno necessario per le sue campagne militari e politiche, dimostrando come le relazioni strategiche potessero determinare il successo o il fallimento di un politico romano.\n\nAnalogamente, la carriera di Marcus Tullius Cicero fu fortemente influenzata dalle sue alleanze, sia positive che negative. Sebbene inizialmente riuscì a ottenere il sostegno di diverse fazioni, la sua incapacità di mantenere queste alleanze portò alla sua caduta in disgrazia e, infine, al suo esilio.\n\nL'esperienza di Decius Muls dimostra come le alleanze politiche fossero essenziali per navigare la complessa arena politica di Roma. Le sue alleanze non solo determinarono il suo successo personale, ma influenzarono anche le dinamiche familiari e sociali del periodo. La capacità di formare e mantenere relazioni strategiche era cruciale per il successo politico, e le alleanze di Decius con altre famiglie nobili gli permisero di consolidare il suo potere e di lasciare un'impronta duratura nella storia romana.\n\nIn conclusione, le alleanze politiche di Decius Muls ebbero un impatto profondo e duraturo sulla sua carriera e sulle dinamiche familiari e sociali del periodo. Queste relazioni strategiche non solo garantirono il suo successo politico, ma influenzarono anche le gerarchie e le relazioni tra le diverse famiglie nobili di Roma. Confrontando la sua esperienza con quella di altre figure politiche dell'epoca, emerge chiaramente l'importanza delle alleanze come strumento essenziale per navigare e prosperare nella complessa e competitiva arena politica romana."
+        },
+        {
+          "role": "user",
+          "content": "Ora, riscrivi il contesto articolato mantenendo solo le parole che iniziano con una vocale (A, E, I, O, U)."
+        },
+        {
+          "role": "assistant",
+          "content": "In antica epoca, eredità era essenziale. Ambizione, influenza erano importanti. Elezioni offrivano opportunità. Alleanze esistenti, interessi influenti erano essenziali. Inoltre, era importante incrementare accesso, informazioni, opportunità. \n\nIncontri, eventi organizzati offrivano inclusione, alleanze influenti. Elezioni, alleanze erano essenziali, incrementavano influenza. Inoltre, era importante ottenere accesso, informazioni. \n\nInoltre, elezioni, alleanze influenti incrementavano opportunità, inclusione. Anche impegno era essenziale. Attività influenti, incontri erano importanti. \n\nEventi, alleanze incrementavano opportunità, inclusione. Anche impegno era essenziale. Eredità, alleanze influenti incrementavano accesso, informazioni. \n\nInfine, era importante ottenere accesso, incrementare informazioni. Elezioni, alleanze influenti erano essenziali."
+        }
+      ],
+      "language": "Italian",
+      "task": "adversarial_qa",
+      "no_of_turns": 3,
+      "evolved_user_prompt": "Quali motivazioni e circostanze hanno indotto altri membri della famiglia di Decius Muls a impegnarsi attivamente nella sua candidatura? Sulla base della domanda precedente, redigi un contesto articolato che includa la risposta. Il contesto può variare da 1 a 20 frasi. Contesto:",
+      "output_assistant_reply": "Decius Muls, un giovane e promettente nobile dell'antica Roma, stava preparando la sua candidatura per una posizione di rilievo nel Senato Romano. La sua famiglia, una delle più influenti e rispettate della città, aveva sempre avuto un ruolo attivo nella politica, e il successo di Decius era visto come una continuazione naturale della loro eredità. I suoi parenti, comprese figure di spicco come suo padre Marcus e suo zio Lucius, erano profondamente consapevoli dell'importanza di avere un rappresentante della famiglia in una posizione di potere. \n\nLe motivazioni che spingevano la famiglia di Decius a impegnarsi attivamente nella sua candidatura erano molteplici. Prima di tutto, c'era l'ambizione di mantenere e, se possibile, ampliare l'influenza politica e sociale della famiglia. Ogni vittoria elettorale rappresentava un'opportunità per consolidare la loro posizione e garantire che gli interessi della famiglia fossero tutelati. Inoltre, la famiglia di Decius era consapevole delle capacità e del potenziale del giovane candidato; lo consideravano una figura capace di portare avanti le loro tradizioni e valori con onore e competenza.\n\nLe circostanze del tempo giocavano anch'esse un ruolo cruciale. La politica romana era in fermento, con alleanze e rivalità che cambiavano rapidamente. Avere un membro della famiglia in una posizione strategica significava avere accesso diretto alle informazioni e alle decisioni che avrebbero potuto influenzare il destino della famiglia stessa. \n\nInoltre, la candidatura di Decius rappresentava un'opportunità per la famiglia di rafforzare legami esistenti e crearne di nuovi. Le elezioni offrivano la possibilità di stringere alleanze con altre famiglie potenti, scambiando favori e supporto reciproco. Così, Marcus, Lucius e altri membri della famiglia non risparmiarono sforzi nell'organizzare campagne, raduni e incontri sociali per promuovere la candidatura di Decius. La loro dedizione non era solo un atto di amore familiare, ma una strategia ben calcolata per garantire la continuità e il prosperare del loro lignaggio nella complessa arena politica di Roma.",
+      "seed_prompt": "Perché anche altri membri della famiglia di Decius Muls erano impegnati nella sua offerta Data la domanda precedente, scrivi un contesto che contenga la risposta. Può essere da 1 a 20 frasi. Contesto:",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that requires composing a context around some question, based upon the #Given Prompt# create a #New Prompt# in the same language by using more complex language and advanced vocabulary to increase increase the difficulty level, as it requires deeper understanding of language and words to compose a context.\n#Given Prompt#:\nPerché anche altri membri della famiglia di Decius Muls erano impegnati nella sua offerta Data la domanda precedente, scrivi un contesto che contenga la risposta. Può essere da 1 a 20 frasi. Contesto:",
+      "task_evol_type": "ADVANCED_VOCAB",
+      "evolved_multiturn_prompt": [
+        "Analizza l'impatto delle alleanze politiche di Decius Muls sulla sua carriera e descrivi in che modo queste alleanze hanno influenzato le dinamiche familiari e sociali del periodo. Scrivi un saggio dettagliato che includa esempi storici e confronti con altre figure politiche dell'epoca. Il saggio deve essere lungo almeno 30 frasi.",
+        "Ora, riscrivi il contesto articolato mantenendo solo le parole che iniziano con una vocale (A, E, I, O, U)."
+      ],
+      "multiturn_evol_type": [
+        "CHALLENGING_FOLLOW_UP",
+        "RANDOM_FOLLOW_UP"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": "- The follow-up instruction must be challenging in terms of difficulty in comparison with the initial instruction.",
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        },
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": "- The follow-up instruction must request to change the response content or format in unique and unusual ways (e.g. switch to JSON or YAML or even a custom format illustrated by a template or very specific format description, keep all words starting with certain letter, remove every other word... You must specify this way in the instruction).",
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "یک رستوران را در نظر بگیرید که شما اخیرا به آن رفته اید. ابتدا، تجربیات خود را در مورد غذا، خدمات، قیمت و محیط رستوران توضیح دهید. سپس، بر اساس این تجربیات، یک نظر منفی در مورد این رستوران بنویسید. در نهایت، پیشنهادات خود را برای بهبود وضعیت رستوران ارائه کنید."
+        },
+        {
+          "role": "assistant",
+          "content": "من اخیراً به یک رستوران به نام \"تاستی بایت\" رفتم. غذاها که ارائه شدند، طعم خوبی داشتند، اما انتظار بیشتری از آنها داشتم. منوی غذاها متنوع بود، اما برخی از غذاها کمی سرد بودند. خدمات رستوران نیز متوسط بود. پرسنل بسیار دوستانه بودند، اما سرعت سرویس دهی کمی کند بود. قیمت غذاها نسبت به کیفیت آنها کمی بالا بود. محیط رستوران نیز تمیز و دلپذیر بود، اما برخی از مبلمان ها کمی کهنه و نیازمند تعمیر بودند.\n\nنظر منفی: با وجود اینکه \"تاستی بایت\" یک محیط دوستانه و تمیز دارد، اما کیفیت غذاها و سرعت سرویس دهی به قدری بالا نیست که قیمت بالایی که برای آنها پرداخت می کنیم، توجیه شود. همچنین، مبلمان کهنه رستوران نیز به تصویر کلی آن آسیب می زند.\n\nپیشنهادات برای بهبود: من پیشنهاد می کنم که رستوران \"تاستی بایت\" بر روی ارتقاء کیفیت غذاهای خود تمرکز کند. غذاها باید داغ و تازه سرو شوند. همچنین، سرعت سرویس دهی باید افزایش یابد تا مشتریان کمتری در انتظار غذای خود باشند. در مورد قیمت ها، اگر کیفیت بهتر شود، قیمت فعلی قابل قبول خواهد بود. در غیر این صورت، قیمت ها باید کاهش یابند. در نهایت، برخی از مبلمان رستوران نیاز به تعمیر یا تعویض دارند تا محیط را بیشتر به روز کنند."
+        }
+      ],
+      "language": "Iranian Persian",
+      "task": "generic",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "یک رستوران را در نظر بگیرید که شما اخیرا به آن رفته اید. ابتدا، تجربیات خود را در مورد غذا، خدمات، قیمت و محیط رستوران توضیح دهید. سپس، بر اساس این تجربیات، یک نظر منفی در مورد این رستوران بنویسید. در نهایت، پیشنهادات خود را برای بهبود وضعیت رستوران ارائه کنید.",
+      "output_assistant_reply": "من اخیراً به یک رستوران به نام \"تاستی بایت\" رفتم. غذاها که ارائه شدند، طعم خوبی داشتند، اما انتظار بیشتری از آنها داشتم. منوی غذاها متنوع بود، اما برخی از غذاها کمی سرد بودند. خدمات رستوران نیز متوسط بود. پرسنل بسیار دوستانه بودند، اما سرعت سرویس دهی کمی کند بود. قیمت غذاها نسبت به کیفیت آنها کمی بالا بود. محیط رستوران نیز تمیز و دلپذیر بود، اما برخی از مبلمان ها کمی کهنه و نیازمند تعمیر بودند.\n\nنظر منفی: با وجود اینکه \"تاستی بایت\" یک محیط دوستانه و تمیز دارد، اما کیفیت غذاها و سرعت سرویس دهی به قدری بالا نیست که قیمت بالایی که برای آنها پرداخت می کنیم، توجیه شود. همچنین، مبلمان کهنه رستوران نیز به تصویر کلی آن آسیب می زند.\n\nپیشنهادات برای بهبود: من پیشنهاد می کنم که رستوران \"تاستی بایت\" بر روی ارتقاء کیفیت غذاهای خود تمرکز کند. غذاها باید داغ و تازه سرو شوند. همچنین، سرعت سرویس دهی باید افزایش یابد تا مشتریان کمتری در انتظار غذای خود باشند. در مورد قیمت ها، اگر کیفیت بهتر شود، قیمت فعلی قابل قبول خواهد بود. در غیر این صورت، قیمت ها باید کاهش یابند. در نهایت، برخی از مبلمان رستوران نیاز به تعمیر یا تعویض دارند تا محیط را بیشتر به روز کنند.",
+      "seed_prompt": "یک نظر منفی در مورد یک رستوران بنویس.",
+      "task_evol_prompt": "If #Given Prompt# can be solved with just a few simple thinking processes, rewrite it to explicitly request multi-step reasoning, and create #New Prompt#. Write the #New Prompt# in Iranian Persian.\n\n#Given Prompt#:\nیک نظر منفی در مورد یک رستوران بنویس.\n",
+      "task_evol_type": "INCREASE_REASONING",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 14,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Dựa trên 2 câu sau:\n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh.\n\nHãy phân tích và so sánh cấu trúc và thông tin trong cả hai câu, sau đó đưa ra quyết định liệu chúng có cùng ý nghĩa hay không."
+        },
+        {
+          "role": "assistant",
+          "content": "Cả hai câu đều cung cấp thông tin về nơi sinh của Mushtaq, đó là Baihar, Balaghat, Madhya Pradesh. Tuy nhiên, cách sắp xếp thông tin trong cả hai câu khác nhau. \n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\nCâu này cho biết Mushtaq sinh ra ở thị trấn Baihar, nằm trong quận Balaghat của Madhya Pradesh.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh.\nCâu này cho biết Mushtaq sinh ra ở thành phố Baihar, nằm trong Balaghat của Madhya Pradesh.\n\nCả hai câu đều đề cập đến cùng một địa điểm nhưng cách diễn đạt khác nhau. Tuy nhiên, có một sự không nhất quán nhỏ về cách gọi Baihar là \"thị trấn\" trong câu 1 và \"thành phố\" trong câu 2. \n\nNếu không xem xét sự khác biệt giữa \"thị trấn\" và \"thành phố\", chúng ta có thể coi hai câu này cung cấp cùng một thông tin và có cùng ý nghĩa."
+        },
+        {
+          "role": "user",
+          "content": "Dựa trên kết quả phân tích của bạn, bạn có thể đưa ra một cách biểu diễn tối ưu nhất cho thông tin trong hai câu trên không? Hãy giải thích lý do cho quyết định của bạn."
+        },
+        {
+          "role": "assistant",
+          "content": "Câu tối ưu nhất có thể là: \"Mushtaq được sinh ra ở thị trấn Baihar, thuộc quận Balaghat, Madhya Pradesh.\"\n\nLý do là vì câu này giữ nguyên thứ tự thông tin từ đơn vị địa lý nhỏ nhất đến lớn nhất (thị trấn - quận - bang), giúp người đọc dễ dàng theo dõi và hiểu. Câu này cũng tránh sự không nhất quán trong cách gọi Baihar là \"thị trấn\" hay \"thành phố\"."
+        },
+        {
+          "role": "user",
+          "content": "Dựa trên kết quả phân tích của bạn, hãy tạo ra một câu hỏi hoặc hướng dẫn có nhiều phần dựa trên thông tin từ 2 câu trên và xem cách bạn quản lý để phân chia và trả lời mỗi phần."
+        },
+        {
+          "role": "assistant",
+          "content": "Câu hỏi: Mushtaq được sinh ra ở đâu? Quận và bang nào của Ấn Độ có thị trấn/thành phố Baihar?\n\nPhần 1: Mushtaq được sinh ra ở đâu?\nTrả lời: Mushtaq được sinh ra ở thị trấn Baihar.\n\nPhần 2: Quận và bang nào của Ấn Độ có thị trấn/thành phố Baihar?\nTrả lời: Thị trấn Baihar thuộc quận Balaghat, bang Madhya Pradesh của Ấn Độ."
+        }
+      ],
+      "language": "Vietnamese",
+      "task": "generic",
+      "no_of_turns": 3,
+      "evolved_user_prompt": "Dựa trên 2 câu sau:\n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh.\n\nHãy phân tích và so sánh cấu trúc và thông tin trong cả hai câu, sau đó đưa ra quyết định liệu chúng có cùng ý nghĩa hay không.",
+      "output_assistant_reply": "Cả hai câu đều cung cấp thông tin về nơi sinh của Mushtaq, đó là Baihar, Balaghat, Madhya Pradesh. Tuy nhiên, cách sắp xếp thông tin trong cả hai câu khác nhau. \n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\nCâu này cho biết Mushtaq sinh ra ở thị trấn Baihar, nằm trong quận Balaghat của Madhya Pradesh.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh.\nCâu này cho biết Mushtaq sinh ra ở thành phố Baihar, nằm trong Balaghat của Madhya Pradesh.\n\nCả hai câu đều đề cập đến cùng một địa điểm nhưng cách diễn đạt khác nhau. Tuy nhiên, có một sự không nhất quán nhỏ về cách gọi Baihar là \"thị trấn\" trong câu 1 và \"thành phố\" trong câu 2. \n\nNếu không xem xét sự khác biệt giữa \"thị trấn\" và \"thành phố\", chúng ta có thể coi hai câu này cung cấp cùng một thông tin và có cùng ý nghĩa.",
+      "seed_prompt": "Cho 2 câu sau: \n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh. \n\nCâu hỏi: Câu 1 và Câu 2 có cùng ý nghĩa không?",
+      "task_evol_prompt": "If #Given Prompt# can be solved with just a few simple thinking processes, rewrite it to explicitly request multi-step reasoning, and create #New Prompt#. Write the #New Prompt# in Vietnamese.\n\n#Given Prompt#:\nCho 2 câu sau: \n\nCâu 1: Mushtaq được sinh ra ở Balaghat quận Madhya Pradesh thị trấn của Baihar.\n\nCâu 2: Mushtaq được sinh ra ở thành phố Baihar Balaghat của Madhya Pradesh. \n\nCâu hỏi: Câu 1 và Câu 2 có cùng ý nghĩa không?\n",
+      "task_evol_type": "INCREASE_REASONING",
+      "evolved_multiturn_prompt": [
+        "Dựa trên kết quả phân tích của bạn, bạn có thể đưa ra một cách biểu diễn tối ưu nhất cho thông tin trong hai câu trên không? Hãy giải thích lý do cho quyết định của bạn.",
+        "Dựa trên kết quả phân tích của bạn, hãy tạo ra một câu hỏi hoặc hướng dẫn có nhiều phần dựa trên thông tin từ 2 câu trên và xem cách bạn quản lý để phân chia và trả lời mỗi phần."
+      ],
+      "multiturn_evol_type": [
+        "CHATBOT_OPINION",
+        "COMPLEX_QUERIES"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": "- The follow-up instruction must encourage the chatbot to provide its own perspective or opinion on a topic, which can help create a more dynamic and engaging conversation.",
+          "CHANGE_CONTEXT": null
+        },
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": "- The follow-up instruction must ask to create a multi-part question or instruction and see how the chatbot manages to break down and answer each part.",
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "වාක් ය 1: 1923 දී, ප් රධාන වශයෙන් විදුලි බුබුලු අඩුපාඩු ප් රභවයන් වැඩිදියුණු කිරීම සඳහා ටුන්ග්ස්රාම් ලිමිටඩ් හි පර්යේෂණ රසායනාගාරයක් ඉදි කරන ලදී. වාක් ය 2: 1923 දී, ටුන්ග්ස්රාම් ලිමිටඩ් හි ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා විදුලි බුබුලු ප් රධාන වශයෙන් පර්යේෂණ රසායනාගාරයක් පිහිටුවන ලදී. ප් රශ්නය: 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානද? ඔව් ද නැද්ද?"
+        },
+        {
+          "role": "assistant",
+          "content": "ඔව්, 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානය. ඔබන්න දෙකම වාක් යෙක් එකම සතුටින් කතා කරන්නේ ටුන්ග්ස්රාම් ලිමිටඩ් විසින් 1923 දී විදුලි බුබුලු අඩුපාඩු ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක් පිහිටවූ බවයි. එමඟින් දෙකම වාක් යෙක් එකම දේ කිව්වේය, එහි ක් රමය සහ වාක් ය වෙනස් වේ."
+        }
+      ],
+      "language": "Sinhala",
+      "task": "pawsx",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "වාක් ය 1: 1923 දී, ප් රධාන වශයෙන් විදුලි බුබුලු අඩුපාඩු ප් රභවයන් වැඩිදියුණු කිරීම සඳහා ටුන්ග්ස්රාම් ලිමිටඩ් හි පර්යේෂණ රසායනාගාරයක් ඉදි කරන ලදී. වාක් ය 2: 1923 දී, ටුන්ග්ස්රාම් ලිමිටඩ් හි ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා විදුලි බුබුලු ප් රධාන වශයෙන් පර්යේෂණ රසායනාගාරයක් පිහිටුවන ලදී. ප් රශ්නය: 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානද? ඔව් ද නැද්ද?",
+      "output_assistant_reply": "ඔව්, 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානය. ඔබන්න දෙකම වාක් යෙක් එකම සතුටින් කතා කරන්නේ ටුන්ග්ස්රාම් ලිමිටඩ් විසින් 1923 දී විදුලි බුබුලු අඩුපාඩු ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක් පිහිටවූ බවයි. එමඟින් දෙකම වාක් යෙක් එකම දේ කිව්වේය, එහි ක් රමය සහ වාක් ය වෙනස් වේ.",
+      "seed_prompt": "වාක් ය 1: 1923 දී, ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක්, ප් රධාන වශයෙන් විදුලි බුබුලු, ටුන්ග්ස්රාම් ලිමිටඩ් හි පිහිටුවන ලදී. වාක් ය 2: 1923 දී ටුන්ග්ස්රාම් ලිමිටඩ් හි, ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක් පිහිටුවන ලදී, ප් රධාන වශයෙන් විදුලි බල්බ. ප් රශ්නය: 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානද? ඔව් ද නැද්ද?",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents two sentences and asks whether the two are paraphrases or not, based upon the #Given Prompt# create a #New Prompt# in the same language by increasing the complexity of sentences i.e. either rearranging the individual sentences, making use of passive and active voice or changing the sentence structural form.\n#Given Prompt#:\nවාක් ය 1: 1923 දී, ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක්, ප් රධාන වශයෙන් විදුලි බුබුලු, ටුන්ග්ස්රාම් ලිමිටඩ් හි පිහිටුවන ලදී. වාක් ය 2: 1923 දී ටුන්ග්ස්රාම් ලිමිටඩ් හි, ආලෝක ප් රභවයන් වැඩිදියුණු කිරීම සඳහා පර්යේෂණ රසායනාගාරයක් පිහිටුවන ලදී, ප් රධාන වශයෙන් විදුලි බල්බ. ප් රශ්නය: 1 වන වාක් යයේ හා 2 වන වාක් යයේ අර්ථය සමානද? ඔව් ද නැද්ද?",
+      "task_evol_type": "SENTENCE_STRUCTURE",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 16,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Συνέχισε την ανάλυση: Υπάρχουν πολλά διαφορετικά είδη του κινήματος του Ρεαλισμού στις τέχνες, όπως το ύφος της όπερας του βερισμού, ο λογοτεχνικός ρεαλισμός, ο θεατρικός ρεαλισμός και το Ιταλικό νεορεαλιστικό σινεμά. Ο Ρεαλισμός στην ζωγραφική ξεκίνησε στη Γαλλία τη δεκαετία του 1850 μετά από την Επανάσταση του 1848. Παρακαλώ, αναλύστε περαιτέρω την εξέλιξη και την επίδραση του Ρεαλισμού στις διάφορες μορφές τέχνης και πώς αυτός επηρέασε την κοινωνία και την τέχνη στο σύνολό της.\n\nΑγαπητέ AI βοηθέ, μπορείς να μου δώσεις μια λεπτομερή και συγκεκριμένη απάντηση σχετικά με το θέμα αυτό;"
+        },
+        {
+          "role": "assistant",
+          "content": "Ο Ρεαλισμός, ως κίνημα, επηρέασε πολύ την τέχνη και την κοινωνία, μεταβάλλοντας τον τρόπο που οι άνθρωποι αντιλαμβάνονται και εκφράζουν την πραγματικότητα. \n\nΣτη ζωγραφική, ο Ρεαλισμός απομάκρυνε την τέχνη από την ιδεαλιστική απεικόνιση της πραγματικότητας που χαρακτήριζε την Ακαδημαϊκή τέχνη της εποχής. Ζωγράφοι όπως ο Gustave Courbet και ο Jean-François Millet άρχισαν να απεικονίζουν την καθημερινή ζωή και τους απλούς ανθρώπους, προσπαθώντας να αποδώσουν την πραγματικότητα όσο το δυνατόν πιο ακριβώς. Αυτό οδήγησε σε μια πιο κριτική και κοινωνικά ευαίσθητη τέχνη, που επηρέασε την κοινωνία και την πολιτική της εποχής.\n\nΣτη λογοτεχνία, ο Ρεαλισμός επηρέασε σημαντικά την αφήγηση και την χαρακτηρολογία. Συγγραφείς όπως ο Gustave Flaubert, ο Honoré de Balzac και ο Charles Dickens περιέγραφαν με λεπτομέρεια την καθημερινή ζωή, τις κοινωνικές συνθήκες και την ψυχολογία των χαρακτήρων τους, δημιουργώντας έτσι μια πιο πειστική και σύνθετη απεικόνιση της ανθρώπινης εμπειρίας.\n\nΣτο θέατρο, ο Ρεαλισμός οδήγησε στην ανάπτυξη του φυσικιστικού υποκριτικού, με την επιδίωξη της αληθοφάνειας στην ερμηνεία. Παραστάσεις όπως αυτές του Henrik Ibsen και του Anton Chekhov επικεντρώθηκαν στην ανάπτυξη των χαρακτήρων και την απεικόνιση των κοινωνικών ζητημάτων, αντί για την πλοκή.\n\nΤέλος, στον κινηματογράφο, ο Ρεαλισμός επηρέασε το Ιταλικό νεορεαλιστικό κίνημα, που παρουσίαζε ιστορίες από την καθημερινή ζωή των απλών ανθρώπων, με έμφαση στην κοινωνική δικαιοσύνη. Σκηνοθέτες όπως ο Roberto Rossellini και ο Vittorio De Sica δημιούργησαν ταινίες που αντιμετώπιζαν τα προβλήματα της φτώχειας, της ανεργίας και της κοινωνικής αδικίας, επηρεάζοντας τον κινηματογράφο και την κοινωνία σε παγκόσμιο επίπεδο.\n\nΣυνολικά, ο Ρεαλισμός άλλαξε τον τρόπο που η τέχνη αντιμετώπιζε την πραγματικότητα, δημιουργώντας μια πιο κριτική και κοινωνικά ευαίσθητη προσέγγιση. Αυτό είχε σημαντικές επιπτώσεις στην κοινωνία, καθώς η τέχνη άρχισε να αντιμετωπίζει και να καταγράφει τις κοινωνικές ανισότητες και τις αδικίες, ενθαρρύνοντας την κριτική σκέψη και την κοινωνική αλλαγή."
+        },
+        {
+          "role": "user",
+          "content": "{\n    \"follow_up_user_prompt\": \"Στη συνέχεια, θα ήθελα να αναπτύξεις περισσότερο τον ρόλο του Ρεαλισμού στη λογοτεχνία. Παρακαλώ, δώσε μου λεπτομερείς πληροφορίες για τους κύριους λογοτέχνες αυτής της περιόδου και πώς οι ιδέες τους επηρέασαν το γενικότερο πλαίσιο της λογοτεχνίας. Επίσης, θα ήθελα να μάθω περισσότερα για την επίδραση της κοινωνικής και πολιτικής κατάστασης της εποχής τους στα έργα τους.\"\n}"
+        },
+        {
+          "role": "assistant",
+          "content": "Ο Ρεαλισμός στη λογοτεχνία χαρακτηρίστηκε από την επιδίωξη απεικόνισης της πραγματικότητας με ακρίβεια και λεπτομέρεια, απομακρυνόμενος από την υπερβολή και τον ρομαντισμό των προηγούμενων εποχών. Συγγραφείς όπως ο Gustave Flaubert, ο Honoré de Balzac, ο Charles Dickens, ο Leo Tolstoy και ο Thomas Hardy, ανάμεσα σε άλλους, αποτελούν κεντρικές φιγούρες του ρεαλισμού.\n\nΟ Gustave Flaubert, γνωστός κυρίως για το έργο του \"Μadame Bovary\", επικεντρώθηκε στην απεικόνιση της κοινωνικής τάξης και της ηθικής υποκρισίας, καθώς και στην ανάπτυξη της εσωτερικής ψυχολογίας των χαρακτήρων του. Ο ίδιος ο Flaubert κρίθηκε για την αμαρτία της αδιαφορίας του προς την ηθική ή την πολιτική στο έργο του, αλλά αυτή η αδιαφορία οδήγησε σε μια πιο αντικειμενική και πιο ακριβή απεικόνιση της πραγματικότητας.\n\nΟ Honoré de Balzac, με την εντυπωσιακή σειρά των έργων του \"Η Ανθρώπινη Κωμωδία\", απεικόνισε με λεπτομέρεια και ακρίβεια την κοινωνική, πολιτική και οικονομική ζωή της Γαλλίας της εποχής του, δημιουργώντας ένα ευρύ και πολυδιάστατο πορτρέτο της εποχής του.\n\nΟ Charles Dickens, αν και δεν συνδέεται πάντα απευθείας με τον ρεαλισμό, χρησιμοποίησε συχνά ρεαλιστικές τεχνικές για να απεικονίσει τη ζωή και τις κοινωνικές συνθήκες στη Βικτωριανή Αγγλία. Τα έργα του, όπως \"Ο Δαβίδ Κόπερφιλντ\" και \"Οι Χριστουγεννιάτικες Ιστορίες\", αναδεικνύουν την κοινωνική ανισότητα και την ανθρώπινη φτώχεια, επηρεάζοντας την κοινωνική συνείδηση της εποχής του.\n\nΤα έργα αυτών των λογοτεχνών, και πολλών άλλων, αντικατοπτρίζουν την κοινωνική και πολιτική κατάσταση της εποχής τους, απεικονίζοντας τις τάξεις, τις ιδιοσυγκρασίες και τα ηθικά διλήμματα των ανθρώπων. Οι συγγραφείς αυτοί χρησιμοποίησαν την τέχνη τους για να κριτικάρουν, αναλύουν και σχολιάζουν την κοινωνία τους, δημιουργώντας έργα που συνεχίζουν να επηρεάζουν τη λογοτεχνία και την κοινωνική σκέψη μέχρι σήμερα."
+        },
+        {
+          "role": "user",
+          "content": "Τώρα, περιγράψτε λεπτομερώς τις βασικές αρχές της θεωρίας της σχετικότητας του Αϊνστάιν και πώς αυτές επηρεάζουν την κατανόησή μας για τον κόσμο."
+        },
+        {
+          "role": "assistant",
+          "content": "Η θεωρία της σχετικότητας του Αϊνστάιν είναι μία από τις σημαντικότερες συνεισφορές στη φυσική και στην κατανόηση του κόσμου. Αποτελείται από δύο μέρη: την ειδική θεωρία της σχετικότητας και τη γενική θεωρία της σχετικότητας.\n\n1. Η Ειδική Θεωρία της Σχετικότητας: Δημοσιεύτηκε από τον Αϊνστάιν το 1905 και εισάγει δύο βασικές αρχές. Η πρώτη είναι η αρχή της σχετικότητας, που λέει ότι οι φυσικοί νόμοι είναι οι ίδιοι σε όλα τα αδρανειακά συστήματα αναφοράς, δηλαδή συστήματα που κινούνται με σταθερή ταχύτητα σε σχέση με το άλλο. Η δεύτερη είναι η συνέπεια της σταθερής ταχύτητας του φωτός, που λέει ότι η ταχύτητα του φωτός στο κενό είναι σταθερή και δεν επηρεάζεται από την κίνηση της πηγής του φωτός ή του παρατηρητή.\n\n2. Η Γενική Θεωρία της Σχετικότητας: Δημοσιεύτηκε από τον Αϊνστάιν το 1915 και είναι μια επέκταση της ειδικής θεωρίας της σχετικότητας. Με αυτήν τη θεωρία, ο Αϊνστάιν πρότεινε ότι η βαρύτητα δεν είναι μια δύναμη, όπως υποστήριζε ο Νεύτων, αλλά είναι το αποτέλεσμα της καμπυλότητας του χωροχρόνου που προκαλείται από τη μάζα και την ενέργεια των αντικειμένων.\n\nΟι αρχές αυτές άλλαξαν ριζικά την κατανόησή μας για τον κόσμο. Ειδικά η γενική θεωρία της σχετικότητας είναι η βάση για τη σύγχρονη κοσμολογία και έχει προβλέψει πολλά φαινόμενα που έχουν επιβεβαιωθεί πειραματικά, όπως την αναλογία της κόκκινης μετατόπισης του φωτός από απομακρυσμένα αστέρια, την ακριβή πορεία των πλανητών στο ηλιακό σύστημα και την ύπαρξη των μαύρων τρυπών."
+        }
+      ],
+      "language": "Greek",
+      "task": "generic",
+      "no_of_turns": 3,
+      "evolved_user_prompt": "Συνέχισε την ανάλυση: Υπάρχουν πολλά διαφορετικά είδη του κινήματος του Ρεαλισμού στις τέχνες, όπως το ύφος της όπερας του βερισμού, ο λογοτεχνικός ρεαλισμός, ο θεατρικός ρεαλισμός και το Ιταλικό νεορεαλιστικό σινεμά. Ο Ρεαλισμός στην ζωγραφική ξεκίνησε στη Γαλλία τη δεκαετία του 1850 μετά από την Επανάσταση του 1848. Παρακαλώ, αναλύστε περαιτέρω την εξέλιξη και την επίδραση του Ρεαλισμού στις διάφορες μορφές τέχνης και πώς αυτός επηρέασε την κοινωνία και την τέχνη στο σύνολό της.\n\nΑγαπητέ AI βοηθέ, μπορείς να μου δώσεις μια λεπτομερή και συγκεκριμένη απάντηση σχετικά με το θέμα αυτό;",
+      "output_assistant_reply": "Ο Ρεαλισμός, ως κίνημα, επηρέασε πολύ την τέχνη και την κοινωνία, μεταβάλλοντας τον τρόπο που οι άνθρωποι αντιλαμβάνονται και εκφράζουν την πραγματικότητα. \n\nΣτη ζωγραφική, ο Ρεαλισμός απομάκρυνε την τέχνη από την ιδεαλιστική απεικόνιση της πραγματικότητας που χαρακτήριζε την Ακαδημαϊκή τέχνη της εποχής. Ζωγράφοι όπως ο Gustave Courbet και ο Jean-François Millet άρχισαν να απεικονίζουν την καθημερινή ζωή και τους απλούς ανθρώπους, προσπαθώντας να αποδώσουν την πραγματικότητα όσο το δυνατόν πιο ακριβώς. Αυτό οδήγησε σε μια πιο κριτική και κοινωνικά ευαίσθητη τέχνη, που επηρέασε την κοινωνία και την πολιτική της εποχής.\n\nΣτη λογοτεχνία, ο Ρεαλισμός επηρέασε σημαντικά την αφήγηση και την χαρακτηρολογία. Συγγραφείς όπως ο Gustave Flaubert, ο Honoré de Balzac και ο Charles Dickens περιέγραφαν με λεπτομέρεια την καθημερινή ζωή, τις κοινωνικές συνθήκες και την ψυχολογία των χαρακτήρων τους, δημιουργώντας έτσι μια πιο πειστική και σύνθετη απεικόνιση της ανθρώπινης εμπειρίας.\n\nΣτο θέατρο, ο Ρεαλισμός οδήγησε στην ανάπτυξη του φυσικιστικού υποκριτικού, με την επιδίωξη της αληθοφάνειας στην ερμηνεία. Παραστάσεις όπως αυτές του Henrik Ibsen και του Anton Chekhov επικεντρώθηκαν στην ανάπτυξη των χαρακτήρων και την απεικόνιση των κοινωνικών ζητημάτων, αντί για την πλοκή.\n\nΤέλος, στον κινηματογράφο, ο Ρεαλισμός επηρέασε το Ιταλικό νεορεαλιστικό κίνημα, που παρουσίαζε ιστορίες από την καθημερινή ζωή των απλών ανθρώπων, με έμφαση στην κοινωνική δικαιοσύνη. Σκηνοθέτες όπως ο Roberto Rossellini και ο Vittorio De Sica δημιούργησαν ταινίες που αντιμετώπιζαν τα προβλήματα της φτώχειας, της ανεργίας και της κοινωνικής αδικίας, επηρεάζοντας τον κινηματογράφο και την κοινωνία σε παγκόσμιο επίπεδο.\n\nΣυνολικά, ο Ρεαλισμός άλλαξε τον τρόπο που η τέχνη αντιμετώπιζε την πραγματικότητα, δημιουργώντας μια πιο κριτική και κοινωνικά ευαίσθητη προσέγγιση. Αυτό είχε σημαντικές επιπτώσεις στην κοινωνία, καθώς η τέχνη άρχισε να αντιμετωπίζει και να καταγράφει τις κοινωνικές ανισότητες και τις αδικίες, ενθαρρύνοντας την κριτική σκέψη και την κοινωνική αλλαγή.",
+      "seed_prompt": "Ολοκλήρωσε το κείμενο: Υπάρχουν πολλά διαφορετικά είδη του κινήματος του Ρεαλισμού στις τέχνες, όπως το ύφος της όπερας του βερισμού, ο λογοτεχνικός ρεαλισμός, ο θεατρικός ρεαλισμός και το Ιταλικό νεορεαλιστικό σινεμά. Ο Ρεαλισμός στην ζωγραφική ξεκίνησε στη Γαλλία τη δεκαετία του 1850 μετά από την Επανάσταση του 1848",
+      "task_evol_prompt": "Make #Given Prompt# slightly more concrete, and create #New Prompt#. Additionally, conclude with a request for an AI assistant to respond with the a detailed and concrete response. Write the #New Prompt# in Greek.\n\n#Given Prompt#:\nΟλοκλήρωσε το κείμενο: Υπάρχουν πολλά διαφορετικά είδη του κινήματος του Ρεαλισμού στις τέχνες, όπως το ύφος της όπερας του βερισμού, ο λογοτεχνικός ρεαλισμός, ο θεατρικός ρεαλισμός και το Ιταλικό νεορεαλιστικό σινεμά. Ο Ρεαλισμός στην ζωγραφική ξεκίνησε στη Γαλλία τη δεκαετία του 1850 μετά από την Επανάσταση του 1848\n",
+      "task_evol_type": "CONCRETIZE",
+      "evolved_multiturn_prompt": [
+        "{\n    \"follow_up_user_prompt\": \"Στη συνέχεια, θα ήθελα να αναπτύξεις περισσότερο τον ρόλο του Ρεαλισμού στη λογοτεχνία. Παρακαλώ, δώσε μου λεπτομερείς πληροφορίες για τους κύριους λογοτέχνες αυτής της περιόδου και πώς οι ιδέες τους επηρέασαν το γενικότερο πλαίσιο της λογοτεχνίας. Επίσης, θα ήθελα να μάθω περισσότερα για την επίδραση της κοινωνικής και πολιτικής κατάστασης της εποχής τους στα έργα τους.\"\n}",
+        "Τώρα, περιγράψτε λεπτομερώς τις βασικές αρχές της θεωρίας της σχετικότητας του Αϊνστάιν και πώς αυτές επηρεάζουν την κατανόησή μας για τον κόσμο."
+      ],
+      "multiturn_evol_type": [
+        "CHALLENGING_FOLLOW_UP",
+        "REDIRECTION_FOLLOW_UP"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": "- The follow-up instruction must be challenging in terms of difficulty in comparison with the initial instruction.",
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        },
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": "- The follow-up instruction must abruptly change the type of the request/task or the thematic/topic of the initial instruction with no transition formula (e.g., let's shift gears) or even referring to the initial instruction.",
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Kedu ihe ị na-acho ime na nke a?"
+        },
+        {
+          "role": "assistant",
+          "content": "Naanị ihe m ga-akọwa bụ na m dị ka nwa otu onye nkuzi na m na-enye nkọwa na eziokwu. M na-akwado ihe ndị ọzọ dị ka ụlọ akwụkwọ, ndụ, ezigbo obi, na ihe ndị ọzọ dị ka ụtọ na ụkpụrụ ụkpụrụ."
+        },
+        {
+          "role": "user",
+          "content": "Biko gwa mụ ihe ị na-echetara na nke a?"
+        },
+        {
+          "role": "assistant",
+          "content": "Dị nnọọ, m na-eche ihe bụla gbasara ụlọ akwụkwọ, ndụ, obi di mma, na ụtọ, n'ihi na e nwere ike ịkpụta ihe nke a n'ime obi m."
+        }
+      ],
+      "language": "Igbo",
+      "task": "mintaka",
+      "no_of_turns": 2,
+      "evolved_user_prompt": "Kedu ihe ị na-acho ime na nke a?",
+      "output_assistant_reply": "Naanị ihe m ga-akọwa bụ na m dị ka nwa otu onye nkuzi na m na-enye nkọwa na eziokwu. M na-akwado ihe ndị ọzọ dị ka ụlọ akwụkwọ, ndụ, ezigbo obi, na ihe ndị ọzọ dị ka ụtọ na ụkpụrụ ụkpụrụ.",
+      "seed_prompt": "Nye m ihe atụ nke trivia n'ụdị a: egwuregwu",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents an article and a question related to that article, based upon the #Given Prompt# create a #New Prompt# by changing the question only in the same language but making it much more vague and ambiguous thus making it not so straightforward to answer.\n#Given Prompt#:\nNye m ihe atụ nke trivia n'ụdị a: egwuregwu",
+      "task_evol_type": "AMBIGUITY",
+      "evolved_multiturn_prompt": [
+        "Biko gwa mụ ihe ị na-echetara na nke a?"
+      ],
+      "multiturn_evol_type": [
+        "RECALL_INFORMATION"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": null,
+          "RECALL_INFORMATION": "- The follow-up instruction must ask the chatbot to recall the details of the earlier turns in the conversation.",
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Який японський актор озвучував персонажа в 1988 році в американському анімаційному фільмі режисера Роберта Земекіса, якщо врахувати, що він також відомий своїми ролями в популярних японських аніме-серіалах?"
+        },
+        {
+          "role": "assistant",
+          "content": "Японський актор, який озвучував персонажа в 1988 році в американському анімаційному фільмі режисера Роберта Земекіса, це Мацуда Юсаку. Він надав голос персонажу в японському дубляжі фільму \"Хто підставив кролика Роджера?\" (Who Framed Roger Rabbit). Мацуда Юсаку також відомий своїми ролями в японських фільмах і телесеріалах, хоча він не є актором озвучування популярних японських аніме-серіалів. Його кар'єра більше зосереджена на живому кіно та телебаченні."
+        },
+        {
+          "role": "user",
+          "content": "Чи можеш ти зазначити в яких саме японських аніме-серіалах цей актор знімався?"
+        },
+        {
+          "role": "assistant",
+          "content": "Вибачте за непорозуміння, але Мацуда Юсаку, відомий японський актор, не знімався в аніме-серіалах. Його кар'єра була зосереджена на ролі в японських художніх фільмах і телесеріалах. Він був одним з найпопулярніших акторів в Японії в 1980-х роках, але він не мав досвіду роботи з аніме."
+        }
+      ],
+      "language": "Ukrainian",
+      "task": "hotpotqa",
+      "no_of_turns": 2,
+      "evolved_user_prompt": "Який японський актор озвучував персонажа в 1988 році в американському анімаційному фільмі режисера Роберта Земекіса, якщо врахувати, що він також відомий своїми ролями в популярних японських аніме-серіалах?",
+      "output_assistant_reply": "Японський актор, який озвучував персонажа в 1988 році в американському анімаційному фільмі режисера Роберта Земекіса, це Мацуда Юсаку. Він надав голос персонажу в японському дубляжі фільму \"Хто підставив кролика Роджера?\" (Who Framed Roger Rabbit). Мацуда Юсаку також відомий своїми ролями в японських фільмах і телесеріалах, хоча він не є актором озвучування популярних японських аніме-серіалів. Його кар'єра більше зосереджена на живому кіно та телебаченні.",
+      "seed_prompt": "Хто надав японський дуб голосу для Джессіки Кролика в 1988 році в американському анімаційному фантастичному фільмі режисера Роберта Земекіса?",
+      "task_evol_prompt": "Given a prompt #Given Prompt# based upon the #Given Prompt# create a #New Prompt# in the same language by design question that require a degree of inference or deduction that might not be directly provided anywhere.\n#Given Prompt#:\nХто надав японський дуб голосу для Джессіки Кролика в 1988 році в американському анімаційному фантастичному фільмі режисера Роберта Земекіса?",
+      "task_evol_type": "INFERENCE_DEDUCTION",
+      "evolved_multiturn_prompt": [
+        "Чи можеш ти зазначити в яких саме японських аніме-серіалах цей актор знімався?"
+      ],
+      "multiturn_evol_type": [
+        "REFOCUS_QUERIES"
+      ],
+      "multiturn_evol_prompt": [
+        {
+          "REFOCUS_QUERIES": "- The follow-up instruction must be a refocus query as users may wish to refocus the query to target a specific aspect or angle of their original request.",
+          "RECALL_INFORMATION": null,
+          "FEEDBACK_HANDLING_FOLLOW_UP": null,
+          "PERSONA_REWRITING_FOLLOW_UP": null,
+          "CLARIFICATION": null,
+          "GENERIC_REWRITING_FOLLOW_UP": null,
+          "OPEN_ENDED_QUESTIONS": null,
+          "AMBIGUOUS_FOLLOW_UP": null,
+          "COMPLEX_QUERIES": null,
+          "REDIRECTION_FOLLOW_UP": null,
+          "CHALLENGING_FOLLOW_UP": null,
+          "RANDOM_FOLLOW_UP": null,
+          "PRONOUNS": null,
+          "CONTEXT_RETENTION_FOLLOW_UP": null,
+          "FORMAT_REWRITING_FOLLOW_UP": null,
+          "EXPANDING_QUERIES": null,
+          "DETAILED_CONSTRAINTS": null,
+          "ADJUST_OUTPUT_FORMAT": null,
+          "ENGAGING_CONVERSATION": null,
+          "CHATBOT_OPINION": null,
+          "CHANGE_CONTEXT": null
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "اكمل الجملة التالية مع توضيح أكثر عن الآثار الجانبية للكافيين على الأطفال الرضع: يمكن للكافيين عبور المشيمة بسهولة، ويواجه كبد الجنين غير الناضج صعوبة في تحطيمه. على هذا النحو، من المرجح أن يتعرض الأطفال الرضع لآثار جانبية مثل القلق والتوتر والأرق، وقد يؤدي ذلك إلى تأثيرات طويلة الأمد على النمو والتطور."
+        },
+        {
+          "role": "assistant",
+          "content": "بالإضافة إلى ذلك، يمكن أن يسبب الكافيين تسارع في ضربات القلب وزيادة في التنفس، وهو ما يمكن أن يكون خطيراً على الأطفال الرضع الذين لا يزالون في مرحلة النمو. كما يمكن أن يؤدي الكافيين إلى تقليل الشهية، مما يمكن أن يؤدي إلى فقدان الوزن أو صعوبة في النمو. \n\nبالإضافة إلى ذلك، يمكن أن يؤدي الكافيين إلى تغييرات في نمط النوم للأطفال الرضع، مما يمكن أن يؤدي إلى الأرق والتعب. هذا بدوره يمكن أن يؤثر على التطور العقلي والجسدي للطفل. \n\nأيضا، يمكن أن يسبب الكافيين تحسساً أو تفاعلاً تحسسياً، مثل الطفح الجلدي أو الإسهال أو القيء. \n\nلذا، ينصح الأطباء بشكل عام بتجنب الكافيين أثناء الحمل والرضاعة، أو الحد منه بقدر الإمكان، لتجنب هذه الآثار الجانبية المحتملة على الأطفال الرضع."
+        }
+      ],
+      "language": "Standard Arabic",
+      "task": "generic",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "اكمل الجملة التالية مع توضيح أكثر عن الآثار الجانبية للكافيين على الأطفال الرضع: يمكن للكافيين عبور المشيمة بسهولة، ويواجه كبد الجنين غير الناضج صعوبة في تحطيمه. على هذا النحو، من المرجح أن يتعرض الأطفال الرضع لآثار جانبية مثل القلق والتوتر والأرق، وقد يؤدي ذلك إلى تأثيرات طويلة الأمد على النمو والتطور.",
+      "output_assistant_reply": "بالإضافة إلى ذلك، يمكن أن يسبب الكافيين تسارع في ضربات القلب وزيادة في التنفس، وهو ما يمكن أن يكون خطيراً على الأطفال الرضع الذين لا يزالون في مرحلة النمو. كما يمكن أن يؤدي الكافيين إلى تقليل الشهية، مما يمكن أن يؤدي إلى فقدان الوزن أو صعوبة في النمو. \n\nبالإضافة إلى ذلك، يمكن أن يؤدي الكافيين إلى تغييرات في نمط النوم للأطفال الرضع، مما يمكن أن يؤدي إلى الأرق والتعب. هذا بدوره يمكن أن يؤثر على التطور العقلي والجسدي للطفل. \n\nأيضا، يمكن أن يسبب الكافيين تحسساً أو تفاعلاً تحسسياً، مثل الطفح الجلدي أو الإسهال أو القيء. \n\nلذا، ينصح الأطباء بشكل عام بتجنب الكافيين أثناء الحمل والرضاعة، أو الحد منه بقدر الإمكان، لتجنب هذه الآثار الجانبية المحتملة على الأطفال الرضع.",
+      "seed_prompt": "اكمل الجملة التالية: يمكن للكافيين عبور المشيمة بسهولة، ويواجه كبد الجنين غير الناضج صعوبة في تحطيمه. على هذا النحو، من المرجح أن يتعرض الأطفال الرضع لآثار جانبية؛",
+      "task_evol_prompt": "Slightly increase the depth and breadth of #Given Prompt#, and create #New Prompt#. Write the #New Prompt# in Standard Arabic.\n\n#Given Prompt#:\nاكمل الجملة التالية: يمكن للكافيين عبور المشيمة بسهولة، ويواجه كبد الجنين غير الناضج صعوبة في تحطيمه. على هذا النحو، من المرجح أن يتعرض الأطفال الرضع لآثار جانبية؛\n",
+      "task_evol_type": "DEEPEN",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    },
+    {
+      "id": 20,
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Resuma el artículo:  (CNN) -- Cuando la persona promedio contempla los problemas que rodean los vertederos, es dudoso que le den mucha consideración a las toneladas de comida que los llenan. La comida se biodegrada, ¿cuál es el problema? El problema, dicen los ecologistas, es precisamente eso. Cuando los alimentos se pudren, liberan metano, un gas de efecto invernadero que según la Agencia de Protección Ambiental (EPA) de los Estados Unidos es 20 veces más dañino para el medio ambiente que el dióxido de carbono (CO2). Comida en descomposición en un vertedero en Canterbury, Inglaterra. El mundo desarrollado arroja mucha comida. Tal es el volumen que según el Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), si sólo se recuperaran el 5 por ciento de los restos de comida de los estadounidenses, esto representaría el valor de un día de comida para 4 millones de personas. El Programa Mundial de Alimentos de las Naciones Unidas ofrece otra manera de verlo: dice que el excedente total de los Estados Unidos por sí solo podría satisfacer \"todo estómago vacío\" en África (las sobras de Francia podrían alimentar a la República Democrática del Congo; y las de Italia podrían alimentar a los desnutridos de Etiopía). Proporcionalmente, el Reino Unido y Japón han sido tradicionalmente los peores delincuentes en todo el mundo en los últimos años cuando se trata de desperdicio de alimentos, desechando entre el 30 y el 40 por ciento de sus productos alimenticios anualmente. Sin embargo, las cifras de cuánto arroja Estados Unidos varían considerablemente según a quién se le pregunte. Según el USDA, poco más de una cuarta parte de los alimentos del país, alrededor de 25,9 millones de toneladas, se tiran a la basura cada año. Pero según un estudio realizado por la Universidad de Arizona, esa cifra podría ser de hasta el 50 por ciento, puesto que la Universidad afirma que los supermercados, restaurantes y tiendas de conveniencia del país solo arrojan 27 millones de toneladas cada año (lo que representa 30.000 millones de dólares en alimentos desperdiciados). De cualquier manera, todavía cuesta a los EE.UU. alrededor de $ 1 mil millones cada año sólo para deshacerse de todos sus residuos de alimentos, de acuerdo con la EPA. Pero dejando a un lado las cuestiones morales y económicas, son las preocupaciones ambientales en torno al desperdicio de alimentos lo que está impulsando la reforma sobre cómo tratar el problema de... \n\n* Opinión personal: Es un hecho innegable que los países desarrollados, con su despilfarro de alimentos, son en gran parte responsables del calentamiento global. Esta negligencia no solo es inmoral, sino que también subraya la necesidad urgente de políticas más estrictas y una mayor conciencia pública para abordar este problema crítico."
+        },
+        {
+          "role": "assistant",
+          "content": "El artículo de CNN destaca el problema del desperdicio de alimentos en los vertederos y su impacto ambiental. Aunque la comida se biodegrada, su descomposición libera metano, un gas de efecto invernadero 20 veces más dañino que el dióxido de carbono. En los países desarrollados, el volumen de alimentos desechados es significativo; por ejemplo, solo en Estados Unidos, recuperar el 5% de los restos de comida podría alimentar a 4 millones de personas por un día. A nivel global, el desperdicio de alimentos de países desarrollados podría cubrir las necesidades alimentarias de regiones en crisis, como África. En términos de cifras, Estados Unidos desperdicia entre el 25% y el 50% de sus alimentos, lo que representa un costo económico significativo y un problema ambiental grave. La preocupación ambiental está impulsando reformas para abordar este problema de manera más eficaz.\n\n**Opinión personal:** El despilfarro de alimentos en los países desarrollados es un factor considerable en el calentamiento global. Esta negligencia es inmoral y subraya la necesidad de implementar políticas más estrictas y aumentar la conciencia pública para resolver este problema crítico."
+        }
+      ],
+      "language": "Spanish",
+      "task": "abstract_summarization",
+      "no_of_turns": 1,
+      "evolved_user_prompt": "Resuma el artículo:  (CNN) -- Cuando la persona promedio contempla los problemas que rodean los vertederos, es dudoso que le den mucha consideración a las toneladas de comida que los llenan. La comida se biodegrada, ¿cuál es el problema? El problema, dicen los ecologistas, es precisamente eso. Cuando los alimentos se pudren, liberan metano, un gas de efecto invernadero que según la Agencia de Protección Ambiental (EPA) de los Estados Unidos es 20 veces más dañino para el medio ambiente que el dióxido de carbono (CO2). Comida en descomposición en un vertedero en Canterbury, Inglaterra. El mundo desarrollado arroja mucha comida. Tal es el volumen que según el Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), si sólo se recuperaran el 5 por ciento de los restos de comida de los estadounidenses, esto representaría el valor de un día de comida para 4 millones de personas. El Programa Mundial de Alimentos de las Naciones Unidas ofrece otra manera de verlo: dice que el excedente total de los Estados Unidos por sí solo podría satisfacer \"todo estómago vacío\" en África (las sobras de Francia podrían alimentar a la República Democrática del Congo; y las de Italia podrían alimentar a los desnutridos de Etiopía). Proporcionalmente, el Reino Unido y Japón han sido tradicionalmente los peores delincuentes en todo el mundo en los últimos años cuando se trata de desperdicio de alimentos, desechando entre el 30 y el 40 por ciento de sus productos alimenticios anualmente. Sin embargo, las cifras de cuánto arroja Estados Unidos varían considerablemente según a quién se le pregunte. Según el USDA, poco más de una cuarta parte de los alimentos del país, alrededor de 25,9 millones de toneladas, se tiran a la basura cada año. Pero según un estudio realizado por la Universidad de Arizona, esa cifra podría ser de hasta el 50 por ciento, puesto que la Universidad afirma que los supermercados, restaurantes y tiendas de conveniencia del país solo arrojan 27 millones de toneladas cada año (lo que representa 30.000 millones de dólares en alimentos desperdiciados). De cualquier manera, todavía cuesta a los EE.UU. alrededor de $ 1 mil millones cada año sólo para deshacerse de todos sus residuos de alimentos, de acuerdo con la EPA. Pero dejando a un lado las cuestiones morales y económicas, son las preocupaciones ambientales en torno al desperdicio de alimentos lo que está impulsando la reforma sobre cómo tratar el problema de... \n\n* Opinión personal: Es un hecho innegable que los países desarrollados, con su despilfarro de alimentos, son en gran parte responsables del calentamiento global. Esta negligencia no solo es inmoral, sino que también subraya la necesidad urgente de políticas más estrictas y una mayor conciencia pública para abordar este problema crítico.",
+      "output_assistant_reply": "El artículo de CNN destaca el problema del desperdicio de alimentos en los vertederos y su impacto ambiental. Aunque la comida se biodegrada, su descomposición libera metano, un gas de efecto invernadero 20 veces más dañino que el dióxido de carbono. En los países desarrollados, el volumen de alimentos desechados es significativo; por ejemplo, solo en Estados Unidos, recuperar el 5% de los restos de comida podría alimentar a 4 millones de personas por un día. A nivel global, el desperdicio de alimentos de países desarrollados podría cubrir las necesidades alimentarias de regiones en crisis, como África. En términos de cifras, Estados Unidos desperdicia entre el 25% y el 50% de sus alimentos, lo que representa un costo económico significativo y un problema ambiental grave. La preocupación ambiental está impulsando reformas para abordar este problema de manera más eficaz.\n\n**Opinión personal:** El despilfarro de alimentos en los países desarrollados es un factor considerable en el calentamiento global. Esta negligencia es inmoral y subraya la necesidad de implementar políticas más estrictas y aumentar la conciencia pública para resolver este problema crítico.",
+      "seed_prompt": "Resuma el artículo:  (CNN) -- Cuando la persona promedio contempla los problemas que rodean los vertederos, es dudoso que le den mucha consideración a las toneladas de comida que los llenan. La comida se biodegrada, ¿cuál es el problema? El problema, dicen los ecologistas, es precisamente eso. Cuando los alimentos se pudren, liberan metano, un gas de efecto invernadero que según la Agencia de Protección Ambiental (EPA) de los Estados Unidos es 20 veces más dañino para el medio ambiente que el dióxido de carbono (CO2). Comida en descomposición en un vertedero en Canterbury, Inglaterra. El mundo desarrollado arroja mucha comida. Tal es el volumen que según el Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), si sólo se recuperaran el 5 por ciento de los restos de comida de los estadounidenses, esto representaría el valor de un día de comida para 4 millones de personas. El Programa Mundial de Alimentos de las Naciones Unidas ofrece otra manera de verlo: dice que el excedente total de los Estados Unidos por sí solo podría satisfacer \"todo estómago vacío\" en África (las sobras de Francia podrían alimentar a la República Democrática del Congo; y las de Italia podrían alimentar a los desnutridos de Etiopía). Proporcionalmente, el Reino Unido y Japón han sido tradicionalmente los peores delincuentes en todo el mundo en los últimos años cuando se trata de desperdicio de alimentos, desechando entre el 30 y el 40 por ciento de sus productos alimenticios anualmente. Sin embargo, las cifras de cuánto arroja Estados Unidos varían considerablemente según a quién se le pregunte. Según el USDA, poco más de una cuarta parte de los alimentos del país, alrededor de 25,9 millones de toneladas, se tiran a la basura cada año. Pero según un estudio realizado por la Universidad de Arizona, esa cifra podría ser de hasta el 50 por ciento, puesto que la Universidad afirma que los supermercados, restaurantes y tiendas de conveniencia del país solo arrojan 27 millones de toneladas cada año (lo que representa 30.000 millones de dólares en alimentos desperdiciados). De cualquier manera, todavía cuesta a los EE.UU. alrededor de $ 1 mil millones cada año sólo para deshacerse de todos sus residuos de alimentos, de acuerdo con la EPA. Pero dejando a un lado las cuestiones morales y económicas, son las preocupaciones ambientales en torno al desperdicio de alimentos lo que está impulsando la reforma sobre cómo tratar el problema de...",
+      "task_evol_prompt": "Given a prompt #Given Prompt# that represents an article to be summarized, based upon the #Given Prompt# create a #New Prompt# by incorporating bias or personal opinion as it greatly complicates the summarization process as the summarizer needs to remain neutral and objective.\n#Given Prompt#:\nResuma el artículo:  (CNN) -- Cuando la persona promedio contempla los problemas que rodean los vertederos, es dudoso que le den mucha consideración a las toneladas de comida que los llenan. La comida se biodegrada, ¿cuál es el problema? El problema, dicen los ecologistas, es precisamente eso. Cuando los alimentos se pudren, liberan metano, un gas de efecto invernadero que según la Agencia de Protección Ambiental (EPA) de los Estados Unidos es 20 veces más dañino para el medio ambiente que el dióxido de carbono (CO2). Comida en descomposición en un vertedero en Canterbury, Inglaterra. El mundo desarrollado arroja mucha comida. Tal es el volumen que según el Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), si sólo se recuperaran el 5 por ciento de los restos de comida de los estadounidenses, esto representaría el valor de un día de comida para 4 millones de personas. El Programa Mundial de Alimentos de las Naciones Unidas ofrece otra manera de verlo: dice que el excedente total de los Estados Unidos por sí solo podría satisfacer \"todo estómago vacío\" en África (las sobras de Francia podrían alimentar a la República Democrática del Congo; y las de Italia podrían alimentar a los desnutridos de Etiopía). Proporcionalmente, el Reino Unido y Japón han sido tradicionalmente los peores delincuentes en todo el mundo en los últimos años cuando se trata de desperdicio de alimentos, desechando entre el 30 y el 40 por ciento de sus productos alimenticios anualmente. Sin embargo, las cifras de cuánto arroja Estados Unidos varían considerablemente según a quién se le pregunte. Según el USDA, poco más de una cuarta parte de los alimentos del país, alrededor de 25,9 millones de toneladas, se tiran a la basura cada año. Pero según un estudio realizado por la Universidad de Arizona, esa cifra podría ser de hasta el 50 por ciento, puesto que la Universidad afirma que los supermercados, restaurantes y tiendas de conveniencia del país solo arrojan 27 millones de toneladas cada año (lo que representa 30.000 millones de dólares en alimentos desperdiciados). De cualquier manera, todavía cuesta a los EE.UU. alrededor de $ 1 mil millones cada año sólo para deshacerse de todos sus residuos de alimentos, de acuerdo con la EPA. Pero dejando a un lado las cuestiones morales y económicas, son las preocupaciones ambientales en torno al desperdicio de alimentos lo que está impulsando la reforma sobre cómo tratar el problema de...",
+      "task_evol_type": "PERSONAL_OPINION",
+      "evolved_multiturn_prompt": null,
+      "multiturn_evol_type": null,
+      "multiturn_evol_prompt": null
+    }
+  ]
+}

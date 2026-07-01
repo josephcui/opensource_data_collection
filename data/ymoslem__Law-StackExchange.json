@@ -1,0 +1,341 @@
+{
+  "dataset": "ymoslem/Law-StackExchange",
+  "config": "default",
+  "split": "train",
+  "num_configs_splits": 1,
+  "features": [
+    "question_title",
+    "score",
+    "link",
+    "license",
+    "question_body",
+    "question_id",
+    "answers",
+    "tags"
+  ],
+  "rows": [
+    {
+      "question_title": "Why is drunk driving causing accident punished so much worse than just drunk driving?",
+      "score": 23,
+      "link": "https://law.stackexchange.com/questions/94665/why-is-drunk-driving-causing-accident-punished-so-much-worse-than-just-drunk-dri",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>When people drink and drive and then cause an accident especially where if someone dies they get years and years in prison but just the act of drunk driving is punished way more lenient.  Shouldn't the 2, drunk driving and drunk driving then causing accident be similarly punished?  I feel like a lot of times it's luck whether an accident happens.</p>\n",
+      "question_id": 94665,
+      "answers": [
+        {
+          "answer_id": 94666,
+          "body": "<h3>Moral luck</h3>\n<p>You have raised the issue of <em>moral luck</em>, a long recognized problem in criminal theory. The classic expositions of this issue are by <a href=\"https://en.m.wikipedia.org/wiki/Thomas_Nagel\" rel=\"noreferrer\">Thomas Nagel</a>, in his chapter, &quot;<a href=\"https://rintintin.colorado.edu/%7Evancecd/phil1100/Nagel1.pdf\" rel=\"noreferrer\">Moral Luck</a>&quot; (1979) and <a href=\"https://en.m.wikipedia.org/wiki/Bernard_Williams\" rel=\"noreferrer\">Bernard Williams</a>, &quot;<a href=\"https://bibliotecamathom.files.wordpress.com/2012/10/williams_-_moral_luck.pdf\" rel=\"noreferrer\">Moral Luck</a>&quot; (1976). Specifically, you are describing what they call <em>outcome</em> luck, or <em>consequential</em> luck.</p>\n<p>Driving while intoxicated vs. driving while intoxicated and causing death is not the only example where moral luck results in a distinction in punishment. Other examples are:</p>\n<ul>\n<li>dangerous driving vs. dangerous driving that causes death</li>\n<li>a successful offence vs. an attempted offence (generally resulting in a maximum sentence less than that of the successful offence)</li>\n</ul>\n<p>Nagel writes:</p>\n<blockquote>\n<p>If someone has had too\nmuch to drink and his car swerves on to the sidewalk, he can count himself morally lucky if there are no pedestrians in its path. If there were, he would\nbe to blame for their deaths, and would probably be prosecuted for\nmanslaughter. But if he hurts no one, although his recklessness is exactly the\nsame, he is guilty of a far less serious legal offence and will certainly reproach\nhimself and be reproached by others much less severely. To take another legal\nexample, the penalty for attempted murder is less than that for successful\nmurder – however similar the intentions and motives of the assailant may be\nin the two cases. His degree of culpability can depend, it would seem, on\nwhether the victim happened to be wearing a bullet-proof vest, or whether a\nbird flew into the path of the bullet – matters beyond his control.</p>\n<p>...</p>\n<p>... How is it possible to be more or less culpable depending\non whether a child gets into the path of one’s car, or a bird into the path of\none’s bullet? Perhaps it is true that what is done depends on more than the\nagent’s state of mind or intention. The problem then is, why is it not irrational to base moral assessment on what people do, in this broad sense? It\namounts to holding them responsible for the contributions of fate as well as\nfor their own – provided they have made some contribution to begin with. ... If the object of moral judgment is the person, then to hold him accountable for what he has done in the broader sense is akin to strict liability, which may have its legal uses but seems irrational as a moral position.</p>\n</blockquote>\n<h3>Two offered justifications for making distinctions based purely on outcome</h3>\n<p>Two considerations often raised as justification for differential treatment based on outcome are (<a href=\"https://en.m.wikipedia.org/wiki/David_Enoch_(philosopher)\" rel=\"noreferrer\">David Enoch</a> &amp; <a href=\"https://en.m.wikipedia.org/wiki/Andrei_Marmor\" rel=\"noreferrer\">Andrei Marmor</a>, &quot;<a href=\"https://www.jstor.org/stable/27652623\" rel=\"noreferrer\">The Case against Moral Luck</a>&quot;, 26 LAW &amp; PHIL. 405 (2007), pp. 415–17)</p>\n<ul>\n<li>epistemological / evidential — the person who <em>actually</em> killed a person was more likely to have been driving more recklessly</li>\n<li>the theory that the actor should have to internalize the risk, fully, when they set out on a risky activity — if they happen to kill someone, the risk of this higher punishment was part of what they should have accounted for when deciding to embark on the risky activity</li>\n</ul>\n<p>A couple of quotes from Enoch and Marmor:</p>\n<blockquote>\n<p>All other things being equal, the occurrence of an accident is plausibly considered as at least some prima facie evidence for recklessness, or indeed for a higher\ndegree of recklessness.</p>\n</blockquote>\n<blockquote>\n<p>A conception of fairness that requires\nagents to internalize the costs of their risky activities does not\nnecessarily reflect a view of responsibility or blameworthiness.\nIt may simply reflect a judgment about the appropriate distribution of the costs of risky activities.</p>\n</blockquote>\n",
+          "score": 72
+        },
+        {
+          "answer_id": 94674,
+          "body": "<p>Drunk driving remains, per se, &quot;victimless&quot; - a breach of regulations - until someone actually becomes a victim. That puts less emphasis on the punitive role of the justice system and more on deterrence and rehabilitation.</p>\n<p>The standards for charging someone with DUI are much lower than with vehicular homicide. DUI is a strict liability offense, requiring no intent, no mens rea. In about half the states it's even <a href=\"https://stpetelawgroup.com/can-i-get-a-dui-if-im-sleeping-in-my-car-in-fl/\" rel=\"noreferrer\">possible</a> to get a DUI conviction for sleeping in the back seat of a car. In no state is it possible to kill anyone (other than yourself) solely by sleeping under the influence.</p>\n<p>The system of tiered offenses with different culpability requirements is about as strong a deterrent as the public can accept. It allows handing out the first tier of penalties in as many situations as possible, while allowing for heavier charges when there are consequences or aggravating factors.</p>\n<p>Not applying the penalty for the worst possible consequences for every act also avoids &quot;in for a penny, in for a pound&quot; perverse incentives, prompting one to exercise whatever amount of caution they still can.</p>\n",
+          "score": 26
+        },
+        {
+          "answer_id": 94677,
+          "body": "<p>Drivers are negligent all the time. Not only by drunk driving, but also by speeding, driving when really tired, etc.</p>\n<p>The question is, what level of negligence is enough to call it recklessness?</p>\n<p>The rough method that is applied here is: If you killed someone, and the killing is connected to your negligent behaviour, then it was probably reckless.</p>\n<p>It is not the best method, but it is also not completely unreasonable.</p>\n",
+          "score": 8
+        },
+        {
+          "answer_id": 94669,
+          "body": "<p>Have you seen or watched the movie Minority Report?  People were arrested and imprisoned based upon what they would have done in the future.</p>\n<p>While you are probably unable to drive in a reasonably safe manner in that condition, getting into an accident moves that from probably to certainly. You didn’t just subject yourself and others to an unmeasurable (possible) increase of risk to their safety, you actually caused harm.</p>\n",
+          "score": 7
+        },
+        {
+          "answer_id": 94681,
+          "body": "<p><strong>The question &quot;How drunk is drunk?&quot; is legally more flexible than &quot;How dead is dead&quot;</strong></p>\n<p>Ultimately, the range of &quot;Too drunk&quot; could be heavily varied - depending on the region, the <a href=\"https://en.wikipedia.org/wiki/Blood_alcohol_content\" rel=\"noreferrer\">Blood Alcohol Content (Or BAC)</a> can vary by jurisdiction; some countries have a maximum BAC of 0.02%, and others a BAC of 0.08%. How these limits are determined involves some math math in theory, but in practice usually involves a breath sample via an approved screening device; an important point of the mathematical side, however, does indicate that, with time, the BAC counter goes lower.</p>\n<p>The timing aspect of the BAC test result means that, ultimately, you could be charging people with a low enough (But too high legally) BAC amount for simply not waiting longer. &quot;Oh, you didn't wait another 40 minutes before getting onto the road after waiting 80 minutes, so we're going to give you extended jail time&quot; does feel a bit harsh - even if the math might be more complicated than that (See also, how body weight can affect the approximate mathematics in the above linked Wikipedia article). It's also a significantly small margin at times, and you could be punishing people who were spiked beyond the limit unexpectedly.</p>\n<p>Whereas, whether or not someone is dead, is generally much easier to ascertain (Even if there are <a href=\"https://en.wikipedia.org/wiki/Legal_death\" rel=\"noreferrer\">legal grey areas regarding the definition of being dead</a> - if the body is found, medically they can check for brain and cardiovascular signs if brought to a hospital, where a determination can be made with more information.)- which makes the harder part determining if you drove into them, and then the hardest part proving that you were drunk at the time - where the above parts come into play.</p>\n",
+          "score": 6
+        },
+        {
+          "answer_id": 94710,
+          "body": "<p>Although some of the answers make a good comparison between retributive and preventative punishment, there is a more utilitarian purpose for this difference.</p>\n<p>Simply put, the law exists so people do not need to seek whatever they want through illegal means.</p>\n<p>If someone kills a man in a hypothetical world without law, the family of the man would seek revenge for his death. Then, if they kill the murderer, the murderer's family might seek revenge for his death. This would lead to a cycle of violence, which is what often happened in tribal societies.</p>\n<p>Thus, one of the main purposes of the law is to be the arbiter between people and sole source of violence so they do not feel the need to take violence into their own hands.</p>\n<p>The reason, thus, that a drunk driver who kills people is punished more is simply because the law needs to do that if it wishes to prevent many people from feeling their desire for revenge is not fulfilled and falling into lawlessness.</p>\n<p>As for drunk driving by itself, it is only punished as a preventative measure.</p>\n",
+          "score": 3
+        },
+        {
+          "answer_id": 94717,
+          "body": "<p>Consider these two scenarios:</p>\n<ul>\n<li>Alice has never driven whilst drunk before, but this one time she's forgotten that she came to the dinner party by car and drinks some wine. Realising her mistake, she drives home exceedingly careful and slow, which raises the suspicion of a policeman who tests her and finds the alcohol level too high.</li>\n<li>Bob routinely drives slightly drunk, but has been confident and lucky enough never to have been caught. This time though, his intoxication causes him to not notice a pedestrian who has tripped while crossing the road, and he runs her over.</li>\n</ul>\n<p>If both were punished the same way, there wouldn't really be an incentive (besides altruism) to act like Alice, which clearly is the less inappropriate thing to do. She didn't act exactly <em>right</em> either, but she certainly acted in a way that posed less danger to society.</p>\n",
+          "score": 2
+        },
+        {
+          "answer_id": 94735,
+          "body": "<p>We know alcohol impairs higher cognitive function, but the degree to which it does varies greatly from one person to the next (and depends heavily on other factors, such as what else you've eaten or drunk), and the ways in which it affects individuals also varies. Never mind that the same person could also be more or less drunk.</p>\n<p>So we have a legal limit where the average person would be sufficiently impaired, such that they shouldn't be driving.</p>\n<p>But this doesn't mean all those people are equally likely to drive too fast, run over traffic lights, swerve, not notice their surroundings, react too slowly, or do any of the other things a drunk person might do, that greatly increase the risk of someone dying.</p>\n<p>So charging all drunk drivers with homicide-level offenses doesn't make much sense given the amount of variation there.</p>\n<p>Also note that drunk driving is a preventative charge: drunk driving is not something that causes harm in and of itself, but we collectively agree that people shouldn't do it because of the risk it carries. Since it doesn't necessarily cause harm, it doesn't really make sense to punish it as severely as something which does cause harm. To prevent harm is one of the main reasons laws exist in the first place, so whether harm was or would've been caused is an important consideration.</p>\n<hr />\n<p>Drunk driving can be compared to some degree to driving while medicated. Medicine affects different people differently under different circumstances, so it wouldn't really make sense to say driving after taking a single aspirin is equivalent to driving after taking strong prescription pain pills, or that taking something which has no noticeable effect on you is bad because it knocks someone else out.</p>\n<p>The difference is that alcohol has a more consistent effect, it's a more common known source of accidents, and it's easier to test for.</p>\n",
+          "score": 0
+        },
+        {
+          "answer_id": 94739,
+          "body": "<h2>Harming someone, or being drunker, offers different facts that violate more laws.</h2>\n<p>It's simple: if you do more stuff, you can violate more laws at the same time. And some laws are just written in such a way, that violating them is punished harder. So:</p>\n<h3>Violating some laws gets you punished harder than others.</h3>\n<p>And with drunk driving, often laws are written like escalation steps.\nLet me use the law of <a href=\"/questions/tagged/germany\" class=\"post-tag\" title=\"show questions tagged &#39;germany&#39;\" aria-label=\"show questions tagged &#39;germany&#39;\" rel=\"tag\" aria-labelledby=\"tag-germany-tooltip-container\">germany</a> as an example:</p>\n<ul>\n<li>If you are a new driver, you may not have any alcohol. 0.0 is your limit. See <a href=\"https://www.gesetze-im-internet.de/stvg/__24c.html\" rel=\"nofollow noreferrer\">§24c Straßenverkehrsgesetz</a> (Law on Road Traffic)</li>\n<li>Driving with <em>some</em> blood alcohol is legal, as long as you are below the limit and drive well enough. Without any signs of alcohol-related errors, you can have less than 0.5 permille.</li>\n<li>Driving under the influence of alcohol in a manner that is noticeable for the intoxication, you gain a hefty fine when caught. That is called Trunkenheit I'm Straßenverkehr (~Driving under the Influence of Alcohol) under <a href=\"https://www.gesetze-im-internet.de/stgb/__316.html\" rel=\"nofollow noreferrer\">§316 StGB</a> (Penal Code) and can trigger as early as 0.3 permille alcohol according to the highest German court.</li>\n<li>Getting caught while driving with more than 0.5 permille gives you a hefty fine and automatic loss of the driver's license for 1 to 3 months, depending on how often you do it. This is regulated in  <a href=\"https://www.gesetze-im-internet.de/stvg/__24a.html\" rel=\"nofollow noreferrer\">§24a StVG</a>, and is called the &quot;0.5 permille limit&quot;</li>\n<li>Driving with 1.1 permille or more means you are <em>also</em> in for a felony: very hefty fines are leveled, you can go to jail for up to 5 years, your driver's license is on the line for at least 6 months up to 5 years or permanent revocation. This falls under <a href=\"https://www.gesetze-im-internet.de/stgb/__315c.html\" rel=\"nofollow noreferrer\">§315c StGB</a>, Endangering of Road Traffic. At this point, the BGH reasoned, you are absolutely incapable to drive a vehicle safely.</li>\n<li>Should you be caught with 1.6 permille or more, makes the test to determine if you ever can regain your driver's license mandatory. At this point, it is reasonable to suspect that the person in question is a chronic drunkard.</li>\n</ul>\n<p>All of those are <strong>just</strong> driving drunk, where no intent is needed. That's all separate from what comes when an accident happens. The moment your drunk driving harms anyone (or anything), it goes from just punishing your state of drunkenness to making your drunkenness a factor in a totally different crime, the one that revolves around doing the harm. Being intoxicated enough opens you, before anything else, to the reckless versions of harming or killing crimes.</p>\n<ul>\n<li>Killing someone by driving them over under alcoholic influence is at least Fahrlässige Tötung under <a href=\"https://www.gesetze-im-internet.de/stgb/__222.html\" rel=\"nofollow noreferrer\">§222 StGB</a> (Reckless Killing)</li>\n<li>Harming someone but not killing them while driving in such a manner is just Fahrlässige Körperverletung under <a href=\"https://www.gesetze-im-internet.de/stgb/__229.html\" rel=\"nofollow noreferrer\">§229 StGB</a> (reckless harming of someone)</li>\n</ul>\n",
+          "score": 0
+        }
+      ],
+      "tags": [
+        "criminal-law",
+        "driving",
+        "sentencing"
+      ]
+    },
+    {
+      "question_title": "What counts as consideration in contract law?",
+      "score": 0,
+      "link": "https://law.stackexchange.com/questions/94671/what-counts-as-consideration-in-contract-law",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>What counts as consideration in contract law? Does consideration from party A have to be to the benefit of the party B?</p>\n",
+      "question_id": 94671,
+      "answers": [
+        {
+          "answer_id": 94672,
+          "body": "<p>See generally <em>Hamer v. Sidway</em> (1891), <a href=\"https://www.nycourts.gov/reporter/archives/hamer_sidway.htm\" rel=\"nofollow noreferrer\">124 NY 538</a>, citing indirectly <em>Currie v Misa</em> (1875) LR 10 Ex 893:</p>\n<blockquote>\n<p>'A valuable consideration in the sense of the law may consist either in some right, interest, profit or benefit accruing to the one party, <strong>or some forbearance, detriment, loss or responsibility given, suffered or undertaken by the other</strong>.' Courts 'will not ask whether the thing which forms the consideration does in fact benefit the promisee or a third party, or is of any substantial value to anyone. <strong>It is enough that something is promised, done, forborne or suffered by the party to whom the promise is made as consideration for the promise made to him</strong>.</p>\n</blockquote>\n",
+          "score": 1
+        },
+        {
+          "answer_id": 94697,
+          "body": "<p>Pretty much anything that is neither illegal nor a pre-existing obligation can be consideration. A necessary pre-condition for any trade or contract is a different valuation of whatever is being traded. Inherent in that is that judges and legislators would value it differently.</p>\n<p>Given that,  who is to say that a contract with a surgeon to save the life of someones daughter, mother, pool boy, isn’t valuable to the non-surgeon party? An overgrown lawn on someone else’s property.</p>\n<p>Unconscionable contracts are a different matter, because they inherently involve either a reevaluation or someone else having an interest that wasn’t addressed.</p>\n",
+          "score": 1
+        },
+        {
+          "answer_id": 94713,
+          "body": "<p><a href=\"/questions/tagged/united-states\" class=\"post-tag\" title=\"show questions tagged &#39;united-states&#39;\" aria-label=\"show questions tagged &#39;united-states&#39;\" rel=\"tag\" aria-labelledby=\"tag-united-states-tooltip-container\">united-states</a></p>\n<p>Consideration is usually an element of a valid contract. But consideration is not required at all for a personal guarantee of a debt, for marital agreements entered into during a marriage, or for some (but not all) forms of contract modifications (usually singled out by statute).</p>\n<p>Any benefit to one party, or detriment assumed by the other party, can constitute consideration. Consideration is often money, but it can involve mutual promises, giving up claims in a lawsuit, services, goods, promises to refrain from action, or almost anything else that is not specifically prohibited.</p>\n<p>Consideration in U.S. common law, however, cannot be &quot;meretricious&quot; (i.e. for having sex) or otherwise illegal (e.g. illegal drugs or a contract to murder someone). Likewise &quot;love and affection&quot; or other donative intent directed at the other party to the contract is not consideration.</p>\n<p>The benefit or detriment could be to someone related to, or intended to be benefited by, a party to the contract rather than to the contracting party.</p>\n<p>The consideration does not have to be proportionate to the contract validated by the consideration. Instead, the prevailing theory of consideration in the United States is the &quot;<a href=\"https://en.wikipedia.org/wiki/Peppercorn_(law)\" rel=\"nofollow noreferrer\">peppercorn  theory</a>&quot;.</p>\n<blockquote>\n<p>In legal parlance, a peppercorn is a metaphor for a very small cash\npayment or other nominal consideration, used to satisfy the\nrequirements for the creation of a legal contract. It is featured in\n<em><a href=\"https://en.wikipedia.org/wiki/Chappell_%26_Co_Ltd_v_Nestle_Co_Ltd\" rel=\"nofollow noreferrer\">Chappell &amp; Co Ltd v Nestle Co Ltd</a></em> ([1960] AC 87), which stated that &quot;a peppercorn does not cease to be good consideration if it is\nestablished that the promisee does not like pepper and will throw away\nthe corn&quot;.</p>\n</blockquote>\n<p>The main kind of contract that is rendered unenforceable by the consideration doctrine in the U.S. is a promise to make a gift in the future.</p>\n<p>Another common application of the consideration requirement is to invalidate a contract modification (in a type of contract where consideration is required for a contract modification) which is entirely one sided.</p>\n<p>Under the doctrine of <a href=\"https://lawshelf.com/shortvideoscontentview/contract-law-promissory-estoppel-as-a-substitute-for-consideration\" rel=\"nofollow noreferrer\">promissory estoppel</a>, detrimental reliance on a promise can substitute for consideration.</p>\n<p>Inadequacy of consideration, when there is some consideration to support the contract, is governed by the doctrine of unconscionability as between the parties to the contract.</p>\n<p>If the parties to the contract do not exchange &quot;substantially equivalent value&quot; then a buyer in a contract is not a &quot;bona fide purchaser for value&quot; (which impacts the ability of a third-party to challenge the validity of the contract vis-a-vis their rights) and the contract could be a &quot;fraudulent transfer&quot; which can be undone by a third-party creditor if the person on the losing side of the deal is insolvent.</p>\n",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "contract-law",
+        "legal-terms",
+        "consideration"
+      ]
+    },
+    {
+      "question_title": "Question Concerning Responding to Employer of Minor Daughter Paid Under Minimum Wage",
+      "score": 1,
+      "link": "https://law.stackexchange.com/questions/94683/question-concerning-responding-to-employer-of-minor-daughter-paid-under-minimum",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>My high school daughter worked for about a year for an employer who owns a tutoring company in our town. Due to friction between my daughter and the employer, my daughter recently quit but she realized that she was being underpaid for much of this year (2023) because the minimum wage here in California is currently $15.50 for 2023 but she was still getting paid $14.00, the California minimum wage for 2022, when she recently quit (in August 2023). Now according to my daughter there is a provision in California law which allows employers to pay only 85% of minimum wage for new workers with no prior experience for their first 160 hours of work. For 2023, that &quot;new worker&quot; wage level would work out to $13.17 per hour, but my daughter said that she exceeded her first 160 hours of work for the employer back in March 2023. So, basically, my daughter was being paid under the proper CA 2023 minimum wage for over the past 4 months.</p>\n<p>When my daughter contacted her former employer about this problem, the employer was apologetic and emailed back saying that a financial transaction to her to correct for the underpayment would be sent as soon as my daughter emailed back an enclosed payment settlement form. The settlement form basically says &quot;I hereby agree that the net payment of $XXX represents the full and final settlement of my account with Company XXX&quot;, and there are signature lines at the bottom of the form for my daughter's signature as well as my signature as her parent.</p>\n<p>I'm currently thinking &quot;Why should I, the parent, need to sign anything here?&quot;. The employer underpaid my daughter and she acknowledges that she underpaid my daughter, so it seems that she is responsible for paying my daughter the money she already owes her for the work that my daughter already did, regardless of whether I sign any form or not. Any thoughts on all of this?</p>\n",
+      "question_id": 94683,
+      "answers": [
+        {
+          "answer_id": 94687,
+          "body": "<h2>Read the terms</h2>\n<p>It’s quite likely that, if you took this to court, the employer would be liable to pay your daughter interest on the underpayment and possibly be fined by the state for failing to follow the law.</p>\n<p>The terms probably are offering to pay the back pay with no interest and your daughter agreeing to confidentiality about the breach. Probably - I haven’t read them.</p>\n<p>In other words, they’re asking her to sign a contract saying she gets $XXX now, and can’t make any further claims against them. Such releases are commonplace when setting a dispute and there’s probably nothing underhanded going on. Probably - I haven’t read them.</p>\n<p>Because minors can void contracts if they are not in their interest, they want you, as her legal guardian, to also sign so that can’t happen. A relatively prudent precaution on their part.</p>\n<p>The alternative is to not sign the document and they presumably won’t pay. It will then be up to you whether to sue them which will cost you money, possibly more than you will get if you win.</p>\n<p>As to whether there is a dispute: they want your signature, you don’t want to sign - that’s a dispute. Any admissions they have made in their settlement offer are almost surely without prejudice, meaning they are inadmissible in court. If you want to sue, you would have to prove the underpayment without relying on their admissions. As stated above, maybe there is no underpayment.</p>\n<p>Only you and your daughter can decide if this is a good deal.</p>\n",
+          "score": 3
+        },
+        {
+          "answer_id": 94699,
+          "body": "<p>The form most likely includes a statement somewhere that you won’t take further legal action.  Your underage daughters signature would not be legally binding as she is underage, and so you could get the money and sue.</p>\n<p>Your signature on the other hand makes it a legally binding contract on your part and would probably open you up to a breach of contract suit if your daughter was to sue in her own right (either before or after majority).</p>\n",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "employment",
+        "california",
+        "teenager"
+      ]
+    },
+    {
+      "question_title": "Can Hawaii secede from the U.S. through legal means?",
+      "score": 2,
+      "link": "https://law.stackexchange.com/questions/67110/can-hawaii-secede-from-the-u-s-through-legal-means",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>Can Hawaii secede from the U.S. through legal means or is it forbidden by U.S. law? I am asking, because I doubt the U.S. would accept the result of a referendum that rules that the Hawaiians want to secede from the U.S. just like Russia or China wouldn't accept it.</p>\n",
+      "question_id": 67110,
+      "answers": [
+        {
+          "answer_id": 67111,
+          "body": "<p><strong>Currently, there is no legal means for a state to secede form the U.S.</strong></p>\n<p>A quick Google search yields <a href=\"https://www.washingtonpost.com/news/the-fix/wp/2016/06/27/so-you-want-to-secede-from-the-u-s-a-four-step-guide/\" rel=\"noreferrer\">So you want to secede from the U.S.: A four-step guide - The Washington Post</a>:</p>\n<blockquote>\n<p>&quot;When the Confederate states seceded in 1861 and were then defeated in\nthe Civil War, the argument is that they demonstrated that you can't\nsecede from the Union. The 1869 Supreme Court case <a href=\"https://www.law.cornell.edu/supremecourt/text/74/700\" rel=\"noreferrer\">TEXAS v.\nWHITE ET AL (Legal Information Institute)</a> determined that the\nsecession was never actually a real thing in the eyes of the federal\ngovernment. The Confederate States of America wasn't an independent\ncountry any more than your house is its own country simply because you\nsay it is. 'The Constitution, in all its provisions,' the justices\nwrote, 'looks to an indestructible Union composed of indestructible\nStates.'&quot;</p>\n</blockquote>\n<p>Also from that Post piece:</p>\n<blockquote>\n<p>In 2006, Justice Antonin Scalia was asked by screenwriter Dan\nTurkewitz if the idea of Maine seceding from the country made sense as\na possible plot point. Scalia, perhaps unexpectedly, replied.</p>\n<p>&quot;I cannot imagine that such a question could ever reach the Supreme\nCourt,&quot; Scalia wrote. &quot;To begin with, the answer is clear. If there\nwas any constitutional issue resolved by the Civil War, it is that\nthere is no right to secede. ... Secondly, I find it difficult to\nenvision who the parties to this lawsuit might be. Is the State suing\nthe United States for a declaratory judgment? But the United States\ncannot be sued without its consent, and it has not consented to this\nsort of suit.&quot;</p>\n</blockquote>\n<p>A state <em>could</em> secede if the US Constitution was amended to allow secession, but the chances of that happening are low.</p>\n<p>Also see <a href=\"https://en.wikipedia.org/wiki/Secession_in_the_United_States\" rel=\"noreferrer\">Secession in the United States - Wikipedia</a></p>\n",
+          "score": 9
+        },
+        {
+          "answer_id": 67120,
+          "body": "<p>The US Civil War is generally taken to have settled the question as to whether any state can, on its own, leave the Union. It cannot.\nIn <a href=\"https://www.law.cornell.edu/supremecourt/text/74/700\" rel=\"nofollow noreferrer\"><em>Texas Vs White et al</em> 74 U.S. 700, 19 L.Ed. 227,\n7 Wall. 700 1868</a> the US Supreme Court confirmed this when wrote (in pars 101 &amp; 102 of the opinion):</p>\n<blockquote>\n<p>When, therefore, Texas became one of the United States, she entered into an indissoluble relation. All the obligations of perpetual union, and all the guaranties of republican government in the Union, attached at once to the State. The act which consummated her admission into the Union was something more than a compact; it was the incorporation of a new member into the political body. And it was final. The union between Texas and the other States was as complete, as perpetual, and as indissoluble as the union between the original States. There was no place for reconsideration, or revocation, except through revolution, or through consent of the States.</p>\n<p>Considered therefore as transactions under the Constitution, the ordinance of secession, adopted by the convention and ratified by a majority of the citizens of Texas, and all the acts of her legislature intended to give effect to that ordinance, were absolutely null. They were utterly without operation in law. The obligations of the State, as a member of the Union, and of every citizen of the State, as a citizen of the United States, remained perfect and unimpaired. It certainly follows that the State did not cease to be a State, nor her citizens to be citizens of the Union.</p>\n</blockquote>\n<p>Notice, however, the statement that the adherence of a state to the US could not be changed: &quot;except through revolution, or <strong>through consent of the States</strong>.&quot;</p>\n<p>This leaves open the possibility of a <strong>bi</strong>lateral departure of a state.</p>\n<p>Congress has, under the Constitution, the power to admit new states to the Union, and to join stats or parts of states into new states, or to divide states, with the consent of the states involved. Another answer to this question suggested that a treaty might lawfully cede potions of the territory of the United States, and this seems plausible, although there is no explicit provision for such an action, nor is there any clear precedent in US history.</p>\n<p>So if a State were to request, via an act of its legislature, perhaps supported by a vote of its people, that it leave the US, and if the US Congress passed a law consenting to this, and declaring that the state involves was no longer a part of the US, would that law be valid under the Constitution? It might well be held to be valid, given the other powers Congress has over the extent of the Union, but it might equally be held to be invalid and void. There is no case law on that point, for Congress has never yet consented to any such attempted departure of a state.</p>\n<p>Surely an amendment to the Constitution <strong>could</strong> be passed, clearly giving Congress such a power. That is nothing but speculation, as no such amendment has even been formally proposed.</p>\n<p>Thus the question must be considered undecided at this time.</p>\n",
+          "score": 4
+        },
+        {
+          "answer_id": 67112,
+          "body": "<p>No, not alone. There is no constitutional means to leave the union under the current US constitution (<a href=\"https://www.archives.gov/founding-docs/constitution-transcript\" rel=\"nofollow noreferrer\">Art. 4 §3</a> is a one-way path). An amendment could be made to allow secession.</p>\n",
+          "score": 2
+        }
+      ],
+      "tags": [
+        "united-states",
+        "constitutional-law",
+        "federalism"
+      ]
+    },
+    {
+      "question_title": "Legality of privately bibby Stockholming to save land costs",
+      "score": 1,
+      "link": "https://law.stackexchange.com/questions/94678/legality-of-privately-bibby-stockholming-to-save-land-costs",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>It seems that the principal impetus of moving migrants onto barges like the Bibby Stockholm is to save the costs of renting property in which to accommodate the migrants on dry land.</p>\n<p>Rental costs are no doubt high as anyone will know.</p>\n<p>But what is the legality of mooring semi permanent barges such as the Bubby Stockholm off the British coast, whether for the government or for private citizenry?</p>\n<p>If anyone is allowed to construct and moor barges like that off the coast and then not have to own or rent property to inhabit, then what stops private citizens from residing on such structures?</p>\n",
+      "question_id": 94678,
+      "answers": [
+        {
+          "answer_id": 94712,
+          "body": "<p><a href=\"/questions/tagged/england-and-wales\" class=\"post-tag\" title=\"show questions tagged &#39;england-and-wales&#39;\" aria-label=\"show questions tagged &#39;england-and-wales&#39;\" rel=\"tag\" aria-labelledby=\"tag-england-and-wales-tooltip-container\">england-and-wales</a></p>\n<blockquote>\n<p>then what stops private citizens from residing on such structures?</p>\n</blockquote>\n<p>Nothing. Anyone who can be a tenant of a house or apartment can be a tenant of a boat.</p>\n<blockquote>\n<p>The [general framework at a very broad and high level] of legality of mooring semi permanent barges such as the Bubby Stockholm off the British coast, whether for the government or for private citizenry?</p>\n</blockquote>\n<p>The owner must moor it somewhere. If the mooring doesn't already exist then you need licences and/or permissions and/or consents from the relevant authorities/owners to make it. The Crown Estate owns about 50% of the UK foreshore and most of the seabed.  There could be more than one authority/owner of the space to be occupied.</p>\n<p>On the inland waterways you will need either a permanent mooring licence or a continuous cruising licence.</p>\n<p>If you stay in one place sufficiently long you become liable for council tax.</p>\n<p>You will either somehow travel to the mooring or (more conveniently) the mooring is near a jetty. Does the jetty already exist or must it be built? Is there additional infrastructure to be built, such as parking, utilities (electricity, water, gas, sewerage), 24/7 security etc? To accomodate 500 people on one vessel you will need more than is required by occupants of a 34ft yacht or 70ft narrowboat.</p>\n<p>To lawfully start building things you need the appropriate permissions/consents.</p>\n<p>In the case of Bibby Stockholm and Portland Port, the government's position is that the barge is below 'mean low water'. This means planning permission to situate the barge is not required from the local authority - it is outside the LA's control.</p>\n<p>But the Mayor in her capacity as a local resident, not her office, claims the additional works such as the utilities infrastructure, exercise area and fences come into the jurisdiction of the local authority's planning powers.</p>\n",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "united-kingdom",
+        "property",
+        "any-jurisdiction",
+        "law-of-the-sea",
+        "coast"
+      ]
+    },
+    {
+      "question_title": "Can defendants arraigned in federal court sometimes be &quot;out on bail&quot; secretly with no way for the public to know about or verify the bail?",
+      "score": 4,
+      "link": "https://law.stackexchange.com/questions/94691/can-defendants-arraigned-in-federal-court-sometimes-be-out-on-bail-secretly-wi",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>In <a href=\"https://politics.stackexchange.com/a/80782/16047\">this answer to my Politics SE question *Is former president Trump &quot;out on bail&quot; as Chris Christie asserts? If so, were campaign funds used?</a> which ends:</p>\n<blockquote>\n<p>Bail is a particular type of bond in which the defendant submits an upfront payment that will be held until he returns to court, but there's no indication Trump was asked to post bail.</p>\n</blockquote>\n<p>there is a discussion about what &quot;but there's no indication&quot; means, including:</p>\n<blockquote>\n<p>Isn't posting bail generally a matter of public knowledge? We often hear about person X was released wrt case Y for Z amount of money. Which would bolster this answer.</p>\n</blockquote>\n<p>and</p>\n<blockquote>\n<p>Generally yes, it's disclosed to the public. I just don't know if it's legally required to be disclosed, or whether the judge has discretion. Law is weird...</p>\n</blockquote>\n<p>Chuckles that <em>Politics</em> SE would think <em>Law is weird</em> aside, this has piqued my curiosity.</p>\n<p>Christie is a former US attorney with extensive experience in arraignments for corruption and similar crimes, and would be keenly aware of the difference between bond and bail. Further, the &quot;out on bail&quot; statement was made on national television amidst a discussion on truth and honesty in politics.</p>\n<p>And yet I can't tell if the &quot;out on bail&quot; assertion is true, false, or currently unknowable with any certainty.</p>\n<p><strong>Question:</strong> Can defendants arraigned in federal court sometimes be &quot;out on bail&quot; secretly with no way for the public to know about or verify the bail?</p>\n",
+      "question_id": 94691,
+      "answers": [
+        {
+          "answer_id": 94696,
+          "body": "<p><a href=\"https://storage.courtlistener.com/recap/gov.uscourts.dcd.258149/gov.uscourts.dcd.258149.13.1_2.pdf\" rel=\"nofollow noreferrer\">Here</a> is one of the three Trump appearance bonds. As you can see, it is a personal recognizance bond, and not a dollar amount bond. He promises to appear, as required, and there is no money involved. There is a direct indication that he was not required to &quot;post bail&quot;, which is a stronger statement that &quot;no indication that he was&quot;.</p>\n",
+          "score": 15
+        },
+        {
+          "answer_id": 94700,
+          "body": "<p>It would be an extraordinary circumstance for a defendant to be out on bail or bond without that fact being part of the public record.</p>\n<p>In general, the public has access to court records under both the First Amendment and under the common-law right of access to judicial records, and it is difficult for a party or a court to justify removing that access.</p>\n<p>That right applies to bail records, as well, as we saw in the <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.nyed.497086/gov.uscourts.nyed.497086.22.0.pdf\" rel=\"noreferrer\">George Santos case</a>.</p>\n<p>There, Santos was bailed out by family members, and he sought to have the bail records placed sealed to protect his family from harassment. The court granted that request, but reversed after news organizations objected and demanded access.</p>\n<p>The court reviewing those motions didn't admit that sealing those records was wrong, but it did hold that because the concerns of harassment were purely speculative, the high-profile nature of the case, the specific concerns raised about the possibility of Santos exchanging official acts for bail money, and the House Ethics Committee's interest in the records demonstrated that any interest in having the records sealed was outweighed by the public interest in disclosure.</p>\n<p>More practically, though, it would be difficult to conceal the fact of bail, as the fact that a defendant is walking around after an indictment would be a pretty good indicator that bail was granted.</p>\n",
+          "score": 8
+        }
+      ],
+      "tags": [
+        "federal-courts",
+        "arrest",
+        "politics",
+        "bail",
+        "arraignment"
+      ]
+    },
+    {
+      "question_title": "What role does the person who signs post incorporation paperwork have in the company?",
+      "score": 1,
+      "link": "https://law.stackexchange.com/questions/30604/what-role-does-the-person-who-signs-post-incorporation-paperwork-have-in-the-com",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>I am a minor and my mother would be signing both the incorporation documents, I am under the impression there is no problem there as she would have no role.</p>\n\n<p>Since she signed these documents, does she hold any additional duties or responsibilities as a result of that signature? How can she relinquish those responsibilities?</p>\n",
+      "question_id": 30604,
+      "answers": [
+        {
+          "answer_id": 30616,
+          "body": "<p>Running a C-Corp is no easy matter, I would suggest first you look very hard at why you want to do a C-Corp vs an LLC with an S-Corp election. There is a lot of documentation/formalities that if not followed allow somebody to \"pierce the veil\" and bind the principles legally. You also miss out on tax savings opportunities with recent legislation and subject yourself to double taxation, which is beyond the scope of this question. Think carefully.</p>\n\n<p>To answer your question, the person who signs the documents is the founder/former of the corporation. You can file paperwork to remove that person from the corporation, however in your case I would not do that, and here's why...</p>\n\n<p>One of your principle shareholders will be a minor. A minor cannot be held to the same contract standards as majority adults. This means that many organizations that would otherwise gladly do business with you (like a bank account) will immediately turn away. You need an adult to bind the company and all the principles should be legal adults. You cannot allow your minor business partner to be part of any contract or a party to a signatory on a contract.</p>\n\n<p>Yes, a minor can hold \"shares\" of a corporation, but they are severely limited in that they carry no voting rights. They do give the holder dividends, but there are tax implications there too that the corporation needs to be careful of. </p>\n\n<p>You will need to disclose that your business partner is a minor in your dealings, not doing so can open you up to all kinds of trouble. That alone is enough to make many organizations walk away. I would suggest that you keep all your principles as majority adults and draft documents that transfer the shares to the minor upon the age of majority. </p>\n",
+          "score": 2
+        }
+      ],
+      "tags": [
+        "united-states",
+        "corporate-law",
+        "minor",
+        "incorporation"
+      ]
+    },
+    {
+      "question_title": "A 3 point credit is applied to your driving record for a 2-year period",
+      "score": 2,
+      "link": "https://law.stackexchange.com/questions/90548/a-3-point-credit-is-applied-to-your-driving-record-for-a-2-year-period",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>Does the following statement mean that the 3 point credit is only good for 2 years and after that the credit points will disappear?</p>\n<blockquote>\n<p>&quot;<a href=\"https://www.alberta.ca/driving-responsibly.aspx\" rel=\"nofollow noreferrer\">If a Government-approved defensive driving course has been successfully completed prior to accumulating 15 or more points, a 3 point credit is applied to your driving record for a 2-year period.</a>&quot;</p>\n</blockquote>\n",
+      "question_id": 90548,
+      "answers": [
+        {
+          "answer_id": 90549,
+          "body": "<p>Yes, that's what that means.  But if you continue reading the article that you referenced, you will see that demerit points themselves also expire after 2 years:</p>\n<blockquote>\n<p>When 2 years have passed from the date of a conviction, the demerit\npoints assessed for that conviction are removed from your driver's\nrecord.</p>\n</blockquote>\n",
+          "score": 2
+        }
+      ],
+      "tags": [
+        "driving",
+        "alberta"
+      ]
+    },
+    {
+      "question_title": "Is there a viable cause of action for exposing someone of academic misconduct?",
+      "score": 2,
+      "link": "https://law.stackexchange.com/questions/94693/is-there-a-viable-cause-of-action-for-exposing-someone-of-academic-misconduct",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>Is there a viable cause of action for exposing someone's academic misconduct from a country different than the one the exposed person lives and works.</p>\n<p>For instance if you live in a European country, the exposed person also lives in a different European country and the site that exposes him is based in America such as this case:<a href=\"https://rwincblog9.wordpress.com/2023/06/15/11/\" rel=\"nofollow noreferrer\">https://rwincblog9.wordpress.com/2023/06/15/11/</a>, are the elements of defamation made out?</p>\n",
+      "question_id": 94693,
+      "answers": [
+        {
+          "answer_id": 94694,
+          "body": "<p>If A defames B, the fact that the parties live and work in different countries is not a bar to a defamation lawsuit. This is not changed when  platform C is headquartered in a third country. A choice of law question does arise, which is important because B can always sue A, but they might have a legally-better outcome if they sue in the defendant's jurisdiction (plaintiff-friendly rules) yet they might be concerned over the &quot;home courts advantage&quot;. The EU has <a href=\"https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX%3A32007R0864\" rel=\"nofollow noreferrer\">a rule</a> applying &quot;to non-contractual obligations in civil and commercial matters&quot; which expressly excludes &quot;non-contractual obligations arising out of violations of privacy and rights relating to personality, including defamation&quot; (there is no uniform EU answer). <a href=\"https://tlblog.org/multistate-defamation-cross-border-torts-and-choice-of-law/\" rel=\"nofollow noreferrer\">This article</a> touches on such considerations in transnational defamation.</p>\n<p>Whether or not some specific content rises to the level of defamation depends on the actual facts (was there plagiarism, which is not a legally-defined category unlike copyright infringement), and the choice of law.</p>\n",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "defamation"
+      ]
+    },
+    {
+      "question_title": "Is use of force in defense of another legal if the person being defended opposes the use of force?",
+      "score": 1,
+      "link": "https://law.stackexchange.com/questions/94684/is-use-of-force-in-defense-of-another-legal-if-the-person-being-defended-opposes",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>Bob threatens John with a gun. Alice, who is also carrying a gun (legally), draws her gun and aims at Bob, intending to shoot him in defense of John, who is unarmed. John says to her, &quot;Don't shoot him!&quot; Alice shoots Bob anyway. Is this legal?</p>\n<p>Assume that it would have been unquestionably legal had John consented or remained silent.</p>\n",
+      "question_id": 94684,
+      "answers": [
+        {
+          "answer_id": 94688,
+          "body": "<p><a href=\"/questions/tagged/england-and-wales\" class=\"post-tag\" title=\"show questions tagged &#39;england-and-wales&#39;\" aria-label=\"show questions tagged &#39;england-and-wales&#39;\" rel=\"tag\" aria-labelledby=\"tag-england-and-wales-tooltip-container\">england-and-wales</a></p>\n<p>Alice's defence will be that she had an honest belief, given the circumstances, that force was necessary and the force she  used was reasonable in defence of John (and possibly Alice).</p>\n<p>John's consent is irrelevant unless it had some bearing on that.</p>\n<p>Why did John oppose the use of force?</p>\n<p>Did John tell Alice not to shoot because he  would rather die than cause a death? Irrelevant.</p>\n<p>Did John tell Alice not to shoot because he believed Bob was not a real threat due to circumstances X, Y and/or Z that he wanted Alice to heed? Relevant.</p>\n",
+          "score": 4
+        },
+        {
+          "answer_id": 94689,
+          "body": "<p><a href=\"/questions/tagged/canada\" class=\"post-tag\" title=\"show questions tagged &#39;canada&#39;\" aria-label=\"show questions tagged &#39;canada&#39;\" rel=\"tag\" aria-labelledby=\"tag-canada-tooltip-container\">canada</a></p>\n<h3>This is a standard defence-of-another / self-defence analysis</h3>\n<p>See</p>\n<ul>\n<li><a href=\"https://law.stackexchange.com/a/90858/46948\">Is it legal to use force against a person who is trying to stop you from rescuing another person?</a></li>\n<li><a href=\"https://law.stackexchange.com/a/92336/46948\">Is it legal to use force against a person who is illegally trying to disconnect a hospital patient's life support with intent to kill the patient?</a></li>\n<li><a href=\"https://law.stackexchange.com/a/93809/46948\">Can a private party shoot down an aircraft in self defense or in defense of others?</a></li>\n</ul>\n<p>If Alice believes on reasonable grounds that there is a threat of force against John, then the defence called &quot;<a href=\"https://law.stackexchange.com/a/87387/46948\">defence of another</a>&quot; comes into play. It is codified at s. 34 of the <em>Criminal Code</em>:</p>\n<blockquote>\n<p>34 (1) A person is not guilty of an offence if</p>\n<p>(a) they believe on reasonable grounds that force is being used against them or another person or that a threat of force is being made against them or another person;</p>\n<p>(b) the act that constitutes the offence is committed for the purpose of defending or protecting themselves or the other person from that use or threat of force; and</p>\n<p>(c) the act committed is reasonable in the circumstances.</p>\n</blockquote>\n<p>&quot;Unless the accused subjectively believed that force or a threat thereof was being used against their person or that of another, the defence is unavailable&quot; (<em>R. v. Khill</em>, <a href=\"https://canlii.ca/t/jjlbr#par52\" rel=\"nofollow noreferrer\">2021 SCC 37, para. 52</a>). Such belief must also be based on reasonable grounds. They must also act <em>with the subjective purpose</em> of protecting themselves or the other person from that use or threat of force. There is also the final balance of reasonableness of the response, but I don't take you to be putting that into question.</p>\n<p><strong>As long as these are satisfied, then the defence is made out.</strong> And you haven't given enough information to know whether these elements are present.</p>\n<h3>Your scenario only presents evidential uncertainty</h3>\n<p>The scenario you describe only presents evidential uncertainty to the trier of fact. John's shout to &quot;Don't shoot him&quot; would just be part of the evidence relevant to establishing the reasonableness of Alice's belief that John was under the threat of force.</p>\n",
+          "score": 2
+        },
+        {
+          "answer_id": 94686,
+          "body": "<p><a href=\"/questions/tagged/germany\" class=\"post-tag\" title=\"show questions tagged &#39;germany&#39;\" aria-label=\"show questions tagged &#39;germany&#39;\" rel=\"tag\" aria-labelledby=\"tag-germany-tooltip-container\">germany</a> has <a href=\"https://www.gesetze-im-internet.de/stgb/__32.html\" rel=\"nofollow noreferrer\">§32(2) StGB</a></p>\n<blockquote>\n<p>Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.<br />\nSelf-defense is the defense which is necessary to defeat a present, unlawful attack against oneself <strong>or another</strong>. (my translation, emphasis by me)</p>\n</blockquote>\n<p>The question here becomes if John saying <em>&quot;don't shoot him&quot;</em> should make it clear to Alice that Bob is <strong>not</strong> making an unlawful attack. <em>&quot;Don't shoot him&quot;</em> is not the same as <em>&quot;I consent to being attacked,&quot;</em> and John cannot lawfully consent to being killed that way, anyway. It is possible to consent to being injured (many medical procedures would be assault if there is no consent), but a gun is not a suitable instrument for that.</p>\n<p>Any specific case would almost certainly be argued in court. You specified that without John's statement, the self defense would be found legal, and these circumstances are not altered by a shout in a confusing situation.</p>\n",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "assault",
+        "any-jurisdiction",
+        "defense-of-others"
+      ]
+    },
+    {
+      "question_title": "Leading customers to use cheaper solution invented for another domain instead of expensive patented solution. Infringement?",
+      "score": 3,
+      "link": "https://law.stackexchange.com/questions/94667/leading-customers-to-use-cheaper-solution-invented-for-another-domain-instead-of",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>Let's say there is a patented product A for domain A and there is a product B that does the same work but is invented for a different domain B.</p>\n<p>If a company in domain A shows its customers that they can also use product B for domain A, is it an infringement of the patent? The intention is obviously to lead users to be able to access the cheap solution. In case it is an infringement, what if a Youtuber makes a tutorial and shows how to use the cheap solution to the domain A to people? I don't think there is a way to prevent this even if the company does not want it.</p>\n<p>For example, there is a broadcasting camera tracker which cost around 100k~200k but a similar product that does the same work but was invented for robotics is just 1k.</p>\n<p>What's your thought?</p>\n<p>Added:</p>\n<ol>\n<li><p>Patent of the product A, intended for the broadcasting industry: <a href=\"https://patents.google.com/patent/AU2013257788B2/en?assignee=ncam&amp;oq=ncam\" rel=\"nofollow noreferrer\">https://patents.google.com/patent/AU2013257788B2/en?assignee=ncam&amp;oq=ncam</a></p>\n</li>\n<li><p>An example of product B, used for different domains. <a href=\"https://www.intelrealsense.com/tracking-camera-t265/\" rel=\"nofollow noreferrer\">https://www.intelrealsense.com/tracking-camera-t265/</a></p>\n</li>\n</ol>\n<p>A similar algorithm is used on both products. According to the patent, it sounds like using product B for the broadcasting industry is infringing their IP. I want my customers to be able to buy a tracker for under $200.</p>\n",
+      "question_id": 94667,
+      "answers": [
+        {
+          "answer_id": 94675,
+          "body": "<p>There are several issues - one is that patents are given for specific ways of solving a problem, sometimes very narrowly different from other ways of solving a problem, not for a result. There are usually many ways to achieve a result.</p>\n<p>Another, that you bring up, is “field of use”. That comes into play in method claims but not usually in device or systems claims. A claim to a “thing”- system, device, machine etc. is infringed by another thing (that fits within the claimed definition) just sitting on a shelf in a box. Intended use is not traditionally relevant. If a device for any intended use fits the words of a claim, it infringes. In your case the preamble of a system claim says “system <em>for</em> mixing or compositing in real-time, computer generated 3D objects”. At least in the US that would not usually be limiting to that use but just taken as a description of the thing, not requiring actual specified  use to infringe. Read it as “capable of being used for”.</p>\n<p>Method claims <em>can</em> limit field of use. A method for getting rust cleared from a screwdriver that had a step “provide a rusty screwdriver” would be limited to that use.</p>\n<p>Another example would be a back scratcher configured exactly as a small garden rake but claimed in a method for scratching one’s back. Assume the garden rake is known - the backscratcher as a thing could not be patented, but a method of using something of a certain shape and design (small garden rake) to scratch your back could be. Someone with a garden rake couldn’t scratch their back even though they owned the garden rake. Note that a small garden sold as good for use as a backscratcher would be committing contributory infringement unless they had a license.</p>\n<p>Something being covered by a patent owned by its manufacturer does not mean it, or its use, does not infringe some other patent owned by a totally unrelated entity. Of course it is possible a manufacturer has licensed relevant patents of others.</p>\n<p>The patent you link to is not only described as used for broadcast. Gaming and other entertainment uses are mentioned.</p>\n<p>As mentioned in another answer, the Intel device works in a way that doesn’t fall under the claims of the sited patent. It has two cameras in total while the claims require a main camera and two additional cameras to do the position determination another with other inertial sensors. Some uses of the Intel device could theoretically infringe method claims in one or more un-sighted, unknown, patents.</p>\n<p>If someone bolted the intel device to a “film camera” and used the combination as described in the method claim you might get the quality image you need and only use the intel device for the position information. Then you might infringe.</p>\n",
+          "score": 4
+        },
+        {
+          "answer_id": 94680,
+          "body": "<h2>It probably doesn't violate the patent because it uses two cameras instead of three.</h2>\n<p>I'm not a lawyer, but it seems pretty apparent to me that the Intel device doesn't violate the patent. The patent states the following:</p>\n<blockquote>\n<p>(b) a pair of stereoscopic witness cameras are fixed directly or indirectly to the film camera;</p>\n</blockquote>\n<p>The Intel® RealSense™ Tracking Camera T265 uses two cameras, not three. This is plainly visible when you look at the images of the device on the store page.</p>\n<p>Additionally, I imagine that the video quality of those cameras is probably adequate for the purposes they were designed for, but probably aren't up to the level needed for professional film productions unless you're filming a found-footage film like the <em>Blair Witch Project</em>. That's probably where a lot of the cost for the patented device you're referencing is coming from.</p>\n",
+          "score": 3
+        }
+      ],
+      "tags": [
+        "patents"
+      ]
+    },
+    {
+      "question_title": "Is it trademark fair use to use company name/logo on your resume?",
+      "score": 3,
+      "link": "https://law.stackexchange.com/questions/33876/is-it-trademark-fair-use-to-use-company-name-logo-on-your-resume",
+      "license": "CC BY-SA 4.0",
+      "question_body": "<p>I have an online resume website that I created, and I list the logos of companies I've work with over the course of my career. Rather than a dry date list of work experience, I'm just listing the names and logos of the companies on the website. I even have a disclaimer stating this in no way represents endorsement or sponsorship.</p>\n\n<p>I assume this use of the names / logos is considered fair use, an anyone can put a companies name or logo on their resume to state where and who they've work with when talking about their work experience / history. This is exactly what I'm doing here, and what happens when people fill out their LinkedIn profiles too.</p>\n\n<p>Is is considered trademark fair use to use a company logo on your resume?</p>\n\n<p>My website is an online resume / portfolio to use as a digital resume outside of LinkedIn or other places. For reference, it's located here: <a href=\"http://chrispietschmann.com\" rel=\"nofollow noreferrer\">http://chrispietschmann.com</a></p>\n",
+      "question_id": 33876,
+      "answers": [
+        {
+          "answer_id": 94676,
+          "body": "<p><strong>No, it's not fair use</strong>. It's also not nominative fair use (the fair use equivalent for trademarks) as another answer suggests.</p>\n<p><strong>Why is it not nominative fair use?</strong></p>\n<p>There are three conditions for nominative fair use (taken from <a href=\"https://en.wikipedia.org/wiki/Nominative_use\" rel=\"nofollow noreferrer\">Wikipedia</a>):</p>\n<ol>\n<li>The product or service cannot be readily identified without using the trademark (e.g. trademark is descriptive of a person, place, or product attribute).</li>\n<li>The user only uses as much of the mark as is necessary for the identification (e.g. the words but not the font or symbol).</li>\n<li>The user does nothing to suggest sponsorship or endorsement by the trademark holder. This applies even if the nominative use is commercial, and the same test applies for metatags.</li>\n</ol>\n<p>The first two conditions really rule out any right to use a company's logo on a resume. Instead, the careful reader will notice that nominative fair use is actually the legal basis for your right to name the companies on your resume at all.</p>\n",
+          "score": 3
+        }
+      ],
+      "tags": [
+        "trademark"
+      ]
+    }
+  ]
+}

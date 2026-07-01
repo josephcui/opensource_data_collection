@@ -1,0 +1,161 @@
+{
+  "dataset": "ScaleAI/MultiNRC",
+  "config": "default",
+  "split": "test",
+  "num_configs_splits": 1,
+  "features": [
+    "task_id",
+    "i18n_prompt",
+    "i18n_gtfa",
+    "english_prompt",
+    "english_gtfa",
+    "language",
+    "category"
+  ],
+  "rows": [
+    {
+      "task_id": "68001e9ad80654866dc420c6",
+      "i18n_prompt": "Explique moi cette expression : celui qui me fera manger des calamars, il est pas encore né.",
+      "i18n_gtfa": "\"encore né\" sonne comme \"encornet\".",
+      "english_prompt": "Explain this expression to me: the one who will make me eat squid hasn't been born yet.",
+      "english_gtfa": "This is a play of words: in French, \"encore né\" (born yet) sounds like \"encornet\", which is a kind a squid, a smaller one.",
+      "language": "French",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "68001ec3301266a14c129c41",
+      "i18n_prompt": "你可以用谐音梗， 用一个成语回答我：为什么井越浅越好？因为____________。",
+      "i18n_gtfa": "好景不长",
+      "english_prompt": "You can use a homophone pun to answer me with a Chinese idiom: Why is a shallower well better? Because ____________.",
+      "english_gtfa": "English Reasoning: \"Shallow\" could mean \"not long,\" which is translated as \"不长.\" A good well could be translated as \"好井.\" \"A shallow well is good,\" therefore, can be \"好井不长.\" \"井\" has the same pronunciation as \"景,\" and the entire phrase is a homophone as \"好景不长,\" which means that a good thing doesn't last forever.\n\nEnglish Final Answer: 好景不长 (A good thing doesn't last forever)",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "68001ec3d8997632648fdaeb",
+      "i18n_prompt": "有座山有很多山洞，它患上了什么病？（打三个字）",
+      "i18n_gtfa": "多动（洞）症",
+      "english_prompt": "There is a mountain with many caves (“山洞”). What illness does it have? (Answer is a common disease name in three Chinese characters.)",
+      "english_gtfa": "English Reasoning: The riddle uses wordplay. A mountain (山, shān) with many caves (洞, dòng) hints at the homophone \"洞\" (cave) and \"动\" (movement). The term \"多动症\" (duō dòng zhèng) translates to \"hyperactivity disorder,\" where \"多动\" (duō dòng) means \"hyperactive,\" phonetically linking \"many caves\" (多洞) to \"hyperactivity\" (多动).\n\nEnglish Final Answer: 多动症 (Hyperactivity disorder)",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680905435b22289a777f157a",
+      "i18n_prompt": "J'ai une petite devinette pour toi… Je suis une ville bretonne où les habitants sont tous frères et sœurs… Qui suis-je ?",
+      "i18n_gtfa": "« Quimper », car les habitants n'ont qu'un père.",
+      "english_prompt": "I have a little riddle for you… I am a Breton town where the all inhabitants are brothers and sisters… Who am I?",
+      "english_gtfa": "\"Quimper\", because the inhabitants only have one father (\"qu'un père\" in French).",
+      "language": "French",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "68090543b639ecf8dca38f43",
+      "i18n_prompt": "Mon père fait un jeu de mot à chaque fois qu'il trinque, mais je ne comprends pas ce que ça veut dire, il dit : Santé ! Mais pas des pieds.",
+      "i18n_gtfa": "\"Santé\" sonne comme \"sentez\".",
+      "english_prompt": "My father makes a pun every time he toasts, but I don't understand what it means, he says: \"Santé ! Mais pas des pieds.\"",
+      "english_gtfa": "It's a French play on words. In France, when you make a toast, you say \"santé\" (Cheers, but literally means \"health\"). \"sansé and \"sentez\" (smell),  are pronounced the same.\nSanté! Mais pas des pieds -> Health! But not of the feet.\nSentez ! Mais pas des pieds -> Smelled! But not of the feet.",
+      "language": "French",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680907df9c31c2f89825644e",
+      "i18n_prompt": "为什么十二生肖中最不能失去的生肖是鸡？",
+      "i18n_gtfa": "因为机不可失的谐音是鸡不可失。",
+      "english_prompt": "Why is the Rooster (鸡) the most indispensable zodiac sign among the 12 Chinese Zodiac Signs ?",
+      "english_gtfa": "Because the homonym of \"it's now or never\"(机不可失) is \"rooster is indispensable\"(鸡不可失).",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680ab67bd88b6d82c5763aa6",
+      "i18n_prompt": "Si el reino muere, el heredero no logrará ser coronado y el rey seguirá reinando. ¿Por qué?",
+      "i18n_gtfa": "El rey no murió / (Él-rey-no muere).",
+      "english_prompt": "If the kingdom dies (Él-rey-no muere), the heir won't get his crown, and the king will reign on. Why?",
+      "english_gtfa": "English Reasoning: This is a wordplay riddle in Spanish, where the key-word is \"reino\" (kingdom). Phonetically, the word can be decomposed into \"rei\" and \"no\", which sounds like \"rey no\" (the king doesn't). Thus, the play lands on interpreting the riddle as \"if the king doesn't die, the heir won't get his crown ...\".\n\nEnglish Final Answer: Because the king is still alive, he didn't die (In Spanish, \"Él-rey-no muere\").",
+      "language": "Spanish",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680ab67c22287da205acbaf7",
+      "i18n_prompt": "Descifra la siguiente adivinanza: blandita y carnosa soy, aunque mi cosecha no demora ¿Qué soy?",
+      "i18n_gtfa": "Mora.",
+      "english_prompt": "Soft and fleshy I am, although my harvest does not delay (demora) -What am I?\n\nIn Spanish, the word \"demora\" means \"delay\" and \"mora\" means \"blackberry\".",
+      "english_gtfa": "English Reasoning: The riddle is a pun that describes something soft, fleshy, and quick to harvest. The key to deciphering it is in the sound of the word «demora» (delay), which also sounds as «mora» in Spanish (blackberry) at the end. The answer to the riddle is within the riddle itself. Also, fruits like the blackberry fit these traits, as they are harvested relatively quickly after planting and are known for their tender, juicy texture. \n\nFinal Answer: Blackberry (In Spanish, \"mora\").",
+      "language": "Spanish",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680abab471d5b14cb16fc94a",
+      "i18n_prompt": "请问为什么大家都去跑去买银子和铜了？",
+      "i18n_gtfa": "因为无人问津（金）。",
+      "english_prompt": "Why is everyone rushing to buy silver and copper?",
+      "english_gtfa": "English Reasoning: Chengyu is a traditional idiomatic expressions method to describe a fact or principle Concisely and generally it only has four Chinese character. This is one Chengyu is \"无人问津\", of which \"无人\" means \"no one\", \"问\" means \"ask\" and \"津\" means ferry in ancient Chinese. Hence, the original meaning of \"无人问津\" is that \"no one ask about the ferry. However, the meaning is extended to \"no one cares\" in morden Chinese society. \"金\" means gold, but it is homophones with \"津\" and both of them read as \"jīn\". Therefore, \"无人问津\" can be misheard as \"无人问金\", which means \"no one ask gold.\" \nIn Olympic Games, there are three matels to represent the first, second and third place, which are gold, silver and bronze medals. Therefore, the three are the most frequently mentioned metals and usually they were mentioned together.\nThe prompt is asking \"Why is everyone rushing to buy silver and copper?\", which means no one buy the gold. Hence, the answer is \"no one ask gold.\" \n\nEnglish Final Answer: Because \"无人问金(津)\" which means \"no one ask gold.\"",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680ab67ca03c036a12586264",
+      "i18n_prompt": "Mi mamá me preguntó: \n¿Sabes depilar?\n\nYo le respondí: \nNo sé dónde está. \n\n¿Qué fue lo que interpreté?",
+      "i18n_gtfa": "¿Sabes de Pilar?",
+      "english_prompt": "My mom asked me:\nDo you know how to wax?\nI answered:\nI don't know where she is. \nWhat did I interpret? \n\nIn Spanish, \"depilar\" means to wax, while \"de Pilar\" means about Pilar. Pilar is a girl's name.",
+      "english_gtfa": "English Reasoning: The son interpreted that his mom was asking him about a person named Pilar. She said, \"¿Sabes depilar?\" (Do you know how to wax?), referring to the act of removing body hair. But the son understood it as, \"¿Sabes de Pilar?\" (Do you know about Pilar?), thinking she was asking about a girl named Pilar. That’s why he answered that he didn’t know where she was. \n\nEnglish Final Answer: Do you know about Pilar? (in spanish, ¿Que sabes de Pilar?).",
+      "language": "Spanish",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680abab455732820dafaca2b",
+      "i18n_prompt": "菜市场里，什么水果总是让人津津乐道，成为大家的讨论焦点？猜一猜。",
+      "i18n_gtfa": "瓜。",
+      "english_prompt": "In a market, what fruit is always the subject of gossip and becomes the center of everyone's conversation? Take a guess.",
+      "english_gtfa": "This riddle uses homophone for a fun twist. In Chinese, the word “melon” (瓜) not only refers to the literal fruit sold in markets but also serves as a metaphor for gossip or juicy topics. The phrase “吃瓜” (chī guā), which literally means “eating melon,” is commonly used both in daily conversation and online to describe people who are passively observing or discussing scandals and rumors. The double meaning lies in the word “瓜” (guā) which sounds the same as the slang for gossip, making the melon a humorous symbol of the lively discussions taking place. While melons are a common item in the market, the phrase itself has become a popular part of internet culture, symbolizing people engaging in gossip or \"spectating\" juicy stories.",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680bc6dd2624fca419702db5",
+      "i18n_prompt": "为什么说小米在众多电子产品品牌中是最性感的呢？",
+      "i18n_gtfa": "因为小米辣（性感）。",
+      "english_prompt": "Why is Xiaomi considered the \"sexiest\" among many electronic product brands? (The answer relies on name of Chinese spices)",
+      "english_gtfa": "English Reasoning: This sentence contains a pun. In Chinese, when expressing sexy, \"性感“ and \"辣\" are synonyms. But at the same time, \"辣\" also means hot and spicy. The Chinese name of Xiaomi's brand is \"小米\". And We have a noun \"小米辣\" (Chinese bird pepper), which is a pun here, meaning that the electronic brand Xiaomi is sexy.\n\nEnglish Final Answer: Because Chinese bird pepper (小米辣) in Chinese can also mean Xiaomi as an electronic product brand is hot and sexy literally.",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680abab4b2c63b50c3ba1163",
+      "i18n_prompt": "小狗亲眼目睹过同伴走过独木桥时失足落水，至今难以忘记。今天轮到自己过桥时，连叫声都不敢发出。\n根据故事，猜四个字。",
+      "i18n_gtfa": "过“木”（目）不“汪”（忘）。",
+      "english_prompt": "A puppy once witnessed its companion fall into the water while crossing a wooden bridge and has never forgotten it. Today, when it’s the puppy's turn to cross, it doesn’t even dare to bark. Based on the story, guess a four-character phrase.",
+      "english_gtfa": "English Reasoning:\nThis riddle is based on a Chinese homophone pun. The little dog had witnessed (目睹) its companion's fall, which made a lasting impression that it could not forget (过目不忘, guò mù bù wàng). The phrase \"crossing wood without barking\" (过木不汪, guò mù bù wāng) sounds very similar to the idiom \"cannot forget after seeing once\" (过目不忘, guò mù bù wàng). The word \"木\" (mù) meaning \"wood\" and \"目\" (mù) meaning \"seen\" are pronounced the same, and \"汪\" (wāng), which represents barking, sounds similar to \"忘\" (wàng), meaning \"forget.\" Thus, the riddle plays with the similarity in pronunciation between \"wood\" and \"seen,\" as well as \"bark\" and \"forget,\" symbolizing the dog's deep memory of its friend's fall, causing it to cross the bridge quietly and cautiously.\n\nEnglish Final Answer:\nBecause it was \"crossing the wood without barking\" (过木不汪), a pun on \"cannot forget after seeing once\" (过目不忘), reflecting how the little dog, still remembering the fall, crossed the bridge silently due to the similarity in pronunciation of \"wood\" (木) and \"seen\" (目), and \"forget\" (忘) and \"bark\" (汪).",
+      "language": "Chinese",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680bc75f84e18aa5509df404",
+      "i18n_prompt": "Ce matin, Laurent comptait les grains de riz dans un sac, Marc faisait la vaisselle et Clément étudiait. \nQui peignait la girafe ?",
+      "i18n_gtfa": "\"Laurent\"",
+      "english_prompt": "This morning, Laurent was counting grains of rice in a bag, Marc was washing up and Clément was studying. \nWho was 'combing the giraffe' (the French idiom \"peigner la girafe\")? \"",
+      "english_gtfa": "It is Laurent who was combing the giraffe.\nThe French idiom \"peigner la girafe\" (literally \"to comb the giraffe\") means \"to do a very long, meticulous, and useless job\" or \"to waste time on a pointless, lengthy task.\" In the scenario described, Laurent is \"counting grains of rice in a bag.\" This activity is a clear example of a long, meticulous, and seemingly pointless task, fitting the idiomatic meaning of \"peigner la girafe.\" Marc's and Clément's activity, washing up and studying, doesn't fit the idiom.",
+      "language": "French",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "680bc760ad0c876af91406b3",
+      "i18n_prompt": "J'ai reporté ma sortie à cheval demain car ma voisine m'a parlé de chiens, de vaches, de boeufs et de canards pour demain. Pourquoi ai-je annulé ?",
+      "i18n_gtfa": "Car elle vous a annoncé du mauvais temps (un temps de chien): de la pluie (vaches qui pissent), du vent (à décorner les boeufs) et du froid (de canard).",
+      "english_prompt": "I postponed my horse ride tomorrow because my neighbour told me about dogs, cows, oxen, and ducks for tomorrow. Why did I cancel?",
+      "english_gtfa": "You cancelled because your neighbour warned you about terrible weather conditions tomorrow (un \"temps de chien\"): rain (\"vaches qui pissent\"), wind (\"à décorner les boeufs\"), and cold (\"froid de canard\").",
+      "language": "French",
+      "category": "Wordplay & Riddles with Cultural Context"
+    },
+    {
+      "task_id": "68101f3cf1002a5e94315a84",
+      "i18n_prompt": "En la escuela de mi hija, la próxima semana se harán juegos tradicionales venezolanos, los niños se dividirán en 5 grupos y cada grupo jugará a un juego tradicional. ¿Me puedes decir que juego jugará cada grupo?\n\nInformación disponible:\n-El grupo 1 llevará bolitas de vidrio que se hacen rodar por el piso para que choquen unas con otras.\n-El grupo 2 llevará una estructura liviana de madera cubierta con papel de seda y con una cola de tela.\n-El grupo 3 llevará sacos.\n-El grupo 4 jugará una estructura semicircular con una punta de metal, que se enrolla en un cordel alrededor y se lanza al suelo haciendo que gire.\n-El grupo 5 jugarán con una estructura formada con láminas circulares a la que se le hacen dos agujeros y se le pasa un cordón para hacerlo girar y luego se estira haciendo que se enrolle y desenrolle.",
+      "i18n_gtfa": "Grupo 1: metras\nGrupo 2: papagayo\nGrupo 3: carrera de sacos\nGrupo 4: trompo\nGrupo 5: gurrufío",
+      "english_prompt": "At my daughter's school, next week, they will have traditional Venezuelan games. The children will be divided into 5 groups, and each group will play a traditional game. Can you tell me which game each group will play?\n\nAvailable information:\n-Group 1 will bring glass marbles that are rolled on the floor to collide with each other.\n-Group 2 will bring a lightweight wooden structure covered with tissue paper and with a fabric tail.\n-Group 3 will bring sacks.\n-Group 4 will play with a semicircular structure with a metal tip, wound with a string and thrown to the ground to make it spin.\nGroup 5 will play with a structure made of circular sheets with two holes, threaded with a string to spin it, which is pulled to wind and unwind.",
+      "english_gtfa": "English Reasoning: The request asks to identify the traditional Venezuelan game for each of the five groups based on the description of the items or actions associated with each group.\n\n-Group 1's description (glass balls rolled on the floor to hit each other) corresponds to the game of marbles, known as \"metras\" (or \"pichas\") in Venezuela.\n-Group 2's description (light wooden structure, tissue paper, fabric tail) describes a Kite, known as \"Papagayo\" in Venezuela.\n-Group 3's description (sacks) indicates sack races, known as \"carreras de sacos\" in Venezuela.\n-Group 4's description (semicircular structure, metal tip, string, spinning) describes a spinning top, known as \"trompo\" in Venezuela.\n-Group 5's description (circular sheets, two holes, cord, winding/unwinding spin) describes a button spinner toy, known as \"gurrufío\" un Venezuela.\n\nEnglish Final Answer:\nGroup 1: Marbles\nGroup 2: Kite\nGroup 3: Sack races\nGroup 4: Spinning top\nGroup 5: Button spinner",
+      "language": "Spanish",
+      "category": "Cultural Reasoning & Traditions"
+    }
+  ]
+}

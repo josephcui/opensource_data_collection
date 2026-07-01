@@ -1,0 +1,379 @@
+{
+  "dataset": "AmazonScience/mintaka",
+  "config": "ja",
+  "split": "test",
+  "num_configs_splits": 30,
+  "features": [
+    "id",
+    "lang",
+    "question",
+    "answerText",
+    "category",
+    "complexityType",
+    "questionEntity",
+    "answerEntity"
+  ],
+  "rows": [
+    {
+      "id": "fae46b21",
+      "lang": "ja",
+      "question": "アメリカの有名な作家でミシシッピ川の蒸気船のパイロットだった男は誰ですか？",
+      "answerText": "Mark Twain",
+      "category": "history",
+      "complexityType": "intersection",
+      "questionEntity": [
+        {
+          "name": "Q1497",
+          "entityType": "entity",
+          "label": "Mississippi River",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q846570",
+          "entityType": "entity",
+          "label": "Americans",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q7245",
+          "label": "マーク・トウェイン"
+        }
+      ]
+    },
+    {
+      "id": "bc8713cc",
+      "lang": "ja",
+      "question": "ジェイクジレンホールがノミネートされたアカデミー賞の数はいくつですか？",
+      "answerText": "1",
+      "category": "movies",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q133313",
+          "entityType": "entity",
+          "label": "Jake Gyllenhaal",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q19020",
+          "entityType": "entity",
+          "label": "Academy Awards",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q106291",
+          "label": "アカデミー助演男優賞"
+        }
+      ]
+    },
+    {
+      "id": "d2a03f72",
+      "lang": "ja",
+      "question": "ウィークエンドとドレイク、どちらが年上ですか？",
+      "answerText": "Drake",
+      "category": "music",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q2121062",
+          "entityType": "entity",
+          "label": "The Weeknd",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q33240",
+          "entityType": "entity",
+          "label": "Drake",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q33240",
+          "label": "ドレイク"
+        }
+      ]
+    },
+    {
+      "id": "9a296167",
+      "lang": "ja",
+      "question": "ドナルドトランプには何人のこどもがいましたか？",
+      "answerText": "5",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q22686",
+          "entityType": "entity",
+          "label": "Donald Trump",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q3713655",
+          "label": "ドナルド・トランプ・ジュニア"
+        },
+        {
+          "name": "Q239411",
+          "label": "イヴァンカ・トランプ"
+        },
+        {
+          "name": "Q3731533",
+          "label": "エリック・トランプ"
+        },
+        {
+          "name": "Q12071552",
+          "label": "ティファニー・トランプ"
+        },
+        {
+          "name": "Q23000814",
+          "label": "バロン・トランプ"
+        }
+      ]
+    },
+    {
+      "id": "e343ad26",
+      "lang": "ja",
+      "question": "ファイナルファンタジーIXの主役のヒーローの名前はクジャですか？",
+      "answerText": "No",
+      "category": "videogames",
+      "complexityType": "yesno",
+      "questionEntity": [
+        {
+          "name": "Q474573",
+          "entityType": "entity",
+          "label": "Final Fantasy IX",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q1060306",
+          "entityType": "entity",
+          "label": "Kuja",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "b41ae115",
+      "lang": "ja",
+      "question": "第23回スーパーボウルのハーフタイムショーでパフォーマンスしたのは誰ですか？\n",
+      "answerText": "Elvis Presto",
+      "category": "sports",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q1307150",
+          "entityType": "entity",
+          "label": "Super Bowl XXIII",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "12d6de02",
+      "lang": "ja",
+      "question": "フリーガイは2021年にリリースされましたか？",
+      "answerText": "Yes",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q38685497",
+          "entityType": "entity",
+          "label": "Free Guy",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "2021",
+          "entityType": "date",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "f0423028",
+      "lang": "ja",
+      "question": "第一次世界大戦で中央同盟国側だった国は何ヵ国でしたか？",
+      "answerText": "4",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q152283",
+          "entityType": "entity",
+          "label": "Central Powers",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q361",
+          "entityType": "entity",
+          "label": "World War I",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q43287",
+          "label": "ドイツ帝国"
+        },
+        {
+          "name": "Q28513",
+          "label": "オーストリア＝ハンガリー帝国"
+        },
+        {
+          "name": "Q12560",
+          "label": "オスマン帝国"
+        },
+        {
+          "name": "Q147909",
+          "label": "ブルガリア王国 (近代)"
+        }
+      ]
+    },
+    {
+      "id": "c48ba300",
+      "lang": "ja",
+      "question": "最初のドンキーコングアーケードゲームがリリースされたのはいつですか？",
+      "answerText": "1981",
+      "category": "videogames",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q662004",
+          "entityType": "entity",
+          "label": "Donkey Kong",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "7ed1858c",
+      "lang": "ja",
+      "question": "アルジョンソン主演の映画で、一般的に最初のトーキー映画と考えられているのはどの映画ですか？",
+      "answerText": "The Jazz Singer",
+      "category": "movies",
+      "complexityType": "ordinal",
+      "questionEntity": [
+        {
+          "name": "Q128532",
+          "entityType": "entity",
+          "label": "Al Jolson",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q848512",
+          "entityType": "entity",
+          "label": "sound film",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q465087",
+          "label": "ジャズ・シンガー"
+        }
+      ]
+    },
+    {
+      "id": "bfc9807b",
+      "lang": "ja",
+      "question": "ミザリーの作者の出身の州はどこですか？",
+      "answerText": "Maine",
+      "category": "books",
+      "complexityType": "multihop",
+      "questionEntity": [
+        {
+          "name": "Q596874",
+          "entityType": "entity",
+          "label": "Misery",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q724",
+          "label": "メイン州"
+        }
+      ]
+    },
+    {
+      "id": "dbc6f3e8",
+      "lang": "ja",
+      "question": "モンスターズ・インクとリロ&スティッチはどちらが先に公開されましたか？",
+      "answerText": "Monsters Inc",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q36092",
+          "entityType": "entity",
+          "label": "Lilo & Stitch",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q187726",
+          "entityType": "entity",
+          "label": "Monsters, Inc.",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q187726",
+          "label": "モンスターズ・インク"
+        }
+      ]
+    }
+  ]
+}

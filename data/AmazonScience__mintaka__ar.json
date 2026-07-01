@@ -1,0 +1,379 @@
+{
+  "dataset": "AmazonScience/mintaka",
+  "config": "ar",
+  "split": "test",
+  "num_configs_splits": 30,
+  "features": [
+    "id",
+    "lang",
+    "question",
+    "answerText",
+    "category",
+    "complexityType",
+    "questionEntity",
+    "answerEntity"
+  ],
+  "rows": [
+    {
+      "id": "fae46b21",
+      "lang": "ar",
+      "question": "مَن الرجل الذي كان مؤلفًا أمريكيًا مشهورًا وعمل أيضًا كقبطان لباخرة على نهر المسيسيبي؟",
+      "answerText": "Mark Twain",
+      "category": "history",
+      "complexityType": "intersection",
+      "questionEntity": [
+        {
+          "name": "Q1497",
+          "entityType": "entity",
+          "label": "Mississippi River",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q846570",
+          "entityType": "entity",
+          "label": "Americans",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q7245",
+          "label": "مارك توين"
+        }
+      ]
+    },
+    {
+      "id": "bc8713cc",
+      "lang": "ar",
+      "question": "كم عدد جوائز الأوسكار التي ترشح لها الممثل جيك جيلنهال؟",
+      "answerText": "1",
+      "category": "movies",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q133313",
+          "entityType": "entity",
+          "label": "Jake Gyllenhaal",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q19020",
+          "entityType": "entity",
+          "label": "Academy Awards",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q106291",
+          "label": "جائزة الأوسكار لأفضل ممثل مساعد"
+        }
+      ]
+    },
+    {
+      "id": "d2a03f72",
+      "lang": "ar",
+      "question": "أيهما أكبر سنًا، The Weeknd أم Drake؟",
+      "answerText": "Drake",
+      "category": "music",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q2121062",
+          "entityType": "entity",
+          "label": "The Weeknd",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q33240",
+          "entityType": "entity",
+          "label": "Drake",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q33240",
+          "label": "دريك"
+        }
+      ]
+    },
+    {
+      "id": "9a296167",
+      "lang": "ar",
+      "question": "كم عدد أطفال دونالد ترامب؟",
+      "answerText": "5",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q22686",
+          "entityType": "entity",
+          "label": "Donald Trump",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q3713655",
+          "label": "دونالد ترامب الابن"
+        },
+        {
+          "name": "Q239411",
+          "label": "إيفانكا ترامب"
+        },
+        {
+          "name": "Q3731533",
+          "label": "إريك ترامب"
+        },
+        {
+          "name": "Q12071552",
+          "label": "تيفاني ترامب"
+        },
+        {
+          "name": "Q23000814",
+          "label": "بارون ترامب"
+        }
+      ]
+    },
+    {
+      "id": "e343ad26",
+      "lang": "ar",
+      "question": "هل كان البطل الرئيسي في لعبة الفيديو Final Fantasy IX اسمه Kuja؟",
+      "answerText": "No",
+      "category": "videogames",
+      "complexityType": "yesno",
+      "questionEntity": [
+        {
+          "name": "Q474573",
+          "entityType": "entity",
+          "label": "Final Fantasy IX",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q1060306",
+          "entityType": "entity",
+          "label": "Kuja",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "b41ae115",
+      "lang": "ar",
+      "question": "مَن الذي أدى عرض ما بين شوطي مباراة Super Bowl الثالثة والعشرين؟",
+      "answerText": "Elvis Presto",
+      "category": "sports",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q1307150",
+          "entityType": "entity",
+          "label": "Super Bowl XXIII",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "12d6de02",
+      "lang": "ar",
+      "question": "هل تم طرح فيلم \"شاب حر\" في عام 2021؟",
+      "answerText": "Yes",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q38685497",
+          "entityType": "entity",
+          "label": "Free Guy",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "2021",
+          "entityType": "date",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "f0423028",
+      "lang": "ar",
+      "question": "كم عدد الدول التي كانت في تحالف \"قوى المحور\" في الحرب العالمية الأولى؟",
+      "answerText": "4",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q152283",
+          "entityType": "entity",
+          "label": "Central Powers",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q361",
+          "entityType": "entity",
+          "label": "World War I",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q43287",
+          "label": "الإمبراطورية الألمانية"
+        },
+        {
+          "name": "Q28513",
+          "label": "الإمبراطورية النمساوية المجرية"
+        },
+        {
+          "name": "Q12560",
+          "label": "الدولة العثمانية"
+        },
+        {
+          "name": "Q147909",
+          "label": "مملكة بلغاريا"
+        }
+      ]
+    },
+    {
+      "id": "c48ba300",
+      "lang": "ar",
+      "question": "متى تم إصدار لعبة الصالات \"دونكي كونغ\" لأول مرة؟",
+      "answerText": "1981",
+      "category": "videogames",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q662004",
+          "entityType": "entity",
+          "label": "Donkey Kong",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "7ed1858c",
+      "lang": "ar",
+      "question": "ما الفيلم، الذي قام ببطولته ال جولسون الذي يُعد بشكل عام أول فيلم ناطق؟",
+      "answerText": "The Jazz Singer",
+      "category": "movies",
+      "complexityType": "ordinal",
+      "questionEntity": [
+        {
+          "name": "Q128532",
+          "entityType": "entity",
+          "label": "Al Jolson",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q848512",
+          "entityType": "entity",
+          "label": "sound film",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q465087",
+          "label": "مغني الجاز"
+        }
+      ]
+    },
+    {
+      "id": "bfc9807b",
+      "lang": "ar",
+      "question": "من أي ولاية ينحدر مؤلف رواية \"البؤس\"؟",
+      "answerText": "Maine",
+      "category": "books",
+      "complexityType": "multihop",
+      "questionEntity": [
+        {
+          "name": "Q596874",
+          "entityType": "entity",
+          "label": "Misery",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q724",
+          "label": "مين"
+        }
+      ]
+    },
+    {
+      "id": "dbc6f3e8",
+      "lang": "ar",
+      "question": "أي فيلم أُطلق أولاً، فيلم شركة المرعبين المحدودة أم فيلم ليلو وستيتش؟",
+      "answerText": "Monsters Inc",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q36092",
+          "entityType": "entity",
+          "label": "Lilo & Stitch",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q187726",
+          "entityType": "entity",
+          "label": "Monsters, Inc.",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q187726",
+          "label": "شركة المرعبين المحدودة"
+        }
+      ]
+    }
+  ]
+}

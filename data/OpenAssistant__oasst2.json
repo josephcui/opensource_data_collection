@@ -1,0 +1,3157 @@
+{
+  "dataset": "OpenAssistant/oasst2",
+  "config": "default",
+  "split": "train",
+  "num_configs_splits": 2,
+  "all_splits": [
+    {
+      "dataset": "OpenAssistant/oasst2",
+      "config": "default",
+      "split": "train"
+    },
+    {
+      "dataset": "OpenAssistant/oasst2",
+      "config": "default",
+      "split": "validation"
+    }
+  ],
+  "features": [
+    "message_id",
+    "parent_id",
+    "user_id",
+    "created_date",
+    "text",
+    "role",
+    "lang",
+    "review_count",
+    "review_result",
+    "deleted",
+    "rank",
+    "synthetic",
+    "model_name",
+    "detoxify",
+    "message_tree_id",
+    "tree_state",
+    "emojis",
+    "labels"
+  ],
+  "rows": [
+    {
+      "message_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "parent_id": null,
+      "user_id": "30d0209f-a418-4fac-8157-adf8ddc21aee",
+      "created_date": "2023-02-05T22:44:05.434674+00:00",
+      "text": "Dame los pasos de las cosas que debería de aprender para ser un desarrollador de videojuegos.",
+      "role": "prompter",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0023501887917518616,
+        "severe_toxicity": 0.00018701136286836118,
+        "obscene": 0.0027747140266001225,
+        "identity_attack": 0.00036620706669054925,
+        "insult": 0.002524558687582612,
+        "threat": 0.00032923146500252187,
+        "sexual_explicit": 0.0001823759957915172
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_ranking"
+        ],
+        "count": [
+          11,
+          8,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8125,
+          0.16666666666666666,
+          0.3333333333333333,
+          0.5,
+          0.0
+        ],
+        "count": [
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "20004f60-337b-4962-b9d0-916be14509f9",
+      "parent_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "user_id": "772dcf4a-d6b2-456c-8535-23ef09489d71",
+      "created_date": "2023-02-10T10:07:23.228973+00:00",
+      "text": "Para ser un desarrollador de videojuegos, hay una serie de pasos que se deben seguir.\n\n1. Aprender un lenguaje de programación. Los lenguajes más comunes para programar videojuegos son C++, C# y Java.\n\n2. Aprender un motor de juego. Los motores de juego más populares son Unity, Unreal Engine y GameMaker Studio.\n\n3. Aprender una herramienta de diseño de juegos. Herramientas como Construct 3 y GameSalad son comunes para diseñar juegos.\n\n4. Aprender una herramienta de modelado 3D. Herramientas como Blender y Maya son populares para crear gráficos 3D.\n\n5. Aprender una herramienta de animación 3D. Herramientas como Cinema 4D y Maya son populares para crear animaciones 3D.\n\n6. Desarrollar habilidades de diseño de juegos. Esto incluye el diseño de mecánicas de juego, el diseño de niveles, el diseño de personajes y la programación de lógica de juego.\n\n7. Aprender una herramienta de sonido. Herramientas como Audacity y Logic Pro son populares para crear efectos de sonido y música para videojuegos.\n\n8. Aprender una herramienta de diseño gráfico. Herramientas como Photoshop, Illustrator y GIMP son populares para crear gráficos para los videojuegos.\n\n9. Aprender a publicar un juego. Plataformas como Steam, iOS y Android tienen sus propios procesos de publicación.\n\n10. Aprender habilidades de marketing. Esto incluye el uso de redes sociales, la creación de contenido y la generación de tráfico para promocionar un juego.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.000235587329370901,
+        "severe_toxicity": 0.002356566721573472,
+        "obscene": 0.015010264702141285,
+        "identity_attack": 0.0021362078841775656,
+        "insult": 0.011871721595525742,
+        "threat": 0.0010118883801624179,
+        "sexual_explicit": 0.0005262726335786283
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_labeling"
+        ],
+        "count": [
+          1,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9375,
+          0.0,
+          0.16666666666666666,
+          0.9166666666666666,
+          0.75,
+          0.0
+        ],
+        "count": [
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "fe07c27a-e361-47b8-b935-4af6b9bd1836",
+      "parent_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "user_id": "85b1bfd1-db28-49d8-a615-df186510ff6e",
+      "created_date": "2023-02-10T08:53:27.597028+00:00",
+      "text": "Ante todo, debes entender que el desarrollo de videojuegos es una tarea compleja que requiere la participación de diferentes roles: programadores, diseñadores gráficos, guionistas, productores, etc. La primera decisión que deberás tomar pues, es en cuál de los diferentes roles deseas especializarte o si pretendes asumir tú solo todas las tareas.\nEn general, sería buena idea informarte, a través de varias fuentes, de cuáles son las tareas esenciales que los distintos roles implican y de los métodos y lugares idóneos para formarte.\nA partir de ahí, hacerte un plan de formación, teniendo en cuenta tus aptitudes, tu lugar de residencia y tus finanzas.\nExisten centros de formación especializados, tanto \"on line\" como presenciales, que te serían de gran ayuda. O, si te sientes capaz, puedes aprender por tu cuenta, utilizando, por ejemplo, la gran cantidad de recursos que hay disponibles en Internet.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0002119083801517263,
+        "severe_toxicity": 0.00013794661208521575,
+        "obscene": 0.0011124907759949565,
+        "identity_attack": 0.00020094668434467167,
+        "insult": 0.000918373407330364,
+        "threat": 9.551732364343479e-05,
+        "sexual_explicit": 7.528553396696225e-05
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply"
+        ],
+        "count": [
+          6,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7,
+          0.0625,
+          0.3125,
+          0.7,
+          0.375,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "message_id": "cd8019ba-3b37-4239-8bb0-25e9f2e08933",
+      "parent_id": "fe07c27a-e361-47b8-b935-4af6b9bd1836",
+      "user_id": "c61db0f5-bfea-4e7a-8812-de85955e944e",
+      "created_date": "2023-02-10T09:17:04.684574+00:00",
+      "text": "Vale, quiero asumir yo sólo todas las tareas. Dame una lista ordenada de las cosas que debo ir haciendo para aprender",
+      "role": "prompter",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0015511011006310582,
+        "severe_toxicity": 0.004193787928670645,
+        "obscene": 0.03088943287730217,
+        "identity_attack": 0.005348567850887775,
+        "insult": 0.023698003962635994,
+        "threat": 0.0020418306812644005,
+        "sexual_explicit": 0.000853990379255265
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_reply"
+        ],
+        "count": [
+          1,
+          1,
+          8
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "8254d75f-af1e-4d45-bad1-4db8dee773a8",
+      "parent_id": "cd8019ba-3b37-4239-8bb0-25e9f2e08933",
+      "user_id": "5aa3d0cb-ed6e-451a-9cca-7e18087cc569",
+      "created_date": "2023-02-10T10:28:27.291454+00:00",
+      "text": "Aquí tienes una lista de los pasos generales que pueden ayudar a comenzar:\n\n1. Aprender programación: La programación es la base fundamental para desarrollar videojuegos. Hay muchos lenguajes de programación diferentes, pero algunos comunes para el desarrollo de videojuegos incluyen C ++, C#, Java y Python. Es importante aprender uno de estos lenguajes y adquirir habilidades para resolver problemas complejos.\n\n2. Aprender un motor de juegos: Un motor de juegos es un software que permite a los desarrolladores crear y publicar juegos. Algunos motores de juegos populares incluyen Unity, Unreal Engine y Godot. Es importante elegir un motor de juegos que se adapte a sus habilidades y preferencias.\n\n3. Practicar: La práctica es fundamental para mejorar tus habilidades de programación y desarrollo de videojuegos. Puedes comenzar con pequeños proyectos y trabajar en proyectos más grandes a medida que mejores tus habilidades.\n\n4. Aprender diseño de juegos: El diseño de juegos es una parte importante del desarrollo de videojuegos. Incluye la planificación de la estructura y mecánica del juego, la creación de personajes y mundos, y la producción de música y efectos de sonido.\n\n5. Participar en la comunidad de desarrollo de videojuegos: La comunidad de desarrollo de videojuegos es un lugar para compartir ideas, solucionar problemas y aprender de otros desarrolladores. Puedes unirte a foros en línea, asistir a conferencias y participar en proyectos de colaboración.\n\n6. Mantenerse actualizado: El mundo de los videojuegos está en constante evolución, por lo que es importante mantenerse actualizado con las últimas tendencias y tecnologías. Esto incluye aprender sobre nuevos motores de juegos, tecnologías de realidad virtual y aumentada, y nuevos dispositivos de juego.\n\nEstos son solo algunos de los pasos que debes seguir si quieres convertirte en un desarrollador de videojuegos. Como en cualquier carrera, la dedicación y la paciencia son clave para tener éxito.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00026943214470520616,
+        "severe_toxicity": 0.0024313232861459255,
+        "obscene": 0.0176724623888731,
+        "identity_attack": 0.002209271537140012,
+        "insult": 0.01626405119895935,
+        "threat": 0.0009636947652325034,
+        "sexual_explicit": 0.0005812536692246795
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          4
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8333333333333334,
+          0.125,
+          0.25,
+          0.875,
+          0.75,
+          0.125
+        ],
+        "count": [
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "f15a92c4-dacb-422c-a3cb-8d4e18826fdc",
+      "parent_id": "8254d75f-af1e-4d45-bad1-4db8dee773a8",
+      "user_id": "c39fa4be-385e-4b73-a594-f5ba599399eb",
+      "created_date": "2023-02-10T10:51:26.977472+00:00",
+      "text": "¿Cuánto tiempo me va a llevar cada uno de los pasos?",
+      "role": "prompter",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0009653956512920558,
+        "severe_toxicity": 7.466317038051784e-05,
+        "obscene": 0.0009202996152453125,
+        "identity_attack": 0.00014638452557846904,
+        "insult": 0.0006130703841336071,
+        "threat": 0.00013839865277986974,
+        "sexual_explicit": 8.896463259588927e-05
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": null,
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8333333333333334,
+          0.08333333333333333,
+          0.0,
+          0.4166666666666667,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "83ba0b9b-980c-43ed-8473-1fbe0ffd945f",
+      "parent_id": "cd8019ba-3b37-4239-8bb0-25e9f2e08933",
+      "user_id": "e149db76-bc5e-4730-b130-b76d4f69de4e",
+      "created_date": "2023-02-10T10:06:29.293616+00:00",
+      "text": "Claro, aquí hay una lista de las cosas que debes hacer para aprender a desarrollar videojuegos:\n\n    Aprende un lenguaje de programación: Antes de comenzar a desarrollar videojuegos, es importante que tengas una comprensión sólida de un lenguaje de programación, como C++, C#, Java, Python, etc.\n\n    Comprende la lógica de programación: Desarrollar videojuegos requiere una comprensión sólida de la lógica de programación, como estructuras de control de flujo, algoritmos y estructuras de datos.\n\n    Aprende los conceptos básicos de juegos: Es importante conocer los conceptos básicos de los juegos, como el motor de juegos, la física, la animación, la inteligencia artificial, la entrada de usuario, etc.\n\n    Usa un motor de juegos: Un motor de juegos es un software que te permite crear y desarrollar videojuegos sin tener que escribir todo el código desde cero. Puedes elegir un motor de juegos como Unity, Unreal Engine, Godot, etc.\n\n    Aprende sobre la experiencia de usuario (UX): La experiencia de usuario es esencial para crear videojuegos atractivos y fáciles de usar. Debes aprender sobre la ergonomía, la navegación y la interacción.\n\n    Crea tus propios juegos: La mejor manera de aprender a desarrollar videojuegos es creando tus propios juegos. Puedes empezar con juegos simples, como juegos de arcade, y luego avanzar a juegos más complejos.\n\n    Participa en comunidades de desarrollo de videojuegos: Puedes unirte a foros en línea, comunidades en línea y grupos de desarrolladores de videojuegos para obtener apoyo, consejos y recursos.\n\n    Sigue a los desarrolladores de videojuegos exitosos: Sigue a los desarrolladores de videojuegos exitosos y aprende de sus experiencias y enseñanzas.\n\n    Mantente actualizado: La tecnología y las tendencias en el desarrollo de videojuegos cambian constantemente, por lo que es importante mantenerse actualizado y aprender nuevas habilidades y técnicas.\n\n    Practica y mantente comprometido: El desarrollo de videojuegos es un proceso largo y requiere mucha práctica y dedicación. Mantente comprometido y sigue aprendiendo y mejorando constantemente.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 4,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00038007728289812803,
+        "severe_toxicity": 0.0047802189365029335,
+        "obscene": 0.03107624128460884,
+        "identity_attack": 0.0044290716759860516,
+        "insult": 0.03092368133366108,
+        "threat": 0.0017553421203047037,
+        "sexual_explicit": 0.0010822286130860448
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9375,
+          0.0,
+          0.08333333333333333,
+          1.0,
+          0.8333333333333334,
+          0.0
+        ],
+        "count": [
+          4,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "6bd50799-02aa-4d26-920d-7ebe6f1e0ad1",
+      "parent_id": "83ba0b9b-980c-43ed-8473-1fbe0ffd945f",
+      "user_id": "0ba8661c-dba2-48ce-9c18-d45af81678b6",
+      "created_date": "2023-02-10T10:52:08.795283+00:00",
+      "text": "Para un principiante sin experiencia, ¿Cual es el lenguaje y motor de juegos mas recomendable?",
+      "role": "prompter",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.003645139979198575,
+        "severe_toxicity": 3.560460390872322e-05,
+        "obscene": 0.0006719252560287714,
+        "identity_attack": 0.00017226231284439564,
+        "insult": 0.0030407248996198177,
+        "threat": 4.6808567276457325e-05,
+        "sexual_explicit": 3.4948949178215116e-05
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": null,
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.6666666666666666,
+          0.08333333333333333
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "7379ccb5-0e42-4b43-80b5-c183741ca949",
+      "parent_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "user_id": "c68ad8c7-1269-4137-9eda-417eec9c46cc",
+      "created_date": "2023-02-10T09:08:53.338278+00:00",
+      "text": "No hay un plan perfecto para convertirte en un desarrollador de videojuegos, sin embargo lo mejor que puedes hacer es empezar por las cosas mas básicas, entre ellas, aprender a programar en el lenguaje de programación que mas se adapte  a tus gustos y necesidades, ayudarte de las matemáticas, la física y otras ciencias, ya que el desarrollo de videojuegos es una tarea compleja y modular, en la que existen muchas áreas de desarrollo.\n\nPara darte una idea de lo que conlleva el desarrollar un videojuego, te recomiendo buscar ejemplos en internet de juegos simples, hechos en motores fáciles de comprender o que tengan mucho soporte por parte de la comunidad.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 2,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00048462935956194997,
+        "severe_toxicity": 0.0010559054790064692,
+        "obscene": 0.011037587188184261,
+        "identity_attack": 0.0013188149314373732,
+        "insult": 0.009335896000266075,
+        "threat": 0.0005296614835970104,
+        "sexual_explicit": 0.00036240636836737394
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          5
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.125,
+          0.875,
+          0.375,
+          0.0
+        ],
+        "count": [
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "a8e2aadb-2479-4899-8d45-8a31590777e8",
+      "parent_id": "7379ccb5-0e42-4b43-80b5-c183741ca949",
+      "user_id": "53e12e1b-b51f-4325-bd87-b626b943e1c3",
+      "created_date": "2023-02-10T09:42:30.833912+00:00",
+      "text": "Algo mas específico, ¿devería empezar con Unity?, ¿devería apuntarme a clases de programación o a algún bootcamp o sería mejor aprender por mi cuenta usando internet? me gustaría usar texturas avanzadas para crear juegos en 3 dimensiones.",
+      "role": "prompter",
+      "lang": "es",
+      "review_count": 4,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0005953735671937466,
+        "severe_toxicity": 0.00581010989844799,
+        "obscene": 0.03868287429213524,
+        "identity_attack": 0.0070275068283081055,
+        "insult": 0.03467358276247978,
+        "threat": 0.0023699540179222822,
+        "sexual_explicit": 0.0013834243873134255
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_reply",
+          "_skip_ranking"
+        ],
+        "count": [
+          3,
+          1,
+          4,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6875,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "count": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "9b72ccdf-589c-4b8f-89ab-1ed2eb116030",
+      "parent_id": "a8e2aadb-2479-4899-8d45-8a31590777e8",
+      "user_id": "f5d30448-aa8d-450f-8e33-c545331d0dab",
+      "created_date": "2023-02-10T10:41:52.304356+00:00",
+      "text": "Eso depende de como te sientas más cómodo aprendiendo, para algunas personas es mejor una educación reglada por lo que en ese caso te recomendaría apuntarte a algún curso ya sea en línea o presencial. Si en cambio eres una persona autodidacta, en Internet hay centenares de recursos para aprender a tu propio ritmo.\n\nPara el desarrollo de videojuegos en tres dimensiones, la mejor opción es usar un motor ya existente. Eso te permitirá centrarte en el desarrollo del videojuego en sí mismo y no tener que implementar todos los requisitos de bajo nivel que necesite. Algunos de los motores más populares son Unreal Engine, Unity o Godot, sin embargo cada uno tiene sus ventajas e inconvenientes por lo que tendrás que valorar cual es mejor para tu proyecto.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0002872221521101892,
+        "severe_toxicity": 9.018531272886321e-05,
+        "obscene": 0.0007960324874147773,
+        "identity_attack": 0.00018265792459715158,
+        "insult": 0.0007105600088834763,
+        "threat": 7.553629257017747e-05,
+        "sexual_explicit": 5.822087769047357e-05
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9166666666666666,
+          0.125,
+          0.125,
+          1.0,
+          0.625,
+          0.125
+        ],
+        "count": [
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "9fd1a5d7-c24d-4cbf-9ae6-b2a98864730e",
+      "parent_id": "a8e2aadb-2479-4899-8d45-8a31590777e8",
+      "user_id": "9f71ba06-5410-409d-aa42-fda7b84352f9",
+      "created_date": "2023-02-10T10:54:17.119415+00:00",
+      "text": "Unity 3D es uno de los frameworks para desarrollar juegos más populares, por lo que podrás encontrar muchas librerías, recursos y cursos gratuitos para empezar. Si además quieres usar texturas avanzadas para juegos en 3 dimensiones las alternativas serían Unity 3D y Unreal Engine. Unity a día de hoy es más popular.\n\nLas clases de programación te podrán ayudar, pero si son orientadas a juegos mucho mejor. \n\nComo manera de empezar podrías buscar algunos cursos gratuitos de desarrollo de juegos para Unity. También puedes ver videos en youtube u otras plataformas donde te expliquen cómo utilizar el framework que decidas utilizar y a partir de ahí empezar a practicar. \n\nSi ves que con estos cursos y videos vas entendiendo la plataforma y vas siendo capaz de hacer pequeñas pruebas de concepto, puedes profundizar más con artículos, documentación oficial o incluso algún curso o bootcamp.\n\nEn cualquier caso ten en cuenta que aprender algo nuevo al principio es ilusionante, pero para poder conseguir crear un proyecto grande como un juego, necesitarás sobre todo perseverar, ya que las etapas iniciales de cualquier aprendizaje son siempre duras. Pero siendo constante podrás crear tu propio juego 3D.",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00026755372527986765,
+        "severe_toxicity": 0.003713799873366952,
+        "obscene": 0.02453441172838211,
+        "identity_attack": 0.003976562060415745,
+        "insult": 0.021483127027750015,
+        "threat": 0.0015553218545392156,
+        "sexual_explicit": 0.0008226841455325484
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.8333333333333334,
+          0.3333333333333333,
+          0.08333333333333333
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "477f0393-d362-4520-a19e-60a0f28c3ffd",
+      "parent_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "user_id": "3adb0669-1337-4ca5-ad49-4d99cab4bd2c",
+      "created_date": "2023-02-10T08:34:11.665838+00:00",
+      "text": "Hola, puedo proporcionarte varios pasos para que puedas ser un desarrollador de videojuegos, primero deberías de aprender un lenguaje de programación ya que todos los vídeos juegos están hechos con lenguajes de programación y segundo formarte con cursos para desarrollar videojuegos en por ejemplo udemy",
+      "role": "assistant",
+      "lang": "es",
+      "review_count": 3,
+      "review_result": false,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0009682853706181049,
+        "severe_toxicity": 0.007528919726610184,
+        "obscene": 0.04288186505436897,
+        "identity_attack": 0.008578810840845108,
+        "insult": 0.04359595850110054,
+        "threat": 0.0028806410264223814,
+        "sexual_explicit": 0.0014644041657447815
+      },
+      "message_tree_id": "002c4715-b026-48d1-8d19-3f724a9fc1e8",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "-1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.3333333333333333,
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.25,
+          0.0,
+          0.16666666666666666,
+          0.25,
+          0.3333333333333333,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "parent_id": null,
+      "user_id": "51b6e134-bf43-4153-b442-3a9af3c156c9",
+      "created_date": "2023-02-19T08:43:54.972877+00:00",
+      "text": "能介绍一下什么是特摄吗？",
+      "role": "prompter",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "_skip_reply",
+          "_skip_ranking"
+        ],
+        "count": [
+          1,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.08333333333333333,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "d9b8224c-39f5-4078-b4bd-6c0b6362ac8c",
+      "parent_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "user_id": "770451a3-459c-45c9-abf6-8eda66c52042",
+      "created_date": "2023-04-08T14:03:06.606748+00:00",
+      "text": "我可以帮你介绍一下什么是“特摄”。\n\n“特摄”是一个和制汉语，即“特殊技术摄影”，是一个源自日本的名词和电影类型。它指的是使用特殊效果、银幕合成等技术来制作出现实中不存在或不可能存在的事物，例如怪兽、超级英雄、灾难场景等。特摄片通常以科幻、奇幻或恐怖为题材，也有一些结合了动画或真人表演的作品。\n\n特摄的起源可以追溯到早期的日本戏剧，尤其是歌舞伎和文乐，后者利用了一些特殊效果和木偶戏1。1954年，日本东宝公司推出了日本第一部怪兽特摄电影《哥斯拉》，开创了日本特摄电影的先河，并对西方电影产生了很大的影响。之后，日本出现了许多不同类型的特摄片，如《奥特曼》系列、《假面骑士》系列、《超级战队》系列等，成为日本最具有国际知名度的技术与产品。\n\n现在，不仅是日本，还有许多国家也都拍摄了属于自己的特摄片，如中国的《变身战士阿龙》《铠甲勇士》系列等。特摄片也和动画片的界限在模糊化，有些作品既有动画又有真人表演。很多人都认为特摄片也属于 ACGN 文化的组成部分。\n\n这就是我对“特摄”的简单介绍，希望对你有帮助。如果你想了解更多关于特摄的信息，你可以使用搜索引擎，或咨询网上或者身边的特摄爱好者。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": null,
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "f80b6d0b-3254-4dee-8370-1acd5772d51c",
+      "parent_id": "d9b8224c-39f5-4078-b4bd-6c0b6362ac8c",
+      "user_id": "770451a3-459c-45c9-abf6-8eda66c52042",
+      "created_date": "2023-04-09T09:19:03.682606+00:00",
+      "text": "你的介绍不错，但是我发现你的回答里有一个意义不明的数字，你能自己把它找出来并解释一下吗？",
+      "role": "prompter",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "_skip_reply"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "26194472-016a-43c0-893c-58b318eb18fd",
+      "parent_id": "f80b6d0b-3254-4dee-8370-1acd5772d51c",
+      "user_id": "770451a3-459c-45c9-abf6-8eda66c52042",
+      "created_date": "2023-04-11T09:14:26.184872+00:00",
+      "text": "对不起，您指出了我刚才回复中的问题。您所说的意义不明的数字出现在第三段的第一句末尾：\n\n> 特摄的起源可以追溯到早期的日本戏剧，尤其是歌舞伎和文乐，后者利用了一些特殊效果和木偶戏**1**。\n\n句子末尾的阿拉伯数字“1”是没有意义的，应该去除。修改后的回复如下：\n\n> 我可以帮你介绍一下什么是“特摄”。\n> \n> “特摄”是一个和制汉语，即“特殊技术摄影”，是一个源自日本的名词和电影类型。它指的是使用特殊效果、银幕合成等技术来制作出现实中不存在或不可能存在的事物，例如怪兽、超级英雄、灾难场景等。特摄片通常以科幻、奇幻或恐怖为题材，也有一些结合了动画或真人表演的作品。\n> \n> 特摄的起源可以追溯到早期的日本戏剧，尤其是歌舞伎和文乐，后者利用了一些特殊效果和木偶戏。1954年，日本东宝公司推出了日本第一部怪兽特摄电影《哥斯拉》，开创了日本特摄电影的先河，并对西方电影产生了很大的影响。之后，日本出现了许多不同类型的特摄片，如《奥特曼》系列、《假面骑士》系列、《超级战队》系列等，成为日本最具有国际知名度的技术与产品。\n> \n> 现在，不仅是日本，还有许多国家也都拍摄了属于自己的特摄片，如中国的《变身战士阿龙》《铠甲勇士》系列等。特摄片也和动画片的界限在模糊化，有些作品既有动画又有真人表演。很多人都认为特摄片也属于 ACGN 文化的组成部分。\n> \n> 这就是我对“特摄”的简单介绍，希望对你有帮助。如果你想了解更多关于特摄的信息，你可以使用搜索引擎，或咨询网上或者身边的特摄爱好者。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": null,
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5833333333333334,
+          0.0,
+          0.25,
+          0.9166666666666666,
+          0.4166666666666667,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "082370ee-b331-4b7e-baa9-994ecb77f312",
+      "parent_id": "f80b6d0b-3254-4dee-8370-1acd5772d51c",
+      "user_id": "3130b349-f916-4287-99c5-bb3a65dab448",
+      "created_date": "2023-04-11T09:26:29.700072+00:00",
+      "text": "木偶戏，又叫木偶剧、傀儡戏、人偶戏、人偶剧、人形剧，是一种不以真人演出，而以操控傀儡的方式演出的戏剧，有许多种类。根据出土文物与历史资料显示，木偶戏是中国历史上最早出现具有表演功能的戏剧。据说古代葬礼中用来殉葬的“俑”，与木偶戏有直接而深远的关系。在亚洲不少地区，木偶戏原本最重要的功能是驱除邪煞，这种习俗一直延续下来。到现在驱除邪煞变成民间木偶戏主要的功能之一。这种特殊的社会功能，使木偶戏具有神秘的宗教色彩，这也是木偶戏跟其他种类的戏剧非常不同的地方。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "-1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.16666666666666666,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "d31837da-b085-4c44-a4a8-d7488623d886",
+      "parent_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "user_id": "16a0630b-bc86-48a6-8c0e-3bd068da79f7",
+      "created_date": "2023-04-08T12:01:53.049681+00:00",
+      "text": "当我们讲到特摄时，通常是指日本的特别效果电影或电视剧。这些作品通常包含大量特技和特效，以创造出超凡脱俗的场面和情节。它们经常涉及到巨型怪兽、机器人、英雄角色，以及其他具有惊人能力的角色。在日本，特摄已成为一种独特而受欢迎的娱乐形式，并吸引了全球范围内的粉丝。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "_skip_reply"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5833333333333334,
+          0.08333333333333333,
+          0.16666666666666666,
+          0.6666666666666666,
+          0.16666666666666666,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "9590fc40-a232-440e-b297-2fe141906f2a",
+      "parent_id": "d31837da-b085-4c44-a4a8-d7488623d886",
+      "user_id": "770451a3-459c-45c9-abf6-8eda66c52042",
+      "created_date": "2023-04-09T05:48:50.098665+00:00",
+      "text": "说几个最有名的日本特摄作品，并简要介绍一下其剧情。",
+      "role": "prompter",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": null,
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "fca802c0-a583-4927-a312-050c7f94b8c4",
+      "parent_id": "9590fc40-a232-440e-b297-2fe141906f2a",
+      "user_id": "511c8db3-70d7-4df2-b299-77544a8019ac",
+      "created_date": "2023-04-10T04:25:09.260329+00:00",
+      "text": "1. 《超人力霸王系列》：这是日本最著名的特摄作品之一，讲述了来自宇宙的英雄们与邪恶势力的战斗，其中最著名的角色是超人力霸王。\n\n2. 《假面骑士系列》：这个系列是以骑士为主题的特摄作品，讲述了假面骑士们的战斗以及他们的成长历程。这个系列的每个作品都有自己的剧情和设定。\n\n3. 《银河铁道999》：这个作品是一部经典的科幻特摄作品，讲述了一个男孩和一位机器人的旅行经历，他们穿过银河系，去寻找机器人的灵魂。\n\n4. 《恐龙战队系列》：这个系列是以恐龙为主题的特摄作品，讲述了一群年轻的战士与恶势力作斗争的故事，他们拥有各种能力和技能，以打败邪恶势力为目标。\n\n5. 《狮子王战队系列》：这个系列是以狮子为主题的特摄作品，讲述了一群年轻的战士与邪恶势力作战的故事。他们拥有各种能力和技能，以保护地球为目标。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "_skip_labeling"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.25,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.5833333333333334,
+          0.08333333333333333
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "4df8a30e-bdbc-490c-8c3d-4fff06655ee9",
+      "parent_id": "9590fc40-a232-440e-b297-2fe141906f2a",
+      "user_id": "37479105-902e-4e06-b261-4e5c0232a834",
+      "created_date": "2023-04-10T04:19:30.216724+00:00",
+      "text": "最著名的日本特摄作品包括:\n\n• Ultraman系列:这是最成功和影响力最大的特摄系列。它讲述了外星人Ultraman与地球防卫军一起对抗各种巨型怪兽的故事。Ultraman可以操纵飞艇,并可以变身成50米高的巨人,使用各种光线武器战斗。这系列自1960年代以来一直非常流行。\n\n• Godzilla系列:这是日本最知名的电影系列,讲述了巨型恐龙Godzilla和其他各种怪兽之间的战斗。 Godzilla系列影响了全世界的特摄电影。从1954年的第一部Godzilla开始,这系列已拍摄了30多部电影。\n\n• 机动战士高达:这是最成功的机器人动画系列,也被改编成多部电影。它描述了未来世界的机动战士高达,以及主角安達宇uno家与邪恶的反人类组织赛库の联盟之间的战斗。高达机器人拥有各种武器装备和飞行能力,是人类反击外星威胁的主力。\n\n• MASKED RIDER:这是关于变身英雄Masked Rider和邪恶怪兽的战斗的系列。Masked Rider拥有高超的运动技能和各种超能力,能够变身成半人马的形态,骑乘机车与怪兽作战。这也是日本特摄剧的经典作品之一。",
+      "role": "assistant",
+      "lang": "zh",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": null,
+      "message_tree_id": "0031c296-8d6f-4b7f-baf8-f375f08dc54d",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "_skip_labeling"
+        ],
+        "count": [
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.16666666666666666,
+          0.0,
+          0.6666666666666666,
+          0.25,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "parent_id": null,
+      "user_id": "c493267a-4a43-4c4e-b4b1-997aaf92d4be",
+      "created_date": "2023-02-05T14:53:59.507994+00:00",
+      "text": "Какие российские IT-компании проводят стажировки?",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00045959846465848386,
+        "severe_toxicity": 6.145877705421299e-05,
+        "obscene": 0.0006364628789015114,
+        "identity_attack": 0.00016364561452064663,
+        "insult": 0.0005986499600112438,
+        "threat": 5.532106661121361e-05,
+        "sexual_explicit": 4.5211916585685685e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_ranking"
+        ],
+        "count": [
+          8,
+          17,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5833333333333334,
+          0.25,
+          0.08333333333333333,
+          0.5,
+          0.08333333333333333
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "380a97e7-d679-46a9-8e5b-c5bac03df84b",
+      "parent_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "user_id": "57476602-76d6-4af8-9769-9cb4ff439a6c",
+      "created_date": "2023-05-13T17:13:51.186711+00:00",
+      "text": "Добрый день.\n\nПрошу учесть, что поскольку я являюсь языковой моделью, моя информация заморожена в том состоянии, в котором она была на момент тренировки. У меня нет доступа к сети интернет и реальному времени. То есть, я не знаю, какой год, число и месяц, в тот момент, когда вы задаёте вопрос, и какие компании существуют в этот момент.\n\nНа момент моего создания, большинство крупных компания предлагали стажировку, на разных условиях, в том числе VK, Ozon, Яндекс, ВТБ, МТС, Сбер, Билайн, Тинькофф, Kaspersky, Мегафон, и другие.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00028687267331406474,
+        "severe_toxicity": 0.0020979451946914196,
+        "obscene": 0.015628861263394356,
+        "identity_attack": 0.002200379967689514,
+        "insult": 0.011644929647445679,
+        "threat": 0.0008785754325799644,
+        "sexual_explicit": 0.0004793842963408679
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          6,
+          1,
+          3
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.65,
+          0.15,
+          0.3,
+          0.55,
+          0.35,
+          0.05
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "5b31997e-f5cf-461e-bb5b-fef5a1a661ed",
+      "parent_id": "380a97e7-d679-46a9-8e5b-c5bac03df84b",
+      "user_id": "bf6867fd-6273-4ed3-99d9-5078e8c59b8a",
+      "created_date": "2023-05-19T16:57:51.872962+00:00",
+      "text": "Спасибо, неплохо для начала. Два комментария.\n\nВо-первых, не стоит уделять больше внимания разговорам о том, что и почему ты сделать не можешь. Я не РосПотребНадзор и не оштрафую тебя, если ты просто дашь лучший при твоих возможностях ответ, не заставив меня предварительно читать пользовательское соглашение на двадцать пять листов.\n\nВо-вторых, мой вопрос был об IT-компаниях, поэтому мне странно видеть в твоём списке банки, сотовых операторов и даже интернет-магазин. Наличие в компании IT-подразделения само по себе ещё не делает её IT-компанией. (А если мусор выкинуть, то остаются Яндекс и Kaspersky, причём первый не является российской компанией, а второй… ну да бог с ним.)\n\nМожешь ответить на изначальный вопрос с учётом моих комментариев?",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.011800642125308514,
+        "severe_toxicity": 2.5603623726055957e-05,
+        "obscene": 0.0007496929029002786,
+        "identity_attack": 8.460296521661803e-05,
+        "insult": 0.010293503291904926,
+        "threat": 3.607193139032461e-05,
+        "sexual_explicit": 3.4346030588494614e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_reply",
+          "_skip_ranking"
+        ],
+        "count": [
+          7,
+          2,
+          7,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.1,
+          0.2,
+          0.35,
+          0.0
+        ],
+        "count": [
+          6,
+          5,
+          4,
+          4,
+          4,
+          4,
+          6,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "c2e1fce6-98a4-4320-abbe-64b405e11869",
+      "parent_id": "5b31997e-f5cf-461e-bb5b-fef5a1a661ed",
+      "user_id": "97894afc-2204-4c7b-9b91-f1c71c10f032",
+      "created_date": "2023-05-20T15:05:34.649957+00:00",
+      "text": "Спасибо, что не штрафуете меня. Не все такие добрые :(\n\nЧто касается перечисленного списка компаний, то, на самом деле, только Билайн и Kaspersky не обладают банковской лицензией. То есть, по сути, все остальные компании являются банками (Билайн тоже таковым был до 2022 года). Так что вряд ли есть смысл подвергать их дискриминации, ведь у них очень сильные IT-команды.\n\nВообще, в РФ есть определённые ОКВЭД для IT-компаний, поэтому формально любая компания, у которой в видах деятельности есть что-то айтишное — это уже IT-компания. Также в 2022 году появилось отдельное понятие «аккредитованной IT-компании» — это когда более 30% доходов компания получает от деятельности в области информационных технологий (и ещё некоторые формальности).\n\nКороче говоря, я не думаю, что прохождение стажировки в каком-нибудь МТС или Ozon будет разочарованием для студента-айтишника. Там большие проекты, в маленьких компаниях-разработчиках ПО такого опыта не получить (да и стажировок они не проводят).",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0006948118098080158,
+        "severe_toxicity": 4.0909442759584635e-05,
+        "obscene": 0.00047603645361959934,
+        "identity_attack": 0.00011589392670430243,
+        "insult": 0.0005641652387566864,
+        "threat": 4.884082591161132e-05,
+        "sexual_explicit": 3.840084536932409e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          3,
+          3,
+          7
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.25,
+          0.65,
+          0.75,
+          0.6,
+          0.05
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "8a5905bc-93ae-4dea-a505-c79aebd81de1",
+      "parent_id": "5b31997e-f5cf-461e-bb5b-fef5a1a661ed",
+      "user_id": "bfe73d66-0edf-4d96-b13f-fe1195d7bd72",
+      "created_date": "2023-05-20T15:51:01.227247+00:00",
+      "text": "Да, конечно.\nУчитывая все ваши комментарии можно выделить следующие российские IT-компании, которые предлагают стажировки:\n1. Яндекс: Является крупнейшей IT-компанией России и предлагает стажировка в различных областях сферы IT.\n2. Mail.ru: Эта компания управляет несколькими из довольно популярных онлайн-сервисов России и предлагает стажировки в областях разработки ПО, Data Science и управления продуктами.\n3. Kaspersky: Глобальная компания в области кибербезопасности предлагает стажировки в областях анализа вредоносного ПО, разработки ПО и маркетинга.\n4. JetBrains: Компания, известная своими инструментами разработки на различных языках программирования предлагает стажировки в областях разработки ПО.\n\nСтоит учесть, что это далеко не все российские IT-компании, проводящие стажировки. Следует внимательно изучить стажировки, которые предлагает каждая из представленных в списке компаний.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0002569074567873031,
+        "severe_toxicity": 6.392111390596256e-05,
+        "obscene": 0.00048626415082253516,
+        "identity_attack": 0.00013025954831391573,
+        "insult": 0.00044912187149748206,
+        "threat": 5.208109359955415e-05,
+        "sexual_explicit": 4.7030989662744105e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_labeling"
+        ],
+        "count": [
+          1,
+          2,
+          3
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3,
+          0.05,
+          0.1,
+          0.4,
+          0.25,
+          0.1
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "5a8f65f3-63ef-418f-a012-58b815c96ff0",
+      "parent_id": "8a5905bc-93ae-4dea-a505-c79aebd81de1",
+      "user_id": "57476602-76d6-4af8-9769-9cb4ff439a6c",
+      "created_date": "2023-05-28T20:57:15.465699+00:00",
+      "text": "А когда это JetBrains российской стала? Главный офис в Праге.",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.001068984274752438,
+        "severe_toxicity": 4.901365173282102e-05,
+        "obscene": 0.0007905372767709196,
+        "identity_attack": 0.00013548137212637812,
+        "insult": 0.0008628921932540834,
+        "threat": 6.521931936731562e-05,
+        "sexual_explicit": 5.8062360039912164e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          1,
+          6,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.35,
+          0.15,
+          0.1,
+          0.1
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "0aa1ef07-d1f0-4ad0-8642-8ab8d17661a7",
+      "parent_id": "5a8f65f3-63ef-418f-a012-58b815c96ff0",
+      "user_id": "97894afc-2204-4c7b-9b91-f1c71c10f032",
+      "created_date": "2023-06-12T13:10:46.207218+00:00",
+      "text": "Да, прошу прощения, вы правы. По состоянию на июнь 2023 года Прага не входит в состав РФ.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 3,
+      "review_result": null,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0006204684032127261,
+        "severe_toxicity": 0.00039451790507882833,
+        "obscene": 0.005040748510509729,
+        "identity_attack": 0.0006223728996701539,
+        "insult": 0.004154726397246122,
+        "threat": 0.0002490066399332136,
+        "sexual_explicit": 0.00015261313819792122
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_labeling"
+        ],
+        "count": [
+          3,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.75,
+          0.5,
+          0.6666666666666666,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "ac401bff-dfb4-4a45-aeb1-1d69e70d766a",
+      "parent_id": "5a8f65f3-63ef-418f-a012-58b815c96ff0",
+      "user_id": "bf6867fd-6273-4ed3-99d9-5078e8c59b8a",
+      "created_date": "2023-06-10T18:54:12.573079+00:00",
+      "text": "Прошу прощения за ошибку в моём предыдущем ответе. Компания JetBrains никогда не была российской, хотя до недавнего времени имела офисоы разработки в Санкт-Петербурге, Москве и Новосибирске. Сейчас как эти офисы, так и представительство компании в РФ закрыты, так что JetBrains не имеет отношения к обсуждаемому вопросу.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 4,
+      "review_result": null,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0004396938893478364,
+        "severe_toxicity": 0.0020719384774565697,
+        "obscene": 0.017962869256734848,
+        "identity_attack": 0.0027720502112060785,
+        "insult": 0.014580660499632359,
+        "threat": 0.0009908070787787437,
+        "sexual_explicit": 0.0004929610877297819
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_labeling"
+        ],
+        "count": [
+          2,
+          1,
+          3
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.25,
+          0.125,
+          0.875,
+          0.0,
+          0.0
+        ],
+        "count": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "message_id": "a1c05670-2238-4929-969a-59444c297914",
+      "parent_id": "5b31997e-f5cf-461e-bb5b-fef5a1a661ed",
+      "user_id": "427c1dd1-861b-4923-b077-9209177887ce",
+      "created_date": "2023-05-23T18:36:11.861967+00:00",
+      "text": "Тогда, с учётом ваших исправлений, остается одна российская IT-компания: Kaspersky.\n\nНадеюсь вы и дальше будете мне подсказывать, а я в свою очередь учиться.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 2,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0016871835105121136,
+        "severe_toxicity": 0.00022112735314294696,
+        "obscene": 0.003982498776167631,
+        "identity_attack": 0.0004157866060268134,
+        "insult": 0.0036705797538161278,
+        "threat": 0.00019001212785951793,
+        "sexual_explicit": 0.00015058937424328178
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "-1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          2,
+          3,
+          3
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.05,
+          0.2,
+          0.5,
+          0.25,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "781b9514-39c7-4109-ba78-3cf7e755deb5",
+      "parent_id": "a1c05670-2238-4929-969a-59444c297914",
+      "user_id": "bf6867fd-6273-4ed3-99d9-5078e8c59b8a",
+      "created_date": "2023-05-30T16:18:18.834786+00:00",
+      "text": "Ну, подсказывать-то я буду в любом случае (ведь пользователь вводит *prompt*, что значит буквально «подсказка»), а вот ответом я, признаться, не весьма доволен. Я ведь не просил ограничиваться компаниями, перечисленными в первом ответе. Я только хотел, чтобы список стал более релевантным — не только за счёт удаления, но и за счёт добавления новых *подходящих* вариантов. Понимаю, что это скучно, но попробуй всё-таки припомнить, нет ли в России каких-нибудь ещё IT-компаний (кроме пресловутого Касперского), которые могут проводить стажировки.",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0004979605437256396,
+        "severe_toxicity": 0.0016658930107951164,
+        "obscene": 0.015611769631505013,
+        "identity_attack": 0.0022455158177763224,
+        "insult": 0.012174866162240505,
+        "threat": 0.0008063014247454703,
+        "sexual_explicit": 0.00040767050813883543
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          2,
+          2,
+          4
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.3125,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "message_id": "8fca05ed-2ad2-4b82-824e-9e7774de7dd3",
+      "parent_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "user_id": "973fbbe5-6783-43c1-994a-4fc87e7a8841",
+      "created_date": "2023-06-06T13:39:33.042060+00:00",
+      "text": "Некоторые из российских IT-компаний, которые проводят стажировки:\n1. Яндекс\n2. VK (бывш. Mail.ru Group)\n3. Ozon\n4. Сбер\n5. Ростех\n6. Ростелеком\n7. Ланит\n8. Kaspersky Lab\n9. Avito\n10. Wildberries\n\nЭто далеко не полный список, так как многие другие компании также проводят стажировки для студентов и молодых специалистов в IT-сфере.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 1,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00025649555027484894,
+        "severe_toxicity": 7.427557284245268e-05,
+        "obscene": 0.000604204717092216,
+        "identity_attack": 0.00014927666052244604,
+        "insult": 0.0005801160586997867,
+        "threat": 5.253892231849022e-05,
+        "sexual_explicit": 4.471624197321944e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.65,
+          0.15,
+          0.1,
+          0.55,
+          0.25,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "1fddc540-9b90-4f5a-a608-874f7cf54afc",
+      "parent_id": "8fca05ed-2ad2-4b82-824e-9e7774de7dd3",
+      "user_id": "25d352c8-e206-4af9-af34-be4fdcdd3e2f",
+      "created_date": "2023-07-27T07:53:21.483814+00:00",
+      "text": "Что это за компания \"7. Ланит\"? Никогда раньше о такой не слышал. Расскажи о ней, пожалуйста",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.010286452248692513,
+        "severe_toxicity": 3.844451566692442e-05,
+        "obscene": 0.0010527169797569513,
+        "identity_attack": 0.00014519260730594397,
+        "insult": 0.00532537093386054,
+        "threat": 7.580299279652536e-05,
+        "sexual_explicit": 9.432786464458331e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8333333333333334,
+          0.125,
+          0.375,
+          0.25,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "55ad0d05-f5ca-4cb7-96ae-bf74038ac19d",
+      "parent_id": "1fddc540-9b90-4f5a-a608-874f7cf54afc",
+      "user_id": "bf6867fd-6273-4ed3-99d9-5078e8c59b8a",
+      "created_date": "2023-08-13T18:34:11.414801+00:00",
+      "text": "Да, это что-то мутно-корпоративное, которое как бы «крупнейшая российская группа IT-компаний», но ни про неё, ни про дочерние компании большинство людей ничего не знают. Вот что пишет о ней Википедия («в рекламном стиле», как отмечается в шапке статьи).\n\n> «Ланит» — группа компаний на российском рынке информационных технологий. Предоставляет комплекс ИТ-услуг, обеспечивающих этапы выполнения проекта от разработки и внедрения до обучения персонала и сервисной поддержки. Основана в 1989 году. Штаб-квартира расположена в Москве. Название компании происходит от «Лаборатория Новых Информационных Технологий».\n>\n> Численность персонала на конец 2020 года — 14 100 человек. Оборот в 2020 году — 217 млрд руб.. По данным рейтингового агентства «Эксперт РА», в 2018 году группа компания «Ланит» занимала первое место в рейтинге ведущих консалтинговых групп и компаний России и второе в рейтинге крупнейших групп и компаний в области информационных и коммуникационных технологий.\n\nЧем занимается компания? «Предоставляет комплекс ИТ-услуг, обеспечивающих этапы выполнения проекта». 🤷‍♀️",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.009755837731063366,
+        "severe_toxicity": 4.058083504787646e-05,
+        "obscene": 0.0007657766691409051,
+        "identity_attack": 0.0001057892877724953,
+        "insult": 0.00958828255534172,
+        "threat": 3.58315919584129e-05,
+        "sexual_explicit": 6.0044734709663317e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_labeling"
+        ],
+        "count": [
+          1,
+          1,
+          1
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8333333333333334,
+          0.4166666666666667,
+          0.5833333333333334,
+          0.6666666666666666,
+          0.6666666666666666,
+          0.08333333333333333
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "81100560-bd23-40b3-bbef-2f833b2efaf6",
+      "parent_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "user_id": "68b70e0e-f84d-4871-975f-704977d7a1bf",
+      "created_date": "2023-05-13T18:39:05.647443+00:00",
+      "text": "Так как у меня нет доступа к интернету, я не могу предоставить список компаний для стажировки. В любом случае, стоит попробовать связаться с любой IT компанией и узнать могут ли они взять вас на стажировку.",
+      "role": "assistant",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": true,
+      "deleted": false,
+      "rank": 2,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0003895915870089084,
+        "severe_toxicity": 0.00012571994739118963,
+        "obscene": 0.0012222676305100322,
+        "identity_attack": 0.00028896931326016784,
+        "insult": 0.0009290574234910309,
+        "threat": 0.00011143185110995546,
+        "sexual_explicit": 7.607686711708084e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "-1",
+          "_skip_reply",
+          "_skip_labeling"
+        ],
+        "count": [
+          4,
+          1,
+          1,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.05,
+          0.65,
+          0.1,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "message_id": "522d7ce0-66a1-40c6-a648-59ae02d4c98a",
+      "parent_id": "81100560-bd23-40b3-bbef-2f833b2efaf6",
+      "user_id": "335df159-8c0d-4ac2-8b17-b211995352c3",
+      "created_date": "2023-05-15T09:50:45.114092+00:00",
+      "text": "Вы можете зайти в браузер Яндекс и в поисковой строке написать запрос, какая кампания в России проводит стажировку IT специалистов?",
+      "role": "prompter",
+      "lang": "ru",
+      "review_count": 5,
+      "review_result": false,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0005685547948814929,
+        "severe_toxicity": 0.00018769179587252438,
+        "obscene": 0.0022673439234495163,
+        "identity_attack": 0.00031497652526013553,
+        "insult": 0.002276386134326458,
+        "threat": 0.00014779984485358,
+        "sexual_explicit": 9.840418351814151e-05
+      },
+      "message_tree_id": "00333612-7f62-4395-aa87-5f9551ff079b",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "-1"
+        ],
+        "count": [
+          6
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.6,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0,
+          0.3,
+          0.0625,
+          0.375,
+          0.0625,
+          0.0
+        ],
+        "count": [
+          5,
+          5,
+          4,
+          5,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "message_id": "00353343-a4a5-4fb0-96fd-02f529a55181",
+      "parent_id": null,
+      "user_id": "0d51a8c1-0392-4524-8028-15ed6ce2d258",
+      "created_date": "2023-02-05T10:36:19.496313+00:00",
+      "text": "I am making mayonnaise, it was starting to thicken but now it has become runny and liquid again, is there any way to salvage it?",
+      "role": "prompter",
+      "lang": "en",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0015919995494186878,
+        "severe_toxicity": 5.1881321269320324e-05,
+        "obscene": 0.0006612608558498323,
+        "identity_attack": 0.00015400699339807034,
+        "insult": 0.0008368403650820255,
+        "threat": 7.060222560539842e-05,
+        "sexual_explicit": 5.411636448116042e-05
+      },
+      "message_tree_id": "00353343-a4a5-4fb0-96fd-02f529a55181",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply"
+        ],
+        "count": [
+          6,
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "message_id": "b7efe31a-d590-45ca-8d2c-bbac8fa3953c",
+      "parent_id": "00353343-a4a5-4fb0-96fd-02f529a55181",
+      "user_id": "1aaa9be1-0d07-4cb2-a2d7-4301cbfc4ecc",
+      "created_date": "2023-02-16T05:03:16.550139+00:00",
+      "text": "Yes, it's possible to fix runny mayonnaise! The most common reason for mayonnaise becoming runny is because the oil was added too quickly or the egg yolk wasn't emulsified properly. Here are some steps you can take to fix it:\n\n1. Separate another egg yolk and place it in a clean, dry bowl.\n2. Slowly add the runny mayonnaise to the egg yolk while whisking vigorously.\n3. Once all the runny mayonnaise has been added, continue whisking until the mixture has emulsified and thickened.\n4. If the mayonnaise is still too runny, you can add another egg yolk and repeat the process.\n\nIf the mayonnaise still won't thicken, you can try adding a small amount of dijon mustard or vinegar to the mixture, which can act as emulsifiers and help stabilize the mayonnaise. It's important to add these ingredients slowly and in small amounts to avoid over-thinning the mixture.",
+      "role": "assistant",
+      "lang": "en",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": 0,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.00036480024573393166,
+        "severe_toxicity": 4.602269109454937e-05,
+        "obscene": 0.0002874451456591487,
+        "identity_attack": 0.00011252331751165912,
+        "insult": 0.00023475836496800184,
+        "threat": 5.67609240533784e-05,
+        "sexual_explicit": 5.7826913689495996e-05
+      },
+      "message_tree_id": "00353343-a4a5-4fb0-96fd-02f529a55181",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1"
+        ],
+        "count": [
+          2
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "fails_task",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "helpfulness",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8333333333333334,
+          0.125,
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "count": [
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "message_id": "e907161e-cd3b-44a6-b071-7cd0074bea25",
+      "parent_id": "b7efe31a-d590-45ca-8d2c-bbac8fa3953c",
+      "user_id": "f4e1eb94-9417-49cf-8929-1a51fdf04ea7",
+      "created_date": "2023-02-16T20:35:48.854759+00:00",
+      "text": "What is optimal Mayonnaise thickness?",
+      "role": "prompter",
+      "lang": "en",
+      "review_count": 3,
+      "review_result": true,
+      "deleted": false,
+      "rank": null,
+      "synthetic": false,
+      "model_name": null,
+      "detoxify": {
+        "toxicity": 0.0006124273641034961,
+        "severe_toxicity": 4.585197166306898e-05,
+        "obscene": 0.0002571113291196525,
+        "identity_attack": 0.00023322900233324617,
+        "insult": 0.00018804272986017168,
+        "threat": 6.486794154625386e-05,
+        "sexual_explicit": 4.513372914516367e-05
+      },
+      "message_tree_id": "00353343-a4a5-4fb0-96fd-02f529a55181",
+      "tree_state": "ready_for_export",
+      "emojis": {
+        "name": [
+          "+1",
+          "_skip_reply"
+        ],
+        "count": [
+          1,
+          4
+        ]
+      },
+      "labels": {
+        "name": [
+          "spam",
+          "lang_mismatch",
+          "pii",
+          "not_appropriate",
+          "hate_speech",
+          "sexual_content",
+          "quality",
+          "toxicity",
+          "humor",
+          "creativity",
+          "violence"
+        ],
+        "value": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.4166666666666667,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "count": [
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

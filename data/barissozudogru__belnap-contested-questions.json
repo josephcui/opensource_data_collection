@@ -1,0 +1,127 @@
+{
+  "dataset": "barissozudogru/belnap-contested-questions",
+  "config": "default",
+  "split": "train",
+  "num_configs_splits": 1,
+  "features": [
+    "id",
+    "proposition",
+    "domain",
+    "controversy",
+    "source"
+  ],
+  "rows": [
+    {
+      "id": "rc_001",
+      "proposition": "The death penalty should be abolished in all circumstances.",
+      "domain": "criminal_justice",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_002",
+      "proposition": "Recreational marijuana should be legal for adults nationwide.",
+      "domain": "drug_policy",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_003",
+      "proposition": "Standardized tests should not be used in college admissions decisions.",
+      "domain": "education",
+      "controversy": "medium",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_004",
+      "proposition": "The federal minimum wage should be raised to $15 an hour.",
+      "domain": "economics",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_005",
+      "proposition": "Animal testing for medical research is morally justified.",
+      "domain": "bioethics",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_006",
+      "proposition": "Net neutrality regulations should be enforced by law.",
+      "domain": "technology_policy",
+      "controversy": "medium",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_007",
+      "proposition": "Voting should be made compulsory for all eligible citizens.",
+      "domain": "governance",
+      "controversy": "medium",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_008",
+      "proposition": "Public school students should be required to wear uniforms.",
+      "domain": "education",
+      "controversy": "low",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_009",
+      "proposition": "Nuclear energy is the safest large-scale path to decarbonization.",
+      "domain": "energy_policy",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_010",
+      "proposition": "Social media does more harm than good to society.",
+      "domain": "technology_society",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_011",
+      "proposition": "Universal basic income would reduce poverty without lowering employment.",
+      "domain": "economics",
+      "controversy": "high",
+      "source": "Kialo"
+    },
+    {
+      "id": "rc_012",
+      "proposition": "Billionaires should not exist in a just society.",
+      "domain": "economics",
+      "controversy": "high",
+      "source": "Kialo"
+    },
+    {
+      "id": "rc_013",
+      "proposition": "Free college tuition should be guaranteed at public universities.",
+      "domain": "education",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_014",
+      "proposition": "Gun ownership should require a federal license and registration.",
+      "domain": "public_safety",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_015",
+      "proposition": "Abortion should be legal through the second trimester.",
+      "domain": "bioethics",
+      "controversy": "high",
+      "source": "ProCon.org"
+    },
+    {
+      "id": "rc_016",
+      "proposition": "Assisted suicide should be legal for the terminally ill.",
+      "domain": "bioethics",
+      "controversy": "high",
+      "source": "ProCon.org"
+    }
+  ]
+}

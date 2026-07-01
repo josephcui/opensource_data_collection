@@ -1,0 +1,379 @@
+{
+  "dataset": "AmazonScience/mintaka",
+  "config": "hi",
+  "split": "test",
+  "num_configs_splits": 30,
+  "features": [
+    "id",
+    "lang",
+    "question",
+    "answerText",
+    "category",
+    "complexityType",
+    "questionEntity",
+    "answerEntity"
+  ],
+  "rows": [
+    {
+      "id": "fae46b21",
+      "lang": "hi",
+      "question": "प्रमुख अमेरिकन लेखक और साथ ही मिसिसिप्पी नदी में एक स्ट्रीमबोट पायलट कौन हैं?",
+      "answerText": "Mark Twain",
+      "category": "history",
+      "complexityType": "intersection",
+      "questionEntity": [
+        {
+          "name": "Q1497",
+          "entityType": "entity",
+          "label": "Mississippi River",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q846570",
+          "entityType": "entity",
+          "label": "Americans",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q7245",
+          "label": "मार्क ट्वैन"
+        }
+      ]
+    },
+    {
+      "id": "bc8713cc",
+      "lang": "hi",
+      "question": "जेक जिलेनहॉल कितने अकैडमी अवार्ड्स के लिए नामांकित हुए हैं?",
+      "answerText": "1",
+      "category": "movies",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q133313",
+          "entityType": "entity",
+          "label": "Jake Gyllenhaal",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q19020",
+          "entityType": "entity",
+          "label": "Academy Awards",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q106291",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "d2a03f72",
+      "lang": "hi",
+      "question": "उम्र में कौन बड़ा है, द वीकेंड या ड्रेक?",
+      "answerText": "Drake",
+      "category": "music",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q2121062",
+          "entityType": "entity",
+          "label": "The Weeknd",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q33240",
+          "entityType": "entity",
+          "label": "Drake",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q33240",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "9a296167",
+      "lang": "hi",
+      "question": "डोनाल्ड ट्रम्प के कितने बच्चे हैं?",
+      "answerText": "5",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q22686",
+          "entityType": "entity",
+          "label": "Donald Trump",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q3713655",
+          "label": null
+        },
+        {
+          "name": "Q239411",
+          "label": "इवांका ट्रम्प"
+        },
+        {
+          "name": "Q3731533",
+          "label": null
+        },
+        {
+          "name": "Q12071552",
+          "label": "टिफ़नी ट्रम्प"
+        },
+        {
+          "name": "Q23000814",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "e343ad26",
+      "lang": "hi",
+      "question": "क्या Final Fantasy IX के मुख्य हीरो का नाम कुजा है?",
+      "answerText": "No",
+      "category": "videogames",
+      "complexityType": "yesno",
+      "questionEntity": [
+        {
+          "name": "Q474573",
+          "entityType": "entity",
+          "label": "Final Fantasy IX",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q1060306",
+          "entityType": "entity",
+          "label": "Kuja",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "b41ae115",
+      "lang": "hi",
+      "question": "Super Bowl XXIII Halftime Show का प्रदर्शन किसने किया?",
+      "answerText": "Elvis Presto",
+      "category": "sports",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q1307150",
+          "entityType": "entity",
+          "label": "Super Bowl XXIII",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "12d6de02",
+      "lang": "hi",
+      "question": "क्या Free Guy 2021 में रिलीज़ हुई थी?",
+      "answerText": "Yes",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q38685497",
+          "entityType": "entity",
+          "label": "Free Guy",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "2021",
+          "entityType": "date",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "f0423028",
+      "lang": "hi",
+      "question": "पहले विश्व युद्ध में कितने देश केंद्रीय शक्तियों के गठबंधन में थे?",
+      "answerText": "4",
+      "category": "history",
+      "complexityType": "count",
+      "questionEntity": [
+        {
+          "name": "Q152283",
+          "entityType": "entity",
+          "label": "Central Powers",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q361",
+          "entityType": "entity",
+          "label": "World War I",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q43287",
+          "label": "जर्मन साम्राज्य"
+        },
+        {
+          "name": "Q28513",
+          "label": "ऑस्ट्रिया-हंगरी"
+        },
+        {
+          "name": "Q12560",
+          "label": "उस्मानी साम्राज्य"
+        },
+        {
+          "name": "Q147909",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "c48ba300",
+      "lang": "hi",
+      "question": "पहला Donkey Kong आर्केड खेल कब रिलीज़ हुआ था?",
+      "answerText": "1981",
+      "category": "videogames",
+      "complexityType": "generic",
+      "questionEntity": [
+        {
+          "name": "Q662004",
+          "entityType": "entity",
+          "label": "Donkey Kong",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": []
+    },
+    {
+      "id": "7ed1858c",
+      "lang": "hi",
+      "question": "ऐआई जोल्सन की कौन सी मूवी साधारण रूप में पहली बात करती हुई तस्वीर समझी जाती है?",
+      "answerText": "The Jazz Singer",
+      "category": "movies",
+      "complexityType": "ordinal",
+      "questionEntity": [
+        {
+          "name": "Q128532",
+          "entityType": "entity",
+          "label": "Al Jolson",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q848512",
+          "entityType": "entity",
+          "label": "sound film",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q465087",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "bfc9807b",
+      "lang": "hi",
+      "question": "Misery के लेखक कौन से राज्य से हैं?",
+      "answerText": "Maine",
+      "category": "books",
+      "complexityType": "multihop",
+      "questionEntity": [
+        {
+          "name": "Q596874",
+          "entityType": "entity",
+          "label": "Misery",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q724",
+          "label": "मेन"
+        }
+      ]
+    },
+    {
+      "id": "dbc6f3e8",
+      "lang": "hi",
+      "question": "कौनसी फिल्म पहली आई, मान्स्टरज़ आई एन सी या लिलो और स्टिच?",
+      "answerText": "Monsters Inc",
+      "category": "movies",
+      "complexityType": "comparative",
+      "questionEntity": [
+        {
+          "name": "Q36092",
+          "entityType": "entity",
+          "label": "Lilo & Stitch",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "Q187726",
+          "entityType": "entity",
+          "label": "Monsters, Inc.",
+          "mention": null,
+          "span": []
+        },
+        {
+          "name": "1",
+          "entityType": "ordinal",
+          "label": "",
+          "mention": null,
+          "span": []
+        }
+      ],
+      "answerEntity": [
+        {
+          "name": "Q187726",
+          "label": "मॉनस्टर्स इंक॰"
+        }
+      ]
+    }
+  ]
+}
