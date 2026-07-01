@@ -1,0 +1,5 @@
+datasets/hf_cache/
+datasets/raw/
+*.pyc
+__pycache__/
+.DS_Store
